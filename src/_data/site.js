@@ -76,13 +76,13 @@ const site = {
       hubIntro: "Formula 1 session and race start times converted to Eastern, Central, Mountain and Pacific time, from the official timetable." },
   ],
   hubs: [
-    { name: "Las Vegas", slug: "las-vegas", tag: "vegas", title: "Las Vegas Grand Prix hub",
+    { name: "Las Vegas", slug: "las-vegas", tag: "vegas", tags: ["vegas", "las-vegas", "las-vegas-gp", "las-vegas-grand-prix"], title: "Las Vegas Grand Prix hub",
       intro: "Everything Grid and Pit has published about the Las Vegas Grand Prix on the Las Vegas Strip Circuit: schedule, start times in US time zones, and race weekend news." },
-    { name: "Miami", slug: "miami", tag: "miami", title: "Miami Grand Prix hub",
+    { name: "Miami", slug: "miami", tag: "miami", tags: ["miami"], title: "Miami Grand Prix hub",
       intro: "Grid and Pit coverage of the Miami Grand Prix: schedule, start times in US time zones, results and race weekend news." },
-    { name: "Austin", slug: "austin", tag: "austin", title: "Austin and the United States Grand Prix hub",
+    { name: "Austin", slug: "austin", tag: "austin", tags: ["austin"], title: "Austin and the United States Grand Prix hub",
       intro: "Grid and Pit coverage of the United States Grand Prix at the Circuit of The Americas in Austin, Texas: results, standings impact and team reaction." },
-    { name: "Cadillac", slug: "cadillac", tag: "cadillac", title: "Cadillac Formula 1 team hub",
+    { name: "Cadillac", slug: "cadillac", tag: "cadillac", tags: ["cadillac"], title: "Cadillac Formula 1 team hub",
       intro: "Grid and Pit coverage of Cadillac, the American team on the grid: race weekends, driver lineup questions and what the team has said on the record." },
   ],
 };

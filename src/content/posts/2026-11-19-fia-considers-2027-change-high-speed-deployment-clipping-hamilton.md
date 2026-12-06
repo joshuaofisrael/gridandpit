@@ -2,8 +2,9 @@
 title: Hamilton called it "the silliest thing". Now the FIA may change F1's clipping
   rules for 2027
 date: '2026-11-19T14:10:00.000Z'
-updatedAt: '2026-11-19T14:10:00.000Z'
+updatedAt: '2026-12-06'
 category: Rules Explainers
+label: analysis
 summary: The FIA will consult teams on how electrical power is cut back at high speed,
   the effect drivers call clipping, after Lewis Hamilton said it stops cars completing
   passes. Nothing has been agreed and the 2026 rules stay as they are.
@@ -68,3 +69,11 @@ His point is that a following car can gain in the slipstream, only for the power
 ## Why Las Vegas matters
 
 This weekend's Las Vegas Grand Prix has long full-throttle sections, including the run down the Strip, and heavy braking zones. If cars close up but cannot finish the move, it will be another live example for the rule makers. For how the circuit's straights are set up this weekend, see our report on the [three Straight Mode zones in Las Vegas](/articles/2026-11-18-fia-three-straight-mode-zones-las-vegas-grand-prix-2026/).
+
+## Analysis
+
+No rule has moved. Grandprix.com, citing The Race, says the FIA will ask the teams, through the technical and sporting advisory committees, about high speed electrical deployment for 2027. The current rules stay for the rest of 2026. The review, as described, is about how electrical power is cut back on the straights, not about redesigning the power unit. That is a narrow door. The racing effect can be discussed without opening the engine formula.
+
+Hamilton's Mexico comment is the reason the story exists. He said a following car can find a little more in the slipstream and then lose it to the clip before the pass is finished, and that the engine could go faster than the clip allows. The article does not add a speed or a lap time to that quote. Las Vegas is the example already in the piece because the circuit has long full throttle sections, including the Strip, and because this weekend's straight mode zones are a separate, already published decision.
+
+A reader can watch whether cars close up and fail to finish the move. That observation would illustrate the complaint. It would not, by itself, show that the committees will change the rule.

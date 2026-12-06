@@ -2,8 +2,9 @@
 title: '"To whom it may concern, I''m staying": Cadillac keeps Bottas for 2027, ending
   weeks of doubt'
 date: '2026-11-19T14:15:00.000Z'
-updatedAt: '2026-11-19T14:15:00.000Z'
+updatedAt: '2026-12-06'
 category: Driver Market
+label: analysis
 summary: Cadillac has confirmed Valtteri Bottas will race for the team again in 2027
   alongside Sergio Pérez. CEO Dan Towriss pointed to his experience and the value
   of continuity for a team still building its car.
@@ -64,3 +65,9 @@ Towriss said everyone in the team was pleased to have Bottas "locked in for 2027
 Cadillac had already [extended Sergio Pérez's contract](/articles/2026-10-29-perez-cadillac-through-2029/) before the Mexico City Grand Prix, so Bottas's seat was the open question. It was still unresolved when he [missed media day in Mexico City](/articles/2026-10-30-bottas-misses-media-day-herta-fp1-cadillac-2027/) last month. Both drivers now carry on into the team's second season.
 
 All of our Cadillac coverage is collected on the [Cadillac team hub](/hubs/cadillac/).
+
+## Analysis
+
+The open seat in this story was Bottas, and the announcement closes it in the team's own words. Perez was already extended through at least 2029, in the story this desk published before Mexico. Bottas's line, "To whom it may concern, I'm staying," and Towriss's line that he is in place for 2027 alongside Perez, are the pair of sentences that settle the question. Experience and continuity are the reasons Towriss gives. The story does not add a performance clause or a result target.
+
+The useful context is how long the question lasted. Bottas missed media day in Mexico City while the lineup was still unresolved, which this desk reported at the time. Settling it before Las Vegas takes that question off the American team's 2027 file. It does not say who else was discussed, because this story does not name another candidate. Readers who want the earlier uncertainty should use the linked Mexico story, and treat this one as the point where the team's account replaced it.

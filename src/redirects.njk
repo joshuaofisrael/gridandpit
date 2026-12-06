@@ -1,0 +1,8 @@
+---
+permalink: /_redirects
+eleventyExcludeFromCollections: true
+sitemapIgnore: true
+---
+{% for row in collections.redirects -%}
+{{ row.from }} {{ row.to }} 301
+{% endfor %}

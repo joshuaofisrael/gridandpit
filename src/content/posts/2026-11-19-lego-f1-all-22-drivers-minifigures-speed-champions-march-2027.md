@@ -2,8 +2,9 @@
 title: Every F1 driver is getting a LEGO minifigure for the first time, and you can
   pre-order them now
 date: '2026-11-19T17:10:00.000Z'
-updatedAt: '2026-11-19T17:10:00.000Z'
+updatedAt: '2026-12-06'
 category: News
+label: analysis
 summary: F1 and the LEGO Group have revealed a Speed Champions range with all 22 drivers
   as minifigures and all 11 teams' 2026 cars. Sets go on sale on 1 March 2027, with
   pre-orders open today in select regions.
@@ -66,6 +67,10 @@ Emily Prazer, F1's chief commercial officer, said: "Seeing all 22 drivers recrea
 
 The rest of this weekend's action is in our [Las Vegas hub](/hubs/las-vegas/).
 
-## Our read
+## Analysis
 
-Analysis: a full-grid set is a bet on drivers as characters, not just cars. The catch is timing: the minifigures reflect the 2026 grid, so any driver moves for 2027 will be out of date by the time sets arrive.
+The announcement is a product date and a grid count, and the useful reading is what those two facts do to each other. F1's account says every driver appears as a minifigure for the first time, with brick versions of all 11 teams' 2026 cars, sold as 22 drivers across 11 sets. Sale is 1 March 2027, with pre orders in some regions starting the day of the Las Vegas reveal. Prices were not in the announcement.
+
+The figures are tied to the 2026 grid, and the sets arrive in March 2027. Any seat change between those dates would make a box show a lineup that is no longer the one on track. That is a timing fact. It is not a claim that a particular seat will change. This site's driver market stories exist because seats do change, which is why the date gap is worth noticing. The Las Vegas brick race is a separate event in the same announcement: minicars of more than 28,000 bricks, up to 25 km/h, drivers not named. It does not answer the lineup question.
+
+Prazer and Goldin describe the appeal of the figures and say more products are planned for 2027. They do not say the sets will be revised if the grid moves. A reader buying from the announcement is buying the 2026 lineup as it stood when the figures were revealed.

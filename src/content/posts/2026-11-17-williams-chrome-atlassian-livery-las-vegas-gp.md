@@ -1,8 +1,9 @@
 ---
 title: Williams will run a one-off chrome livery with Atlassian at the Las Vegas GP
 date: '2026-11-17T14:20:00.000Z'
-updatedAt: '2026-11-17T14:20:00.000Z'
+updatedAt: '2026-12-06'
 category: Teams
+label: analysis
 summary: Alex Albon and Carlos Sainz will also wear matching race suits and gloves.
   James Vowles says the design reflects the team's near 50-year history, while Atlassian's
   chief executive talks up AI workflows built for the team.
@@ -59,3 +60,9 @@ Team principal James Vowles said the next step for Williams is "about evolving f
 ## Why Vegas
 
 Special liveries have become a regular part of the Las Vegas weekend, where the race runs late at night under artificial light. A reflective finish is designed to stand out on television under those conditions, although it changes nothing about how the car performs.
+
+## Analysis
+
+A one off livery is a television and identity choice. Formula 1's report says both FW48 cars, and both drivers' suits and gloves, carry the chrome look for the whole Las Vegas weekend. The design is meant to be seen under the Strip lights. Vowles ties it to the team's history and to moving on from that history. Cannon Brookes ties the same weekend to work on AI workflows. Those are two different claims in one announcement, and only the first is visible on the car.
+
+The performance sentence in the story is the limit on how far to read it. A reflective finish does not change how the car goes. Special liveries have been part of this event because the race is at night under artificial light. That is context for why the team picked this round. It is not evidence that the car will be quicker in the dark. Anyone judging Williams this weekend should separate the pictures from the timing screens. The cost cap argument Vowles took to the F1 Commission is a different story, and it is not settled by a paint scheme.

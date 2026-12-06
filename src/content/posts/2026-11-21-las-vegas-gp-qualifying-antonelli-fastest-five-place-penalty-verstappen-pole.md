@@ -1,8 +1,9 @@
 ---
 title: Antonelli was fastest in Las Vegas, but a five-place penalty hands Max Verstappen his first pole on the Strip
 date: '2026-11-21T14:00:00.000Z'
-updatedAt: '2026-11-21T14:00:00.000Z'
+updatedAt: '2026-12-06'
 category: News
+label: analysis
 summary: Kimi Antonelli topped qualifying for the Las Vegas Grand Prix with a 1:33.893, but a five-place grid penalty for power unit changes drops him to sixth. Max Verstappen starts from pole alongside George Russell, with Lando Norris and Isack Hadjar on row two.
 description: Kimi Antonelli topped qualifying for the Las Vegas Grand Prix with a 1:33.893, but a five-place grid penalty for power unit changes drops him to sixth. Max Verstappen starts from pole alongside George Russell, with Lando Norris and Isack Hadjar on row two.
 tags:
@@ -65,3 +66,11 @@ Verstappen set his time on the first Q3 runs with a tow down the back straight a
 ## Tonight
 
 Teams had only one dry session before qualifying after Thursday's washout, and track temperature was just 15C at the start. The Las Vegas Grand Prix starts at 20:00 local time on Saturday, according to Formula1.com. Ferrari qualified only 11th and 12th after both cars went out in Q2, and Mercedes will need Russell to fight Verstappen from the front row while Antonelli recovers from sixth. For Thursday's wet running, see our [FP2 report](/articles/2026-11-20-las-vegas-fp2-russell-fastest-wet-gasly-leclerc-red-flag-verstappen-13th/).
+
+## Analysis
+
+The classification and the grid are different documents, and this session is a clean example. Antonelli's 1:33.893 was the fastest lap, 0.258s ahead of Verstappen, and the penalty for power unit changes moves him to sixth. Verstappen's pole is inherited. Red Bull's post celebrates the grid slot. It does not claim that his lap was the quickest.
+
+The same mechanism moves other cars. Piastri's 10 place penalty drops him to 17th and moves Lawson, Gasly and Colapinto up. Sainz and Bearman also carry power unit penalties. A reader comparing the qualifying order with the grid has to apply each of those drops, or the row two pairing of Norris and Hadjar will not make sense.
+
+Antonelli's quotes explain the lap without adding a new time. He described tyres that would not switch on and a long brake pedal, then said the tow was large enough to recover a lap he thought was lost. Verstappen set his time on the first Q3 runs, with a tow on the back straight, and did not improve later. The session also followed a single dry hour after a wet Thursday, with a 15C track at the start. Those constraints are why a tow down a long straight could outweigh a cleaner lap. The race start time in the report is 20:00 local on Saturday.

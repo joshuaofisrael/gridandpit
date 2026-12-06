@@ -2,8 +2,9 @@
 title: F1’s V8 comeback is “agreed in principle” for 2030, and the numbers say about
   1,050bhp in overtake mode
 date: '2026-11-20T14:05:00.000Z'
-updatedAt: '2026-11-20T14:05:00.000Z'
+updatedAt: '2026-12-06'
 category: News
+label: analysis
 summary: McLaren CEO Zak Brown says there is an agreement in principle for 2.1-litre
   V8 turbo hybrid engines from 2030. BBC Sport reports about 780bhp from the combustion
   engine plus a 200kW electric part, with the rules due at the World Motor Sport Council
@@ -79,3 +80,11 @@ BBC Sport says the engines are expected to sound similar to today's, because a b
 ## What happens next
 
 Motorsport.com says the framework is due to go to the FIA World Motor Sport Council in Shanghai next month. A 2030 start means cutting the current engine cycle short by a year. Engine supply deals, such as the one in our [Red Bull-Ford story](/articles/2026-10-28-red-bull-ford-engine-supply-mekies/), will be planned around that date.
+
+## Analysis
+
+Two different strengths of language are sitting next to each other, and they should not be flattened. Zak Brown, at the Las Vegas team representatives' press conference, called it an agreement in principle and talked about details still to be finished. Flavio Briatore told BBC Sport the agreement was basically there, not signed, and that it looked as if everybody had agreed to 2030. Motorsport.com's account of FIA graphics that were published and then deleted is a third fact: a public version appeared before the paperwork the principals described.
+
+The technical picture in the BBC Sport report is specific. It describes a 2.1 litre V8 turbo, a smaller electric share than the current unit, about 780bhp from the combustion engine, and the totals that report gives for overtake mode and normal running. Fuel load, a 150kg power unit weight limit, and a yearly engine spending cap are in that same account. GM's Cadillac engine moving to 2030 is also there. None of that is a signed regulation. The story's next step is the World Motor Sport Council in Shanghai, and a 2030 start would end the current engine cycle a year early.
+
+Until that council acts, the reading that matches Brown's own words is a direction the people in the room were excited about, with the signatures still ahead. The note on sound, that a large noise increase could trouble street races such as Miami and Las Vegas, is the report's explanation for why these engines are not pitched as a return to an older noise.

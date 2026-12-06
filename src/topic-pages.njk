@@ -9,6 +9,12 @@ kind: topic
 permalink: "/topics/{{ desk.slug }}/"
 layout: layouts/section.njk
 ---
+<div class="prose">
+  {% for paragraph in pageEssays.topics[desk.slug] %}
+  <p>{{ paragraph }}</p>
+  {% endfor %}
+  <p>The standard for what runs on this desk is the <a href="{{ '/editorial-policy/' | url }}">editorial policy</a>.</p>
+</div>
 {% set stories = collections.posts | whereCategory(desk.name) %}
 {% set emptyNote = "No story has been published in " ~ desk.name ~ " yet." %}
 {% include "partials/story-list.njk" %}

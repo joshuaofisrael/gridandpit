@@ -13,6 +13,9 @@ date: 2026-10-23
   <p>Each figure below is already in a published story, and the story cites the page that printed it.</p>
   <p><strong>Published standings</strong> are copied from the official standings tables. <strong>Grid and Pit arithmetic</strong> is a sum or difference we worked out from those tables. The rule is on <a href="{{ '/sources-ethics/' | url }}">Sources &amp; Ethics</a>.</p>
   <p class="dash-note">Figures are as published by the named sources on the dates shown. They are not live timing.</p>
+  {% for paragraph in pageEssays.data %}
+  <p>{{ paragraph }}</p>
+  {% endfor %}
 </header>
 
 <section class="dash-section" aria-labelledby="dash-tiles-heading">

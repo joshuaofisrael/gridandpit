@@ -2,8 +2,9 @@
 title: Haas keep Rafael Camara for the Las Vegas GP, with Ryo Hirakawa in Bearman's
   car for FP1
 date: '2026-11-16T14:00:00.000Z'
-updatedAt: '2026-11-16T14:00:00.000Z'
+updatedAt: '2026-12-06'
 category: Driver Market
+label: analysis
 summary: The 21-year-old Brazilian gets a second F1 weekend after his wet debut in
   Sao Paulo. Haas have not said who partners Oliver Bearman in Qatar and Abu Dhabi,
   where Camara is also chasing the F2 title.
@@ -70,3 +71,9 @@ Camara's debut came in changeable, wet conditions. Autosport says he showed good
 ## FP1 and what comes next
 
 Hirakawa will take Oliver Bearman's car in first practice in Las Vegas, his fourth practice outing of the season, according to Sky Sports. Haas have not confirmed who will drive alongside Bearman at the final two rounds in Qatar and Abu Dhabi. Both outlets note that Camara leads the Formula 2 standings, by seven points per Sky Sports, with those two rounds still to run, so he may need to choose between F1 experience and the F2 title, or try to do both.
+
+## Analysis
+
+Haas have been filling one race seat since the vacancy that opened after Mexico, and this announcement only fills Las Vegas. Camara, already a 2027 Haas driver, debuted in Brazil. Hirakawa raced in Mexico, scored a point after other drivers were penalised, and missed Brazil because he was at the Monza finale of the World Endurance Championship, where he won a third title. He is in Bearman's car for FP1 in Las Vegas, his fourth practice of the season. The race seat beside Bearman for Qatar and Abu Dhabi is explicitly not named.
+
+Camara's Brazil weekend, in Autosport's account, was pace by the end of third practice, a wall in Q2, and a difficult intermediate stint near the back. Komatsu's comment to Sky Sports treats that wet debut as a reason the team signed him, not as a result to defend. The Formula 2 detail is the constraint on the next choice. Camara leads that championship by seven points, Sky Sports says, with two rounds left. More Formula 1 Fridays and a title fight can pull the same person in two directions. The story says he may have to choose, or try to do both. It does not say which Haas will ask for. Until Qatar is announced, Las Vegas is a second sample, not a settled pairing.

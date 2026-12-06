@@ -49,10 +49,21 @@
     var el = document.getElementById("mtm-consent");
     if (el) el.parentNode.removeChild(el);
   }
+  function setAdConsent(granted) {
+    var state = granted ? "granted" : "denied";
+    gtagSafe("consent", "update", {
+      ad_storage: state,
+      ad_user_data: state,
+      ad_personalization: state
+    });
+  }
   function choose(v) {
     save(v);
-    if (v === "granted") loadGa();
-    else {
+    if (v === "granted") {
+      setAdConsent(true);
+      loadGa();
+    } else {
+      setAdConsent(false);
       gtagSafe("consent", "update", { analytics_storage: "denied" });
       clearGaCookies();
     }
@@ -66,8 +77,8 @@
     box.setAttribute("role", "region");
     box.setAttribute("aria-label", "Cookie choices");
     box.innerHTML =
-      '<div class="in"><p>We use Google Analytics cookies to count visits, only if you accept. ' +
-      'The Google script loads only after Accept. ' +
+      '<div class="in"><p>Grid and Pit uses cookies only after you choose. Accept allows Google Analytics cookies that count visits, and it is the permission for advertising cookies used to serve and measure ads. ' +
+      'The analytics script loads only after Accept. This banner does not download an advertising script by itself. Reject keeps analytics and advertising cookies off. ' +
       '<a href="/privacy/#google-analytics">Privacy Policy</a></p>' +
       '<div class="b"><button type="button" class="acc">Accept</button>' +
       '<button type="button" class="rej">Reject</button></div></div>';

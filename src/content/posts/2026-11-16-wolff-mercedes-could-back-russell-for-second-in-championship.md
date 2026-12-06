@@ -2,8 +2,9 @@
 title: Wolff says Mercedes could throw their weight behind Russell in the fight for
   second place
 date: '2026-11-16T13:50:00.000Z'
-updatedAt: '2026-11-16T13:50:00.000Z'
+updatedAt: '2026-12-06'
 category: Teams
+label: analysis
 summary: With both titles won, Toto Wolff says Mercedes want George Russell to finish
   runner-up to Kimi Antonelli. Russell heads to Las Vegas third, 17 points behind
   Max Verstappen and one ahead of Lewis Hamilton.
@@ -63,6 +64,10 @@ Wolff warned that Mercedes have won only one of the last five races, Antonelli's
 
 The run-in starts at the Las Vegas Grand Prix this weekend, followed by Qatar and Abu Dhabi.
 
-## Our read
+## Analysis
 
-Analysis: team orders in the fight for second are now an option for Mercedes, as Antonelli has nothing left to win. The margins are small, though: one bad weekend could drop Russell behind Hamilton.
+The big titles are already settled, which is what makes the comment possible. Antonelli won the drivers' title in Mexico. Mercedes won the constructors' title in Brazil. Wolff, after Sao Paulo, said the team wants Russell to score the maximum and finish second, and that full backing could be a possibility. He also said they had not yet decided. "Could" is the word the report supports. It is not a statement that instructions are already in place for Las Vegas.
+
+The table Sky Sports gives is the reason the option is live. Verstappen is on 279, Russell on 262, Hamilton on 261, Leclerc on 249 and Norris on 246. Russell is third, one point ahead of Hamilton, and he has not won since Azerbaijan. A single weekend can reorder that group. Wolff's other point, that Mercedes have won only one of the last five races, Antonelli's Austin win, is the caution against assuming the car will simply deliver second.
+
+The last three rounds are also, in his telling, a learning exercise for next year's car and power unit. Those two aims can pull in different directions. The story does not say which one wins if they do. Qatar and Abu Dhabi remain after Las Vegas. The margin is the fact. The choice is still ahead.
