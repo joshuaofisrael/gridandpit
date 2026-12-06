@@ -1,15 +1,20 @@
 ---
 pagination:
-  data: collections.publicTagList
+  data: collections.keptTags
   size: 1
   alias: tag
   addAllPagesToCollections: true
 permalink: "/tags/{{ tag | slugify }}/"
 layout: layouts/section.njk
-# Tag listings are thin link lists: noindex + out of sitemap (AdSense low-value fix, 20 Nov 2026)
-noindex: true
-sitemapIgnore: true
+updatedAt: 2026-12-06
 ---
+{% set essay = tagEssays[tag] %}
+<div class="prose">
+  {% for paragraph in essay.paragraphs %}
+  <p>{{ paragraph }}</p>
+  {% endfor %}
+  <p>How a story earns a place in this list is set out in the <a href="{{ '/editorial-policy/' | url }}">editorial policy</a>.</p>
+</div>
 {% set stories = collections.publishedPosts | whereTag(tag) %}
 {% set emptyNote = "No published story uses this tag." %}
 {% include "partials/story-list.njk" %}

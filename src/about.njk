@@ -2,15 +2,34 @@
 layout: layouts/page.njk
 title: About
 seoTitle: About Grid and Pit
-summary: What Grid and Pit covers, how a story is sourced, and why every race time is given in ET, CT, MT and PT.
-updatedAt: 2026-10-27
+summary: What Grid and Pit covers, how a story is sourced and checked, and what the desk does not claim.
+updatedAt: 2026-12-06
 permalink: /about/
 ---
 <p class="brand-line">{{ site.brandLine }}</p>
-<p>{{ site.name }} is an independent Formula 1 news site for fans in the United States. We cover the news, the driver market, the teams, results, standings and the rules, and we convert every session time to Eastern, Central, Mountain and Pacific time. We keep hubs for the three American races, <a href="{{ '/hubs/las-vegas/' | url }}">Las Vegas</a>, <a href="{{ '/hubs/miami/' | url }}">Miami</a> and <a href="{{ '/hubs/austin/' | url }}">Austin</a>, and for <a href="{{ '/hubs/cadillac/' | url }}">Cadillac</a>, the American team. Stories carry the byline {{ site.author }}.</p>
+<p>{{ site.name }} is an independent Formula 1 news site for readers in the United States. The desk covers the news, the driver market, the teams, results, standings and the rules, and it converts every session time it publishes into Eastern, Central, Mountain and Pacific time. A lights out moment that is Sunday morning in Europe is often Saturday night in the United States, so a single European clock time is a poor way to tell an American reader when to sit down. Hubs gather what we have filed on the three American races, <a href="{{ '/hubs/las-vegas/' | url }}">Las Vegas</a>, <a href="{{ '/hubs/miami/' | url }}">Miami</a> and <a href="{{ '/hubs/austin/' | url }}">Austin</a>, and on <a href="{{ '/hubs/cadillac/' | url }}">Cadillac</a>, the American team. Stories carry the byline {{ site.author }}.</p>
+<p>That byline is the desk, not a pen name for a columnist and not a claim that a particular person watched the session from the paddock. Copy is written and checked as desk copy. We do not describe it as someone's season on the road, and we do not invent a credential, a quote or a scene to make a story feel closer to the garage.</p>
 <p>{{ site.disclaimerLine }}</p>
-<h2>How a story earns a place on the site</h2>
-<p>Every published story lists its sources with a title, a public URL, the publisher and a date, and the claims in the story link to those pages. The build fails if a story has no source list. Results and points are checked against the official classification. Rumor is labeled as rumor and attributed to the outlet that reported it.</p>
-<p>We do not invent quotes, results, times or events. If a fact is not in a source, it does not go in the story.</p>
-<h2>Standards</h2>
-<p>The publishing rules are on <a href="{{ '/sources-ethics/' | url }}">Sources &amp; Ethics</a>. A factual error is corrected on the article; how to send one is on <a href="{{ '/corrections/' | url }}">Corrections</a>. We do not publish a street address.</p>
+
+<h2>What the site is for</h2>
+<p>The reader we write for is following the season from home, often across a weekend that starts while they are at work and ends after midnight on the West Coast. They need the fact, the source, and the clock in their own zone. They do not need a second copy of a team's press release with the adjectives swapped, and they do not need a rumor written as if the seat were already filled.</p>
+<p>The desks are the way the archive is split. News is the day's reporting. The driver market is contracts, open seats and what a team has said on the record, with rumor labeled as rumor. Teams is what a team said and did, including Cadillac. Results is the classification, checked against the public result. Standings is the points table after a round. Rules explainers put a regulation into plain English. Race times is the timetable in the four US zones. A <a href="{{ '/guides/' | url }}">guide</a> is a longer reading aid that stays useful after the weekend is over. A hub is the file for one American race or for the American team.</p>
+<p>The site does not try to be the live timing screen, the official entry list or the stewards' notice board. Those documents remain the record. When we cite a number, the article points at the page that printed it. The <a href="{{ '/data/' | url }}">points table</a> on this site repeats figures that already appear in a published story, and it says so.</p>
+
+<h2>How a story is made</h2>
+<p>A story starts from a public page. That page might be a classification, a timetable, an FIA or team statement, or a report from a newsroom that was in the press conference. We read it, we write the account in our own sentences, and we keep any quote short and attributed. The source list at the foot of the article repeats the title, the URL, the publisher and the date. The build fails if that list is empty. That is a mechanical form of the same rule: no sources, no page.</p>
+<p>Claims in the story are meant to be checkable from those links. Results and points are checked against the classification or the standings table the story names. If two outlets disagree, the story says so instead of picking a number and hoping. A team statement is reported as the team's own account. A driver market report from another outlet stays attributed to that outlet until a team says the same thing in public.</p>
+<p>We do not invent quotes, results, times, prices or events. If a fact is not in a source, it does not go in the story. We also do not fill gaps with a plausible sentence. A missing detail stays missing, and the copy says what is not yet known when that absence matters.</p>
+
+<h2>How copy is reviewed</h2>
+<p>Before a story is published, the desk checks three things. The source links have to open onto a page that actually supports the sentence. The clock times have to match the timetable the story cites, then be converted into the four US zones. The wording has to stay no stronger than the source. "A team principal said the seat is open" is not the same sentence as "the seat is open," and the second sentence does not run unless a source supports it that plainly.</p>
+<p>Analysis is labeled. It can sort the facts, set them next to an earlier story on this site, or say what the reporting does not establish. It does not add a new number, a new quote or a new event. Opinion and speculation, when a piece is either of those, are labeled at the top. A label is not a substitute for the sources under the facts. The full standard is the <a href="{{ '/editorial-policy/' | url }}">editorial policy</a>, with the working rules also on <a href="{{ '/sources-ethics/' | url }}">Sources and Ethics</a>.</p>
+<p>After publication, the date line is the date of the last real change. That same date is the dateModified value in the page's structured data. A typo fix and a factual correction both move it. A story that has not been touched keeps the date it had.</p>
+
+<h2>What we leave out</h2>
+<p>The desk does not give health, legal or investment guidance, and it does not tell a reader what to do with their money on a race. A rules explainer is a reading aid, not a steward's decision and not advice about a protest. We do not publish a street address, a private phone number or a document a source did not already make public. Personal medical detail and private messages are out of bounds even when a rumor mentions them.</p>
+<p>Pictures are original illustrations made for the site. They do not show a real person, a real car or a real event, and they do not carry a series or team mark. The <a href="{{ '/image-policy/' | url }}">image policy</a> is the full account. If a photograph were used, it would be credited with its source and its license. That is not the current practice.</p>
+
+<h2>Corrections and how to reach the desk</h2>
+<p>A factual error is corrected on the article. The way to send one is the <a href="{{ '/corrections/' | url }}">corrections</a> page: the article URL, the passage, and a link to a public source. Tips are welcome when they point at a page a reader can open. A claim with nowhere to check it does not become a story. Messages go through the <a href="{{ '/contact/' | url }}">contact form</a>. We do not publish a street address, and we do not sell the message.</p>
+<p>The scope is honest and limited. Grid and Pit reports the season for American readers, in its own words, from public sources, with the clock in US time. It is not the series, not a team and not a complete record of every session ever run. If a weekend is thin in the archive, the hub says what is actually there.</p>

@@ -1,8 +1,9 @@
 ---
 title: Norris says a wet Las Vegas GP would be "scary" on Pirelli's current rain tyres
 date: '2026-11-17T14:10:00.000Z'
-updatedAt: '2026-11-17T14:10:00.000Z'
+updatedAt: '2026-12-06'
 category: News
+label: analysis
 summary: After the first fully wet weekend of the new rules in Sao Paulo, Lando Norris,
   Max Verstappen and Carlos Sainz say the intermediates lose grip when cold. Forecasts
   give a better than even chance of rain in Thursday's FP1.
@@ -63,3 +64,11 @@ Norris told Autosport that "when the tyres get cold, it's pretty nasty", adding 
 ## What to watch
 
 If FP1 is wet, expect teams to run long laps to find tyre temperature rather than chase lap times. A dry Saturday night race would make the issue a 2027 development question for Pirelli rather than a factor in Vegas.
+
+## Analysis
+
+The Brazil weekend is the evidence the drivers are using, and the story is careful about what that evidence was. Sao Paulo was the first fully wet qualifying and race under the 2026 cars. Qualifying stopped for more than an hour. The race started and finished on intermediates. Autosport says the tyres mostly sat in the right window, and that the stiffer intermediates struggled when cold, at the start of a stint and on laps to the grid.
+
+Las Vegas is offered as the opposite thermal problem, not as a forecast that the race will be wet. Interlagos heats tyres easily. Las Vegas, in the piece, is cold, with temperatures expected below 10C, and with no high speed corners to load the tyre. The rain chance above 50 percent is attached to Thursday practice, from forecasts other than the FIA's, which was not out yet. Drier weather is described as more likely after that.
+
+Norris, Verstappen and Sainz are arguing for a better wet tyre in 2027. Norris's "scary" and "horrible" are about a cold wet race if it happens, not a statement that Saturday will be wet. The watch item follows. A wet FP1 would be a temperature exercise. A dry race would leave the complaint as a 2027 development point for Pirelli, which is the narrower claim the reporting actually supports.

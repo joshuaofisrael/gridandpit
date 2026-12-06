@@ -3,7 +3,13 @@ layout: layouts/section.njk
 title: Archive
 summary: Every published story, newest first.
 permalink: /archive/
+updatedAt: 2026-12-06
 ---
+<div class="prose">
+  {% for paragraph in pageEssays.archive %}
+  <p>{{ paragraph }}</p>
+  {% endfor %}
+</div>
 {% set stories = collections.publishedPosts %}
 {% set emptyNote = "No story has been published yet." %}
 {% include "partials/story-list.njk" %}

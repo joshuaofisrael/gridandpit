@@ -7,11 +7,18 @@ pagination:
 kind: hub
 permalink: "/hubs/{{ hubItem.slug }}/"
 layout: layouts/page.njk
+updatedAt: 2026-12-06
 eleventyComputed:
   title: "{{ hubItem.title }}"
   summary: "{{ hubItem.intro }}"
 ---
-{% set stories = collections.posts | whereTag(hubItem.tag) %}
+<div class="prose">
+  {% for paragraph in pageEssays.hubs[hubItem.slug] %}
+  <p>{{ paragraph }}</p>
+  {% endfor %}
+</div>
+{% set hubTags = hubItem.tags or [hubItem.tag] %}
+{% set stories = collections.posts | whereAnyTag(hubTags) %}
 {% set emptyNote = "No " ~ hubItem.name ~ " story has been published yet. This hub fills as stories are filed." %}
 {% include "partials/story-list.njk" %}
 <nav class="related" aria-label="Other hubs">

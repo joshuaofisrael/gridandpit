@@ -1,8 +1,9 @@
 ---
 title: '"Nobody wanted to be at the front": the tow game that wrecked Ferrari''s Las Vegas qualifying'
 date: '2026-11-21T14:05:00.000Z'
-updatedAt: '2026-11-21T14:05:00.000Z'
+updatedAt: '2026-12-06'
 category: News
+label: analysis
 summary: Slipstream tactics decided Las Vegas qualifying. George Russell says getting the tow right was "very high-risk", while Charles Leclerc and Lewis Hamilton both went out in Q2 and will start 11th and 12th before penalties.
 description: Slipstream tactics decided Las Vegas qualifying. George Russell says getting the tow right was "very high-risk", while Charles Leclerc and Lewis Hamilton both went out in Q2 and will start 11th and 12th before penalties.
 tags:
@@ -63,3 +64,9 @@ Leclerc had been best of the rest in Q1, but he ran deep on a quick lap in Q2 an
 ## Tonight's race
 
 The tow will matter again in the race, on a cold track with little dry running. Mercedes have Russell on the front row next to polesitter Max Verstappen, while Ferrari start from the middle of the pack and need a clean first lap. Our [qualifying report](/articles/2026-11-21-las-vegas-gp-qualifying-antonelli-fastest-five-place-penalty-verstappen-pole/) has the full grid story.
+
+## Analysis
+
+The useful distinction in this qualifying is between a lap that was quick in clean air and a lap that was quick because of the car ahead. Russell's account, in the Mercedes post, says the benefit was large and the timing was risky because the tow had to be taken late. The Formula1.com report puts the same behavior in Q1, with McLaren and Ferrari trying to arrange slipstreams, and in Q3, with several teams jostling on the out lap. Antonelli's lap, started a second behind another car and still the fastest, is the clearest example in that report that the tow could be worth more than the gap a driver gives up to take it.
+
+Ferrari's problem arrived a session earlier. Leclerc missed Q3 by just over a tenth after running deep, and Hamilton was half a second away after Turn 1. Those are the gaps the report gives. They are small enough that a tow, or the lack of one, can decide a cutoff, which is why Hamilton's struggle to find a tow belongs in the same story as the mistake. The race note follows from the grid the session produced: Russell on the front row beside Verstappen, Ferrari in the middle, and a cold track with little dry running beforehand. That is a reading of those facts. It is not a prediction of the result.

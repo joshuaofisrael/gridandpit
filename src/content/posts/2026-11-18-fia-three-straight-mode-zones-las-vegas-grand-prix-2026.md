@@ -2,8 +2,9 @@
 title: FIA confirms three Straight Mode zones for the Las Vegas GP, including the
   1.9km Strip run
 date: '2026-11-18T13:40:00.000Z'
-updatedAt: '2026-11-18T13:40:00.000Z'
+updatedAt: '2026-12-06'
 category: Rules Explainers
+label: analysis
 summary: The longest zone runs from after Turn 12 through the Turn 13 kink to Turn
   14. Overtake Mode detection is just after Turn 16, giving a chasing car within one
   second an extra 0.5MJ.
@@ -64,3 +65,11 @@ The number of zones has varied a lot this season. PlanetF1 counts five at the se
 ## Why it matters
 
 With a 1.9km straight in Zone 2 and Overtake Mode detection placed just before the final zone, the layout gives a following driver two chances to attack in the last part of the lap. That matters for anyone starting out of position this weekend, including Oscar Piastri, who is set for a 10-place grid penalty.
+
+## Analysis
+
+Three zones is a layout choice, and the story places each one. Zone 1 is a short link from after Turn 4 to before Turn 5. Zone 2 is the long one, after Turn 12, through the Turn 13 kink on the 1.9km straight, ending before Turn 14. Zone 3 runs after Turn 16 to Turn 17, with overtake mode detection just after Turn 16 and an extra 0.5MJ for a car within one second.
+
+The comparison PlanetF1 supplies is the season's range: five zones in Australia, none at Monaco, three here because the street circuit still has long straights. The 6.2km, 17 turn length is in that account. The racing point follows without a new number. A driver who starts behind has two chances at the end of the lap, the long straight and then the final zone with the detection point in front of it. That is why the piece connects the map to Piastri's 10 place drop.
+
+The zones do not remove the penalty. They describe the part of the lap where a recovery would have to happen. They also do not say the pass will be completed. The Hamilton clipping story, filed the next day, is the argument that a following car can still run out of electrical help before the move is done.

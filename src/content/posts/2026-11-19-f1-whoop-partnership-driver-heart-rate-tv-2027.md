@@ -1,8 +1,9 @@
 ---
 title: 'Drivers'' heart rates could be on your TV as early as 2027: F1 announces WHOOP partnership'
 date: '2026-11-19T17:00:00.000Z'
-updatedAt: '2026-11-19T17:00:00.000Z'
+updatedAt: '2026-12-06'
 category: News
+label: analysis
 summary: F1 has signed a partnership deal with wearables firm WHOOP. Drivers who sign up
   will wear its bands in the car, and data such as heart rate could feed TV graphics
   as early as 2027. F1 has not said how many drivers are in.
@@ -67,6 +68,10 @@ WHOOP chief executive Will Ahmed said: "For decades, fans have had incredible in
 
 The wording matters. F1 talks about insights delivered "in the right way in collaboration with the drivers", and is signing them one by one. Health data is personal, so expect drivers to have a say in what is shown. This weekend's race is covered in our [Las Vegas hub](/hubs/las-vegas/).
 
-## Our read
+## Analysis
 
-Analysis: heart rate overlays have worked in other sports because they turn effort into something viewers can see. In F1 the most interesting numbers may come from a start, a safety car restart or a last-lap defence, if drivers agree to share them.
+The reporting supports a limited claim. Autosport says drivers who sign up will wear the band in the car, and that heart rate can reach social graphics and the TV broadcast as early as 2027. F1 did not give a head count. Autosport's understanding is that deals are case by case and that a handful have signed. Ferrari's earlier arrangement, and the fact Hamilton and Leclerc already use the bands, is background. It is not a statement that either driver has agreed to the broadcast graphic.
+
+Ahmed's quote draws a line fans have not had in the coverage: the cars are shown in detail, and the effect of the race on the driver is shown less. The phrase in F1's announcement, select insights in collaboration with the drivers, is the constraint on that promise. Sleep, heart rate variability and VO2 max are in Autosport's description of the device. The story does not say all of those will be on the broadcast.
+
+The moments a viewer would actually want, a start, a restart, a last lap, only appear if the driver in that moment has agreed to share. Until the list of names is public, the graphic is a format, not a grid.

@@ -2,8 +2,9 @@
 title: 'Allison: cold tyres, not a broken car, behind Mercedes'' strange handling
   in Brazil'
 date: '2026-11-15T14:00:00.000Z'
-updatedAt: '2026-11-15T14:00:00.000Z'
+updatedAt: '2026-12-06'
 category: Teams
+label: analysis
 summary: Mercedes technical director James Allison says puddles stripped the heat
   from fresh slicks at Interlagos and that both drivers later overworked their rear
   intermediates, backing deputy team principal Bradley Lord's explanation.
@@ -64,4 +65,8 @@ When the rain returned late on, Allison said, both drivers were a little too agg
 
 Allison's comments follow deputy team principal Bradley Lord's debrief earlier in the week. Lord said the W17 was very oversteery and that it looked "just below the tyre temperature window", moving in and out of it in the damp, [Motorsport.com reported](https://www.motorsport.com/f1/news/mercedes-explains-unusual-car-behaviour-behind-kimi-antonellis-costly-brazil-spin/10873891/). He also noted that Mercedes had been the fastest car on track in parts of the race.
 
-Analysis: Mercedes had already won the constructors' title in Brazil, so this was about understanding rather than damage control. With Las Vegas next and cool night conditions likely, getting heat into the tyres will matter again.
+## Analysis
+
+The investigation answer is thermal, and it is broader than one car. Allison says puddles stripped surface temperature off tyres that had left the garage in blankets, that many drivers reported the same trouble, and that Verstappen was particularly vocal. Antonelli's spin at Turn 1 on lap 20 came after the switch from intermediates to slicks while he was leading. Flat spotting the tyres made the recovery harder. Allison says that once the car was stable the pace matched Norris. Russell's spin was at the pit exit. Later, both drivers were too aggressive on the throttle on a second set of intermediates while the track was still nearly dry, and the rears were damaged early.
+
+Lord's earlier debrief fits the same account rather than competing with it. The car was very oversteery and looked just below the tyre temperature window, moving in and out of it in the damp, and Mercedes were the fastest car in parts of the race. The constructors' title was already won in Brazil, so the value of the explanation is the mechanism, not the points. Las Vegas was the next night race, and the piece already flags cool conditions. The fact that travels is the one Allison described. Water on the surface can dump the temperature even when the blankets did their job. That part of Brazil can show up again without another Interlagos storm.

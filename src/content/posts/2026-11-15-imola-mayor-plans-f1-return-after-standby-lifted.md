@@ -2,8 +2,9 @@
 title: Imola's mayor vows to keep pushing for an F1 return after the circuit is stood
   down
 date: '2026-11-15T13:40:00.000Z'
-updatedAt: '2026-11-15T13:40:00.000Z'
+updatedAt: '2026-12-06'
 category: News
+label: analysis
 summary: Marco Panieri says the city and the Emilia-Romagna region will keep working
   to bring Formula 1 back, days after F1 confirmed it no longer needs Imola as a back-up
   for the season finale.
@@ -63,3 +64,11 @@ PlanetF1 adds that if those races are cancelled, no replacement will be sought a
 Panieri wrote that the city would have loved to share the moment with new world champion Kimi Antonelli, the teams and fans. He said Imola would keep working with Emilia-Romagna president Michele de Pascale, the region, ACI and other partners to promote the area's Motor Valley and show it is ready to host F1.
 
 Imola's previous contract expired after 2025. The circuit hosted the San Marino Grand Prix from 1981 to 2006 and returned in 2020, PlanetF1 notes, though the 2023 race was cancelled because of flooding. It is not yet clear whether Imola wants an annual slot or a rotating one.
+
+## Analysis
+
+This is a standby that was stood down, plus a mayor who says the campaign continues. The Race's account is the operational one. Imola was the fallback finale on 6 December if Qatar on 29 November or Abu Dhabi on 6 December could not be held. F1 was willing to cover an estimated 10 to 15 million dollars. This week it said the original plan stands, the Middle East races stay under review, and if those races are later cancelled no replacement will be sought. In that case Las Vegas would be the finale.
+
+That last condition is the part a US reader should not skip. The season ending in Nevada is conditional. It is not the plan F1 said it is content to continue. Panieri's comments, via PlanetF1, are the local answer: the city keeps working with the region, ACI and others, and it wanted the moment with the new champion. The previous contract had expired after 2025. The historical notes in the report, a long San Marino run, a return in 2020, and a 2023 cancellation after flooding, explain why the mayor is talking about a comeback rather than a date.
+
+The story is explicit that an annual slot and a rotating slot are both unstated. Nothing in the two sources awards Imola a race.

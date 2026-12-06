@@ -1,5 +1,9 @@
 import fs from "node:fs";
+import path from "node:path";
+import slugify from "@sindresorhus/slugify";
 import site from "./src/_data/site.js";
+import tagEssays from "./src/_data/tag-essays.js";
+import { categoryRedirects, tagRedirects } from "./lib/tag-routing.js";
 import { coerceDate, formatDisplayDate, isAwaitingPublish, isFreshNews, toIso, toRfc822 } from "./lib/dates.js";
 import { freshNewsPosts, renderNewsSitemap } from "./lib/news-sitemap.js";
 import { absoluteUrl, pathPrefixFromSiteUrl, prefixRootUrls } from "./lib/site-url.js";
@@ -44,6 +48,35 @@ function isListedPost(post) {
   if (post?.data?.sample === true || post?.data?.draft === true) return false;
   if (!includeDrafts && isAwaitingPublish(post?.data?.publishAt)) return false;
   return true;
+}
+
+function tagSlug(value) {
+  return slugify(String(value), { decamelize: false });
+}
+
+function articleUrl(post) {
+  const input = post?.inputPath || post?.page?.inputPath || "";
+  return `/articles/${path.basename(input, ".md")}/`;
+}
+
+function tagsOnListedPosts(api) {
+  const map = new Map();
+  for (const post of api.getFilteredByGlob("src/content/posts/**/*.md")) {
+    if (!isListedPost(post)) continue;
+    for (const tag of post.data.tags || []) {
+      if (typeof tag !== "string" || !tag.trim() || tag === "post") continue;
+      const key = tag.trim();
+      if (!map.has(key)) map.set(key, []);
+      map.get(key).push(post);
+    }
+  }
+  return map;
+}
+
+function essayWords(tag) {
+  const paragraphs = tagEssays[tag]?.paragraphs;
+  if (!Array.isArray(paragraphs)) return 0;
+  return paragraphs.join(" ").split(/\s+/).filter(Boolean).length;
 }
 
 function pageContext(bound) {
@@ -115,6 +148,18 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("whereTag", (posts, tag) =>
     (posts || []).filter((post) => (post.data.tags || []).includes(tag)),
   );
+  eleventyConfig.addFilter("whereAnyTag", (posts, tags) => {
+    const wanted = new Set(tags || []);
+    const seen = new Set();
+    return (posts || []).filter((post) => {
+      const id = post.url || post.inputPath;
+      if (seen.has(id)) return false;
+      const hit = (post.data.tags || []).some((tag) => wanted.has(tag));
+      if (!hit) return false;
+      seen.add(id);
+      return true;
+    });
+  });
   eleventyConfig.addFilter("categorySlug", (name) => {
     const desk = site.categories.find((category) => category.name === name);
     return desk?.slug || "";
@@ -183,6 +228,31 @@ export default function (eleventyConfig) {
       }
     }
     return [...tags].sort((a, b) => a.localeCompare(b, "en"));
+  });
+  eleventyConfig.addCollection("keptTags", (api) => {
+    const missing = [];
+    const kept = [];
+    for (const [tag, posts] of tagsOnListedPosts(api)) {
+      if (posts.length < 2 || tagRedirects[tag]) continue;
+      const words = essayWords(tag);
+      if (words < 80) missing.push(`${tag} (${words} words)`);
+      else kept.push(tag);
+    }
+    if (missing.length) {
+      throw new Error(`Tag pages need a unique essay of at least 80 words:\n${missing.join("\n")}`);
+    }
+    return kept.sort((a, b) => a.localeCompare(b, "en"));
+  });
+  eleventyConfig.addCollection("redirects", (api) => {
+    const rows = categoryRedirects.map(([slug, to]) => ({ from: `/category/${slug}/`, to }));
+    for (const [tag, posts] of tagsOnListedPosts(api)) {
+      if (tagRedirects[tag]) {
+        rows.push({ from: `/tags/${tagSlug(tag)}/`, to: tagRedirects[tag] });
+      } else if (posts.length === 1) {
+        rows.push({ from: `/tags/${tagSlug(tag)}/`, to: articleUrl(posts[0]) });
+      }
+    }
+    return rows;
   });
 
   eleventyConfig.addTransform("prefix-root-urls", (content, outputPath) => {
