@@ -20,7 +20,7 @@ const site = {
   indexNowKey: "10d3bdeced9fa851daa244cebaa232c1",
   // Cookieless Cloudflare Web Analytics token. Empty until a Web Analytics site exists for gridandpit.com.
   cloudflareAnalyticsToken: "eac63f2b5dbc4539a2d95249baab6472",
-  // GA4 measurement ID (G-XXXXXXXXXX). Empty until created. GA4 loads only after consent.
+  // GA4 measurement ID (G-XXXXXXXXXX). The tag loads on every HTML page.
   ga4MeasurementId: "G-NDXEC5ZZZL",
   adsenseClient: "",
   disclaimerLine:

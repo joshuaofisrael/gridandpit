@@ -6,7 +6,40 @@
 <meta name="theme-color" content="#07131F">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; font-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com https://www.googletagmanager.com; img-src 'self' data: https://www.google-analytics.com https://www.googletagmanager.com; connect-src https://cloudflareinsights.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action {% if formAction %}{{ formAction }}{% else %}'none'{% endif %}; frame-ancestors 'none'">
-<script>window.__gpGaId={{ site.ga4MeasurementId | dump | safe }};window.dataLayer=window.dataLayer||[];window.gtag=function(){window.dataLayer.push(arguments);};gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",analytics_storage:"denied",functionality_storage:"denied",personalization_storage:"denied",security_storage:"granted",wait_for_update:500});</script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag("consent", "default", {
+    ad_storage: "denied",
+    ad_user_data: "denied",
+    ad_personalization: "denied",
+    analytics_storage: "denied",
+    region: ["AT","BE","BG","CY","CZ","DE","DK","EE","ES","FI","FR","GR","HR","HU","IE","IS","IT","LI","LT","LU","LV","MT","NL","NO","PL","PT","RO","SE","SI","SK","GB","CH"],
+    wait_for_update: 500
+  });
+  gtag("consent", "default", {
+    ad_storage: "denied",
+    ad_user_data: "denied",
+    ad_personalization: "denied",
+    analytics_storage: "granted"
+  });
+  try {
+    var gpConsent = localStorage.getItem("mtm-analytics-consent");
+    if (gpConsent === "denied") {
+      gtag("consent", "update", { analytics_storage: "denied" });
+    } else if (gpConsent === "granted") {
+      gtag("consent", "update", { analytics_storage: "granted" });
+    }
+  } catch (e) {}
+  gtag("set", "ads_data_redaction", true);
+  gtag("set", "url_passthrough", false);
+  gtag("js", new Date());
+  gtag("config", {{ site.ga4MeasurementId | dump | safe }}, {
+    allow_google_signals: false,
+    allow_ad_personalization_signals: false
+  });
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id={{ site.ga4MeasurementId }}"></script>
 <script defer src="{{ '/assets/js/consent.js' | url }}"></script>
 {% set thinHub = false %}{% if kind == "topic" and desk and not (collections.posts | whereCategory(desk.name)).length %}{% set thinHub = true %}{% endif %}{% if kind == "hub" and hubItem and not (collections.posts | whereTag(hubItem.tag)).length %}{% set thinHub = true %}{% endif %}
 {% if draft or noindex or thinHub %}
