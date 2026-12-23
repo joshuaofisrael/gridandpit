@@ -1,0 +1,68 @@
+---
+pagination:
+  data: stewardsDecisions
+  size: 1
+  alias: decision
+  addAllPagesToCollections: true
+permalink: "/f1/stewards-decisions/{{ decision.slug }}/"
+layout: layouts/base.njk
+kind: stewards-decision
+updatedAt: 2026-12-23
+---
+<article class="stewards-decision">
+  <header class="page-head">
+    <p class="page-kicker">{% set iconName = "policy" %}{% include "partials/section-icon.njk" %} Stewards' decision</p>
+    <p class="stewards-kicker">
+      <span>{{ decision.season }}</span>
+      <span>{{ decision.race }}</span>
+      <span>{{ decision.session }}</span>
+      <time datetime="{{ decision.date }}">{{ decision.date | displayDate }}</time>
+    </p>
+    <h1>{{ decision.title }}</h1>
+    <p class="dek">{{ decision.summary }}</p>
+    <p class="last-updated">Last updated <time datetime="2026-12-23">23 December 2026</time></p>
+  </header>
+  {% include "partials/energy-divider.njk" %}
+
+  <section class="stewards-summary-card" aria-labelledby="summary-heading">
+    <h2 id="summary-heading">Decision summary</h2>
+    <dl class="stewards-facts">
+      <div><dt>Incident category</dt><dd>{{ decision.category }}</dd></div>
+      <div><dt>Drivers or parties</dt><dd>{{ decision.drivers | join(", ") }}</dd></div>
+      <div><dt>Teams</dt><dd>{{ decision.teams | join(", ") }}</dd></div>
+      <div><dt>Regulation cited</dt><dd>{{ decision.regulation }}</dd></div>
+      <div><dt>Penalty</dt><dd>{{ decision.penalty }}</dd></div>
+      <div><dt>Appeal status</dt><dd>{{ decision.appealStatus }}</dd></div>
+      <div><dt>Final outcome</dt><dd>{{ decision.finalOutcome }}</dd></div>
+    </dl>
+    <p class="stewards-card-actions">
+      <button type="button" class="stewards-share" data-share-url="{{ page.url }}" data-share-title="{{ decision.title }}" hidden>Copy share link</button>
+      <a href="{{ '/f1/stewards-decisions/' | url }}">Back to the archive</a>
+    </p>
+  </section>
+
+  <div class="prose">
+    <h2>What happened, in plain English</h2>
+    {% for paragraph in decision.explanation %}
+    <p>{{ paragraph }}</p>
+    {% endfor %}
+    <h2>Official documents</h2>
+    <p>Grid and Pit summarises the ruling. The stewards' own document is the record.</p>
+    <ul>
+      <li><a href="{{ decision.officialPdfUrl }}">{{ decision.documentTitle }}<span class="visually-hidden"> (external source)</span></a></li>
+      <li><a href="{{ decision.officialUrl }}">FIA documents page for this event or the official file<span class="visually-hidden"> (external source)</span></a></li>
+      {% if decision.relatedPdfUrl %}
+      <li><a href="{{ decision.relatedPdfUrl }}">{{ decision.relatedPdfTitle }}<span class="visually-hidden"> (external source)</span></a></li>
+      {% endif %}
+    </ul>
+    {% if decision.relatedArticles and decision.relatedArticles.length %}
+    <h2>Related Grid and Pit stories</h2>
+    <ul>
+      {% for article in decision.relatedArticles %}
+      <li><a href="{{ article.url | url }}">{{ article.title }}</a></li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+    <p>{{ site.disclaimerLine }}</p>
+  </div>
+</article>

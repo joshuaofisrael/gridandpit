@@ -1,7 +1,7 @@
 ---
 title: Norris wins wet Sao Paulo Grand Prix as Verstappen charges from P21 to second
 date: '2026-11-09'
-updatedAt: '2026-11-09'
+updatedAt: '2026-12-23'
 category: Results
 summary: 'Official classification: Norris won by 14.602s from Verstappen and Hadjar.
   Leclerc''s post-race penalty handed P7 to Lawson, and Hamilton finished ninth on
@@ -69,7 +69,7 @@ Arvid Lindblad (Racing Bulls), Fernando Alonso (Aston Martin), Franco Colapinto 
 
 ## Post-race penalties
 
-The stewards gave Antonelli and Bearman five-second penalties for unsafe releases, and Leclerc five seconds for causing a collision with Lawson. Leclerc had passed Lawson on the penultimate lap, so his penalty swapped the two back and gave Lawson seventh. Antonelli kept fifth.
+The stewards gave Antonelli and Bearman five-second penalties for unsafe releases, and Leclerc five seconds for causing a collision with Lawson. Leclerc had passed Lawson on the penultimate lap, so his penalty swapped the two back and gave Lawson seventh. Antonelli kept fifth. The Leclerc and Antonelli rulings are written up in the [stewards' decisions archive](/f1/stewards-decisions/).
 
 ## How the race unfolded
 

@@ -11,6 +11,9 @@ layout: layouts/section.njk
 ---
 {% set stories = collections.posts | whereCategory(desk.name) %}
 {% set emptyNote = "No story has been published in " ~ desk.name ~ " yet." %}
+{% if desk.slug == "rules" %}
+<p>For race-weekend rulings, see the <a href="{{ '/f1/stewards-decisions/' | url }}">F1 stewards' decisions archive</a>. Each entry links the official FIA document.</p>
+{% endif %}
 {% include "partials/story-list.njk" %}
 <nav class="related next-reads" aria-label="Other desks">
   <h2>Other desks</h2>

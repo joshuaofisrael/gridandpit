@@ -21,6 +21,9 @@
   {% include "partials/footer.njk" %}
   <script src="{{ '/assets/js/header.js' | url }}" defer></script>
   <script src="{{ '/assets/js/reveal.js' | url }}" defer></script>
+  {% if kind == "stewards-archive" or kind == "stewards-decision" %}
+  <script src="{{ '/assets/js/stewards-decisions.js' | url }}" defer></script>
+  {% endif %}
   {% if site.cloudflareAnalyticsToken %}<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ site.cloudflareAnalyticsToken }}"}'></script>{% endif %}
 </body>
 </html>

@@ -1,0 +1,118 @@
+---
+layout: layouts/base.njk
+permalink: /f1/stewards-decisions/
+title: F1 stewards' decisions
+seoTitle: F1 stewards' decisions archive
+summary: "A searchable reference of 15 FIA Formula 1 stewards' decisions: the incident, the rule cited, the penalty, any appeal, and the final outcome, with a link to the official document."
+kind: stewards-archive
+date: 2026-12-23
+updatedAt: 2026-12-23
+---
+{% set facets = stewardsDecisions | archiveFacets %}
+<article class="stewards-archive">
+  <header class="page-head">
+    <p class="page-kicker">{% set iconName = "policy" %}{% include "partials/section-icon.njk" %} Reference</p>
+    <h1>F1 stewards' decisions</h1>
+    <p class="dek">Fifteen race-weekend rulings, written in plain English. Each card names the incident, the regulation cited, the penalty, any appeal, and the final outcome. The official FIA document is linked. Grid and Pit does not republish those PDFs.</p>
+    <p class="last-updated">Last updated <time datetime="2026-12-23">23 December 2026</time></p>
+  </header>
+  {% include "partials/energy-divider.njk" %}
+
+  <div class="stewards-note prose">
+    <p>This is a reading aid for fans, not a substitute for the stewards' own wording. Penalties and classifications can still change if a later review or appeal is decided. Confirm anything that matters on the FIA document linked from each card.</p>
+    <p>{{ site.disclaimerLine }}</p>
+  </div>
+
+  <div class="stewards-toolbar" data-stewards-filters hidden>
+    <div class="stewards-search">
+      <label for="stewards-q">Search decisions</label>
+      <input id="stewards-q" name="q" type="search" autocomplete="off" placeholder="Driver, race, rule or penalty" data-stewards-q>
+    </div>
+    <div class="stewards-selects">
+      <div>
+        <label for="stewards-season">Season</label>
+        <select id="stewards-season" data-stewards-season>
+          <option value="">All seasons</option>
+          {% for season in facets.seasons %}
+          <option value="{{ season }}">{{ season }}</option>
+          {% endfor %}
+        </select>
+      </div>
+      <div>
+        <label for="stewards-race">Race</label>
+        <select id="stewards-race" data-stewards-race>
+          <option value="">All races</option>
+          {% for race in facets.races %}
+          <option value="{{ race }}">{{ race }}</option>
+          {% endfor %}
+        </select>
+      </div>
+      <div>
+        <label for="stewards-category">Category</label>
+        <select id="stewards-category" data-stewards-category>
+          <option value="">All categories</option>
+          {% for category in facets.categories %}
+          <option value="{{ category }}">{{ category }}</option>
+          {% endfor %}
+        </select>
+      </div>
+    </div>
+    <p class="stewards-count" data-stewards-count role="status">Showing {{ stewardsDecisions.length }} decisions</p>
+  </div>
+  <noscript>
+    <p class="stewards-noscript">Search and filters need JavaScript. Every decision is listed below, grouped by season, with a link to the full summary.</p>
+  </noscript>
+
+  <p class="stewards-empty" data-stewards-empty hidden>No decision matches those filters. Clear the search or choose All.</p>
+
+  <ol class="stewards-grid" data-stewards-list>
+    {% for decision in stewardsDecisions %}
+    <li class="stewards-card"
+        id="{{ decision.slug }}"
+        data-stewards-card
+        data-season="{{ decision.season }}"
+        data-race="{{ decision.race }}"
+        data-category="{{ decision.category }}"
+        data-search="{{ decision | decisionSearch }}">
+      <article>
+        <p class="stewards-kicker">
+          <span>{{ decision.season }}</span>
+          <span>{{ decision.race }}</span>
+          <span>{{ decision.session }}</span>
+        </p>
+        <h2><a href="{{ ('/f1/stewards-decisions/' ~ decision.slug ~ '/') | url }}">{{ decision.title }}</a></h2>
+        <p class="stewards-card-summary">{{ decision.summary }}</p>
+        <dl class="stewards-facts">
+          <div><dt>Category</dt><dd>{{ decision.category }}</dd></div>
+          <div><dt>Penalty</dt><dd>{{ decision.penalty }}</dd></div>
+          <div><dt>Appeal</dt><dd>{{ decision.appealStatus }}</dd></div>
+          <div><dt>Final outcome</dt><dd>{{ decision.finalOutcome }}</dd></div>
+        </dl>
+        <p class="stewards-card-actions">
+          <a href="{{ ('/f1/stewards-decisions/' ~ decision.slug ~ '/') | url }}">Open the summary</a>
+          <a href="{{ decision.officialPdfUrl }}">Official FIA PDF<span class="visually-hidden"> (external source)</span></a>
+          <button type="button" class="stewards-share" data-share-url="{{ ('/f1/stewards-decisions/' ~ decision.slug ~ '/') | url }}" data-share-title="{{ decision.title }}" hidden>Copy share link</button>
+        </p>
+      </article>
+    </li>
+    {% endfor %}
+  </ol>
+
+  <nav class="stewards-season-index" aria-label="Decisions by season">
+    <h2>Browse by season</h2>
+    <ul>
+      {% for season in facets.seasons %}
+      <li>
+        <strong>{{ season }}</strong>
+        <ul>
+          {% for decision in stewardsDecisions %}
+          {% if decision.season == season %}
+          <li><a href="{{ ('/f1/stewards-decisions/' ~ decision.slug ~ '/') | url }}">{{ decision.race }}: {{ decision.title }}</a></li>
+          {% endif %}
+          {% endfor %}
+        </ul>
+      </li>
+      {% endfor %}
+    </ul>
+  </nav>
+</article>

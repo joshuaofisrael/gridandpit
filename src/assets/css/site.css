@@ -2185,3 +2185,118 @@ main:focus { outline: none; }
 #mtm-consent button:focus-visible{outline:3px solid #b45309;outline-offset:2px}
 .consent-reopen{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer}
 .footer-note p{font-size:.85rem;margin:1rem 0 0}
+
+.stewards-note { margin-bottom: 1.25rem; }
+.stewards-toolbar {
+  display: grid;
+  gap: 0.85rem;
+  margin: 0 0 1.15rem;
+  padding: 0.95rem;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--card);
+}
+.stewards-toolbar[hidden] { display: none; }
+.stewards-search,
+.stewards-selects { display: grid; gap: 0.7rem; }
+.stewards-toolbar label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-family: var(--sans);
+  font-size: 0.92rem;
+  font-weight: 700;
+}
+.stewards-toolbar input,
+.stewards-toolbar select {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.45rem 0.7rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+}
+.stewards-count,
+.stewards-empty,
+.stewards-noscript { margin: 0; color: var(--muted); }
+.stewards-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.9rem;
+}
+.stewards-card article,
+.stewards-summary-card {
+  padding: 1rem 1.05rem;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--card);
+}
+.stewards-card[hidden] { display: none; }
+.stewards-kicker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.75rem;
+  margin: 0 0 0.45rem;
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+.stewards-card h2 {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 1.25rem;
+  line-height: 1.25;
+}
+.stewards-card h2 a { color: var(--ink); }
+.stewards-card-summary { margin: 0.55rem 0 0; }
+.stewards-facts {
+  display: grid;
+  gap: 0.65rem;
+  margin: 0.85rem 0 0;
+}
+.stewards-facts div { margin: 0; }
+.stewards-facts dt {
+  font-family: var(--sans);
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.stewards-facts dd { margin: 0.15rem 0 0; }
+.stewards-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem 1rem;
+  align-items: center;
+  margin: 0.95rem 0 0;
+  font-family: var(--sans);
+  font-weight: 700;
+}
+.stewards-share {
+  min-height: 44px;
+  padding: 0.25rem 0.85rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-weight: 700;
+  cursor: pointer;
+}
+.stewards-share[hidden] { display: none; }
+.stewards-season-index { margin-top: 2rem; }
+.stewards-season-index ul { padding-left: 1.15rem; }
+.stewards-season-index > ul { list-style: none; padding-left: 0; }
+.stewards-season-index > ul > li { margin: 0.85rem 0; }
+.stewards-decision .stewards-summary-card { margin-bottom: 1.25rem; }
+
+@media (min-width: 720px) {
+  .stewards-selects { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .stewards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stewards-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

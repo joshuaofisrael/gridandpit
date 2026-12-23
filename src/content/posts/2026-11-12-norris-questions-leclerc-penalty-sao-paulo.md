@@ -1,7 +1,7 @@
 ---
 title: Norris questions Leclerc's five-second Sao Paulo penalty for contact with Lawson
 date: '2026-11-12T13:15:00.000Z'
-updatedAt: '2026-11-12T13:15:00.000Z'
+updatedAt: '2026-12-23T12:00:00.000Z'
 category: News
 summary: Race winner Lando Norris said on a Twitch stream that Charles Leclerc's late
   contact with Liam Lawson at Interlagos was 'just racing', disagreeing with the stewards
@@ -68,4 +68,4 @@ The same stewards also gave five-second penalties to Kimi Antonelli and Ollie Be
 
 **Analysis:** Norris's view does not change the result, and drivers often disagree with stewards about contact in wet conditions. It does add a race winner's voice to a debate over where hard racing ends, and the swap moved Lawson up to seventh as Racing Bulls fight to hold fifth in the constructors' standings. Racing Bulls kept Lawson for 2027 on Thursday.
 
-Our full [Sao Paulo race report](/articles/2026-11-09-norris-wins-sao-paulo-verstappen-second/) has the final classification.
+Our full [Sao Paulo race report](/articles/2026-11-09-norris-wins-sao-paulo-verstappen-second/) has the final classification. The stewards' ruling, the rule they cited and the later classification are also in the [stewards' decisions archive](/f1/stewards-decisions/2026-sao-paulo-leclerc-lawson-collision/).

@@ -17,7 +17,9 @@ import {
 import { metaDescription } from "./lib/meta-description.js";
 import { presentDashboard, validateDashboard } from "./lib/dashboard.js";
 import { formatValidationErrors, validatePostsDir } from "./lib/validate-posts.js";
+import { archiveFacets, decisionSearchText, validateDecisions } from "./lib/stewards-decisions.js";
 import dashboard from "./src/_data/dashboard.js";
+import stewardsDecisions from "./src/_data/stewardsDecisions.js";
 
 const pathPrefix = pathPrefixFromSiteUrl(site.url);
 const includeDrafts = process.env.ELEVENTY_ENV === "development";
@@ -139,6 +141,8 @@ export default function (eleventyConfig) {
   });
   eleventyConfig.addFilter("metaDescription", (summary) => metaDescription(summary, site.description));
   eleventyConfig.addFilter("presentDashboard", (data) => presentDashboard(data));
+  eleventyConfig.addFilter("archiveFacets", (decisions) => archiveFacets(decisions));
+  eleventyConfig.addFilter("decisionSearch", (decision) => decisionSearchText(decision));
   eleventyConfig.addFilter("newsroomPosts", (posts) =>
     (posts || [])
       .filter((post) => isListedPost(post))
@@ -206,6 +210,12 @@ export default function (eleventyConfig) {
     if (!dashboardCheck.ok) {
       throw new Error(
         `Dashboard figures failed the source check:\n${dashboardCheck.errors.map((error) => `- ${error}`).join("\n")}`,
+      );
+    }
+    const stewardsCheck = validateDecisions(stewardsDecisions);
+    if (!stewardsCheck.ok) {
+      throw new Error(
+        `Stewards decisions archive failed the source check:\n${stewardsCheck.errors.map((error) => `- ${error}`).join("\n")}`,
       );
     }
   });

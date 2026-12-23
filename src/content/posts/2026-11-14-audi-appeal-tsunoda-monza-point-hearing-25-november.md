@@ -1,7 +1,7 @@
 ---
 title: Audi's appeal over Tsunoda's Monza point to be heard by the FIA on 25 November
 date: '2026-11-14T13:55:00.000Z'
-updatedAt: '2026-11-14T13:55:00.000Z'
+updatedAt: '2026-12-23T12:00:00.000Z'
 category: Results
 summary: The FIA International Court of Appeal will hear Audi's case in Paris. If
   it succeeds, Gabriel Bortoleto could move into 10th place and take the final point
@@ -62,3 +62,7 @@ Audi argued that this triggered Article B5.9.4 of the Sporting Regulations, whic
 Tsunoda finished 10th and kept the point, the only one he scored in his three rounds with Racing Bulls this season. Gabriel Bortoleto was 11th for Audi. If the appeal succeeds, GPblog says, Bortoleto could inherit the final points-paying place.
 
 Analysis: one point rarely changes much on its own, but in a tight midfield fight it can shift constructors' positions and the prize money attached to them, which helps explain why Audi has taken the case to the FIA's top tribunal two months after the race.
+
+## What happened next
+
+The International Court of Appeal heard Audi's case on 25 November and, on 27 November, dismissed the appeal and upheld the stewards. Tsunoda kept 10th and the point. The [stewards' decision summary](/f1/stewards-decisions/2026-monza-tsunoda-extra-formation-lap/) has the original ruling, the appeal outcome and links to the FIA documents.

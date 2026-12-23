@@ -1,7 +1,7 @@
 ---
 title: "Mexico City Grand Prix 2026 results: Verstappen wins as Antonelli becomes F1 champion"
 date: 2026-11-02
-updatedAt: 2026-11-02
+updatedAt: 2026-12-23
 category: Results
 summary: "Max Verstappen won the Mexico City Grand Prix by 0.799 seconds from Lewis Hamilton, but third place was enough for Kimi Antonelli to clinch the 2026 title, the youngest champion in F1 history. Full standings after Mexico City are inside."
 description: "Mexico City GP 2026 result: Verstappen beats Hamilton by 0.799s, Antonelli third and champion. Standings after Mexico: Antonelli 380, Verstappen 261, Hamilton 259."
@@ -77,7 +77,7 @@ It was Verstappen's third win of the season and his third in the last four Grand
 
 The race was stopped under red flag after Cadillac's Valtteri Bottas crashed, and the field restarted from a standing start, the [official Formula 1 report says](https://www.formula1.com/en/latest/article/antonelli-crowned-youngest-ever-f1-champion-as-verstappen-wins-eventful-mexico-city-grand-prix.xpMMeef0KmRURs9IDs3LH). A late Safety Car followed a collision between Arvid Lindblad and Oscar Piastri, which bunched the field again before the restart, [BBC Sport reported](https://www.bbc.com/sport/formula1/articles/cv62y1e6wly6o).
 
-Ferrari's Charles Leclerc led early after passing Hamilton on the opening lap, but he served a five second penalty during his pit stop, which handed the lead to Verstappen, [Formula 1's report says](https://www.formula1.com/en/latest/article/antonelli-crowned-youngest-ever-f1-champion-as-verstappen-wins-eventful-mexico-city-grand-prix.xpMMeef0KmRURs9IDs3LH). [Autosport](https://www.autosport.com/f1/news/how-ferraris-loss-became-verstappens-gain-at-f1s-mexico-gp/10870831/) called it a day when Ferrari threw away its own chance of victory while Verstappen made the most of the chaos around him.
+Ferrari's Charles Leclerc led early after passing Hamilton on the opening lap, but he served a five second penalty during his pit stop, which handed the lead to Verstappen, [Formula 1's report says](https://www.formula1.com/en/latest/article/antonelli-crowned-youngest-ever-f1-champion-as-verstappen-wins-eventful-mexico-city-grand-prix.xpMMeef0KmRURs9IDs3LH). The [stewards' decision summary](/f1/stewards-decisions/2026-mexico-leclerc-hamilton-turn-4/) sets out why the penalty was five seconds rather than 10. [Autosport](https://www.autosport.com/f1/news/how-ferraris-loss-became-verstappens-gain-at-f1s-mexico-gp/10870831/) called it a day when Ferrari threw away its own chance of victory while Verstappen made the most of the chaos around him.
 
 Pirelli's post race report says Verstappen ran a two stop strategy, Medium tires to a new set of Softs on lap 27, then another Soft after the red flag, and that he held off Hamilton's late pressure to the finish, according to [Pirelli](https://press.pirelli.com/the-champions-podium-verstappen-wins-in-mexico-as-kimi-secures-the-title/). Antonelli started on Softs, switched to Mediums on lap 43 and fitted a used set of Softs at the restart, a strategy [Pirelli said](https://press.pirelli.com/the-champions-podium-verstappen-wins-in-mexico-as-kimi-secures-the-title/) was enough to secure third place and the title.
 

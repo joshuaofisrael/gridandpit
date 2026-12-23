@@ -1,7 +1,7 @@
 ---
 title: F1 is finally getting full-time stewards, and the FIA wants up to 15 of them
 date: '2026-11-20T13:50:00.000Z'
-updatedAt: '2026-11-20T13:50:00.000Z'
+updatedAt: '2026-12-23T12:00:00.000Z'
 category: News
 summary: The FIA will start bringing full-time stewards into Formula 1 during the
   2027 season, building toward a department of 12 to 15. Part-time and driver stewards
@@ -73,4 +73,4 @@ The reaction in Las Vegas was positive. [Motorsport.com](MSV8) reports that McLa
 
 ## What we don't know
 
-The FIA has not said how many stewards will be hired in 2027, at which races they will start, or what the programme costs. Rule changes are also under discussion elsewhere, including the [straight-line energy clipping fix](/articles/2026-11-19-fia-considers-2027-change-high-speed-deployment-clipping-hamilton/) we covered on Thursday.
+The FIA has not said how many stewards will be hired in 2027, at which races they will start, or what the programme costs. Rule changes are also under discussion elsewhere, including the [straight-line energy clipping fix](/articles/2026-11-19-fia-considers-2027-change-high-speed-deployment-clipping-hamilton/) we covered on Thursday. For past rulings, including collisions, track limits and appeals, see the [stewards' decisions archive](/f1/stewards-decisions/).
