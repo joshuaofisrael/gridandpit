@@ -2,7 +2,7 @@
 title: Mercedes clinch 2026 constructors' title in Sao Paulo despite spins for both
   drivers
 date: '2026-11-09'
-updatedAt: '2026-11-09'
+updatedAt: '2026-12-23'
 category: Standings
 summary: Russell's fourth and Antonelli's fifth at Interlagos sealed Mercedes' first
   constructors' championship since 2021, one weekend after Antonelli won the drivers'
@@ -68,6 +68,6 @@ When rain returned late in the race, both Mercedes pitted for intermediates. Rus
 
 ## Penalty does not change the result
 
-After the race, the stewards gave Antonelli a five-second penalty for an unsafe release at his final stop, where he pulled into the path of an Alpine. He stayed fifth in the [official classification](https://www.formula1.com/en/results/2026/races/1299/brazil/race-result), so the title result was unaffected. Russell scored 12 points and Antonelli 10.
+After the race, the stewards gave Antonelli a five-second penalty for an unsafe release at his final stop, where he pulled into the path of an Alpine. He stayed fifth in the [official classification](https://www.formula1.com/en/results/2026/races/1299/brazil/race-result), so the title result was unaffected. Russell scored 12 points and Antonelli 10. The [stewards' decision summary](/f1/stewards-decisions/2026-sao-paulo-antonelli-unsafe-release/) links the FIA document.
 
 With the drivers' and constructors' titles both settled, the remaining rounds start with Las Vegas on November 20-22.

@@ -59,7 +59,8 @@ layout: layouts/base.njk
   <div class="prose">
     {{ content | insertBodyImages(images) | insertAfterParagraph(midBlock) | safe }}
   </div>
-  {% if (category | isNewsDesk) or follow.length or background.length or matchedHubs.length %}
+  {% set showStewardsArchive = tags and ("stewards" in tags or "grid-penalty" in tags or "fia" in tags) %}
+  {% if (category | isNewsDesk) or follow.length or background.length or matchedHubs.length or showStewardsArchive %}
   <section class="story-follow" aria-labelledby="follow-heading">
     {% if (category | isNewsDesk) or follow.length %}
     <h2 id="follow-heading">What happened next</h2>
@@ -80,6 +81,9 @@ layout: layouts/base.njk
       {% for hub in matchedHubs %}
       <li><a href="{{ ('/hubs/' ~ hub.slug ~ '/') | url }}">{{ hub.title }}</a></li>
       {% endfor %}
+      {% if tags and ("stewards" in tags or "grid-penalty" in tags or "fia" in tags) %}
+      <li><a href="{{ '/f1/stewards-decisions/' | url }}">F1 stewards' decisions archive</a></li>
+      {% endif %}
     </ul>
     {% endif %}
     {% else %}
@@ -93,6 +97,9 @@ layout: layouts/base.njk
       {% for hub in matchedHubs %}
       <li><a href="{{ ('/hubs/' ~ hub.slug ~ '/') | url }}">{{ hub.title }}</a></li>
       {% endfor %}
+      {% if tags and ("stewards" in tags or "grid-penalty" in tags or "fia" in tags) %}
+      <li><a href="{{ '/f1/stewards-decisions/' | url }}">F1 stewards' decisions archive</a></li>
+      {% endif %}
     </ul>
     {% endif %}
   </section>

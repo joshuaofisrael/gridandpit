@@ -1,7 +1,7 @@
 ---
 title: "Verstappen and Lawson each drop one grid place for their Mexico City practice clash"
 date: 2026-10-31
-updatedAt: 2026-10-31
+updatedAt: 2026-12-23
 category: News
 summary: "The stewards gave Max Verstappen and Liam Lawson a one place grid drop and one penalty point each after the two made contact in the stadium section during second practice in Mexico City."
 description: "Why Verstappen and Lawson got one place grid drops for the Mexico City GP: the stewards' reasons, what both drivers said, and the Racing Bulls seat angle."
@@ -74,4 +74,4 @@ The BBC points out that Lawson is one of three drivers in contention for two Rac
 
 ## What it means on Sunday
 
-A one place drop rarely changes a race on its own, but overtaking is hard in Mexico City's thin air, which we explain in [turbo lag and thin air](/articles/2026-10-30-mexico-city-altitude-turbo-lag-explained/). The full Friday order is in [our practice report](/articles/2026-10-31-mexico-city-practice-leclerc-tops-both-sessions/). Valtteri Bottas has a much bigger drop to deal with, covered in [our story on his power unit penalty](/articles/2026-10-31-bottas-back-of-grid-mexico-power-unit-penalty/).
+A one place drop rarely changes a race on its own, but overtaking is hard in Mexico City's thin air, which we explain in [turbo lag and thin air](/articles/2026-10-30-mexico-city-altitude-turbo-lag-explained/). The full Friday order is in [our practice report](/articles/2026-10-31-mexico-city-practice-leclerc-tops-both-sessions/). Valtteri Bottas has a much bigger drop to deal with, covered in [our story on his power unit penalty](/articles/2026-10-31-bottas-back-of-grid-mexico-power-unit-penalty/). The stewards' documents and a plain-English summary are in the [stewards' decisions archive](/f1/stewards-decisions/2026-mexico-verstappen-lawson-practice/).

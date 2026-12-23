@@ -1,7 +1,7 @@
 ---
 title: The F1 Formation Lap and Race Start, Step by Step
 date: '2026-11-11'
-updatedAt: '2026-11-11'
+updatedAt: '2026-12-23'
 category: Rules Explainers
 summary: 'What happens between the grid countdown and lights out in Formula 1: the
   10-minute to 15-second signals, the formation lap rules, five red lights, aborted
@@ -87,7 +87,7 @@ If a car is immobilised after the formation lap has started, the driver must imm
 
 ### Extra formation lap
 
-If a problem could endanger the start but doesn't require a full abort, the Race Director can call an **extra formation lap**. Orange lights come on, a board reads "EXTRA FORMATION LAP", and two seconds later the green lights send the field round again. The driver who caused it must start from the pit lane. **Each extra formation lap shortens the race by one lap.**
+If a problem could endanger the start but doesn't require a full abort, the Race Director can call an **extra formation lap**. Orange lights come on, a board reads "EXTRA FORMATION LAP", and two seconds later the green lights send the field round again. The driver who caused it must start from the pit lane. **Each extra formation lap shortens the race by one lap.** A 2026 Monza case, where the stewards took no further action and Audi's later appeal failed, is in the [stewards' decisions archive](/f1/stewards-decisions/2026-monza-tsunoda-extra-formation-lap/).
 
 ### Aborted start
 
