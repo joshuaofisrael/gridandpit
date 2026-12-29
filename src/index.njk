@@ -2,7 +2,7 @@
 layout: layouts/base.njk
 kind: home
 permalink: /
-updatedAt: 2026-10-25
+updatedAt: 2026-12-29
 ---
 <header class="masthead photo-hero">
   <div class="photo-hero-media">
@@ -74,7 +74,7 @@ updatedAt: 2026-10-25
       <h2 id="publishing-heading">{% set iconName = "policy" %}{% include "partials/section-icon.njk" %} American hubs</h2>
       <ul class="process">
         {% for hub in site.hubs %}<li><a href="{{ ('/hubs/' ~ hub.slug ~ '/') | url }}">{{ hub.title }}</a></li>{% endfor %}
-        <li><a href="{{ '/data/' | url }}">Points table after Austin</a></li>
+        <li><a href="{{ '/data/' | url }}">Final 2026 points table</a></li>
       </ul>
       <p class="panel-note">{{ site.disclaimerLine }}</p>
       </section>
