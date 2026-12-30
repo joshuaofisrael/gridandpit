@@ -6,7 +6,8 @@ pagination:
   addAllPagesToCollections: true
 permalink: "/tags/{{ tag | slugify }}/"
 layout: layouts/section.njk
-# Tag listings are thin link lists: noindex + out of sitemap (AdSense low-value fix, 20 Nov 2026)
+# Tag listings stay noindex and out of the sitemap (AdSense low-value fix, 20 Nov 2026).
+# They must remain followable so crawlers can still reach the stories listed here.
 noindex: true
 sitemapIgnore: true
 ---

@@ -74,9 +74,19 @@ updatedAt: 2026-10-25
       <h2 id="publishing-heading">{% set iconName = "policy" %}{% include "partials/section-icon.njk" %} American hubs</h2>
       <ul class="process">
         {% for hub in site.hubs %}<li><a href="{{ ('/hubs/' ~ hub.slug ~ '/') | url }}">{{ hub.title }}</a></li>{% endfor %}
-        <li><a href="{{ '/data/' | url }}">Points table after Austin</a></li>
+        <li><a href="{{ '/data/' | url }}">Points table</a></li>
       </ul>
       <p class="panel-note">{{ site.disclaimerLine }}</p>
+      </section>
+      <section aria-labelledby="reference-heading">
+      <h2 id="reference-heading">{% set iconName = "rules" %}{% include "partials/section-icon.njk" %} Reference</h2>
+      <ul class="process">
+        <li><a href="{{ '/topics/results/' | url }}">F1 race results</a></li>
+        <li><a href="{{ '/topics/rules/' | url }}">F1 regulations and rules</a></li>
+        <li><a href="{{ '/articles/2026-11-03-f1-points-system-explained/' | url }}">Points system explained</a></li>
+        <li><a href="{{ '/articles/2026-10-27-f1-2027-calendar-us-races/' | url }}">2027 calendar and US race dates</a></li>
+        <li><a href="{{ '/data/' | url }}">Drivers' and constructors' points</a></li>
+      </ul>
       </section>
     </aside>
   </div>

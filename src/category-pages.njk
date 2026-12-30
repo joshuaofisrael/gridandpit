@@ -6,6 +6,7 @@ pagination:
   addAllPagesToCollections: true
 permalink: "/category/{{ desk.slug }}/"
 sitemapIgnore: true
+noindex: true
 layout: layouts/section.njk
 ---
 {% set stories = collections.posts | whereCategory(desk.name) %}

@@ -10,7 +10,7 @@
 <script defer src="{{ '/assets/js/consent.js' | url }}"></script>
 {% set thinHub = false %}{% if kind == "topic" and desk and not (collections.posts | whereCategory(desk.name)).length %}{% set thinHub = true %}{% endif %}{% if kind == "hub" and hubItem and not (collections.posts | whereTag(hubItem.tag)).length %}{% set thinHub = true %}{% endif %}
 {% if draft or noindex or thinHub %}
-<meta name="robots" content="noindex, nofollow">
+<meta name="robots" content="noindex, follow">
 {% else %}
 <meta name="robots" content="index, follow">
 {% endif %}
