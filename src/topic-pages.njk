@@ -9,6 +9,30 @@ kind: topic
 permalink: "/topics/{{ desk.slug }}/"
 layout: layouts/section.njk
 ---
+{% if desk.slug == "results" %}
+<div class="prose desk-reference">
+  <p>Use this page for Grid and Pit race reports. Each report is checked against the official classification named in that story. It is not a live results service, and it does not replace the FIA or Formula 1 timing pages.</p>
+  <p>The championship order sits on the <a href="{{ '/data/' | url }}">points table</a>. The scoring rules are in <a href="{{ '/articles/2026-11-03-f1-points-system-explained/' | url }}">F1 points system explained</a>.</p>
+  <h2>Result reports on this site</h2>
+  <ul>
+    <li><a href="{{ '/articles/2026-11-09-norris-wins-sao-paulo-verstappen-second/' | url }}">Sao Paulo Grand Prix, 9 November 2026</a>: Norris won from Verstappen and Hadjar, according to the official classification cited in that report.</li>
+    <li><a href="{{ '/articles/2026-11-02-mexico-city-gp-results-verstappen-wins-antonelli-champion/' | url }}">Mexico City Grand Prix, 2 November 2026</a>: Verstappen won, and Antonelli clinched the drivers' title.</li>
+    <li><a href="{{ '/articles/2026-10-27-antonelli-wins-austin/' | url }}">United States Grand Prix, Austin</a>: Antonelli won from pole.</li>
+  </ul>
+</div>
+{% elif desk.slug == "rules" %}
+<div class="prose desk-reference">
+  <p>These pages explain Formula 1 rules in plain English. Each explainer cites the public source for the rule it describes. They are background reading, not the regulations themselves.</p>
+  <h2>Reference explainers</h2>
+  <ul>
+    <li><a href="{{ '/articles/2026-11-03-f1-points-system-explained/' | url }}">F1 points system explained</a>: Grand Prix and Sprint points, shortened races, and the constructors' championship.</li>
+    <li><a href="{{ '/articles/2026-10-27-f1-tiebreak-rules-explained/' | url }}">F1 tiebreak rules explained</a>: how a tie on points is broken.</li>
+    <li><a href="{{ '/articles/2026-11-11-what-is-drs-in-f1/' | url }}">DRS, 2026 active aero and Overtake Mode</a>: what replaced DRS in the 2026 rules.</li>
+    <li><a href="{{ '/articles/2026-11-11-f1-formation-lap-explained/' | url }}">Formation lap and race start</a>: the signals, formation lap and lights-out sequence.</li>
+  </ul>
+  <p>The <a href="{{ '/articles/2026-10-27-f1-2027-calendar-us-races/' | url }}">2027 calendar note</a> lists the Miami, Austin and Las Vegas dates published for that season.</p>
+</div>
+{% endif %}
 {% set stories = collections.posts | whereCategory(desk.name) %}
 {% set emptyNote = "No story has been published in " ~ desk.name ~ " yet." %}
 {% include "partials/story-list.njk" %}
