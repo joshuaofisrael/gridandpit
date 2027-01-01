@@ -16,6 +16,14 @@ layout: layouts/base.njk
     {% elif label == "opinion" or opinion %}
     <p class="piece-label">Opinion</p>
     {% endif %}
+    {% set accuracyRaw = verificationStatus or accuracyLabel or "" %}
+    {% if accuracyRaw == "confirmed" or accuracyRaw == "Confirmed" %}
+    <p class="accuracy-label accuracy-confirmed" role="status"><span class="accuracy-kicker">Accuracy</span> Confirmed — lead claim matches a primary announcement or official classification cited below.</p>
+    {% elif accuracyRaw == "announced" or accuracyRaw == "Announced" %}
+    <p class="accuracy-label accuracy-announced" role="status"><span class="accuracy-kicker">Accuracy</span> Announced — lead claim restates a named organization's own announcement.</p>
+    {% elif accuracyRaw == "reported" or accuracyRaw == "Reported" %}
+    <p class="accuracy-label accuracy-reported" role="status"><span class="accuracy-kicker">Accuracy</span> Reported — lead claim rests on secondary coverage; not treated as confirmed until a primary source agrees.</p>
+    {% endif %}
     {% if summary %}
     <p class="dek">{{ summary }}</p>
     {% endif %}

@@ -1,7 +1,9 @@
 ---
+
 title: F1 Academy unveils a seven-round 2027 calendar, with a first visit to the Hungaroring
 date: '2026-11-11T18:00:00.000Z'
 updatedAt: '2026-11-11T18:00:00.000Z'
+verificationStatus: announced
 category: News
 summary: The all-female series said on 10 November that its fifth season will start
   in Jeddah in March and end in Las Vegas in November, adding Budapest as the 17th
@@ -43,7 +45,6 @@ sources:
   publisher: Formula1.com
   date: '2026-11-10'
 ---
-
 F1 Academy revealed its 2027 calendar on 10 November, setting a seven-round fifth season that will continue to support Formula 1 in Asia, Europe and North America. The [announcement on Formula1.com](https://www.formula1.com/en/latest/article/f1-academy-unveils-calendar-for-2027-season.1mYuyMEiCaWyI8pAfg5K0O), published at 3:02 p.m. UTC, lists the following dates and venues:
 
 | Date | Venue |

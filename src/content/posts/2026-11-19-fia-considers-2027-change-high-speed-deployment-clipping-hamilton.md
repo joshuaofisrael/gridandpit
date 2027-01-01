@@ -1,8 +1,10 @@
 ---
+
 title: Hamilton called it "the silliest thing". Now the FIA may change F1's clipping
   rules for 2027
 date: '2026-11-19T14:10:00.000Z'
 updatedAt: '2026-11-19T14:10:00.000Z'
+verificationStatus: reported
 category: Rules Explainers
 summary: The FIA will consult teams on how electrical power is cut back at high speed,
   the effect drivers call clipping, after Lewis Hamilton said it stops cars completing
@@ -46,7 +48,6 @@ sources:
   publisher: Grandprix.com
   date: '2026-11-18'
 ---
-
 The FIA is considering a change to Formula 1's high-speed electrical deployment rules for 2027, [Grandprix.com reports](https://www.grandprix.com/news/fia-considers-deployment-rule-change-after-hamilton-criticism.html), citing The Race. The move follows Lewis Hamilton's complaint that the current system is hurting overtaking.
 
 ## What is being looked at

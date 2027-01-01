@@ -1,7 +1,9 @@
 ---
+
 title: "How the rookies fared in Mexico City FP1: Vesti third, Crawford stopped early and three debuts"
 date: 2026-10-31
 updatedAt: 2026-10-31
+verificationStatus: announced
 category: Results
 summary: "Ten of the 11 teams ran a young driver in first practice in Mexico City. Frederik Vesti was third for Mercedes, American Jak Crawford stopped with a battery problem, and Nikola Tsolov, Gabriele Mini and Freddie Slater made their Formula 1 session debuts."
 description: "Mexico City FP1 rookie results: Vesti third, Iwasa fifth, Tsolov 12th on debut, Crawford stopped with a battery issue and Herta 22nd for Cadillac."
@@ -54,7 +56,6 @@ sources:
     publisher: "BBC Sport"
     date: 2026-10-30
 ---
-
 First practice at the Mexico City Grand Prix was the busiest rookie session of the year. Ten of the 11 teams put a young driver in one of their cars, and only Ferrari ran both of its race drivers, according to the [FIA](https://www.fia.com/news/f1-leclerc-tops-fp1-mexico-city-f1-rookies-get-chance-shine) and [Formula 1](https://www.formula1.com/en/latest/article/fp1-leclerc-leads-antonelli-in-mexico-city-as-new-faces-make-formula-1-debuts.5IkozqYxX25QgmGJqc0NlA). Charles Leclerc topped the session. We set out who was driving where in [our FP1 rookie preview](/articles/2026-10-28-mexico-city-fp1-herta-crawford-rookies/).
 
 ## Where each young driver finished

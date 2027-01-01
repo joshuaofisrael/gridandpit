@@ -1,8 +1,10 @@
 ---
+
 title: Every F1 driver is getting a LEGO minifigure for the first time, and you can
   pre-order them now
 date: '2026-11-19T17:10:00.000Z'
 updatedAt: '2026-11-19T17:10:00.000Z'
+verificationStatus: announced
 category: News
 summary: F1 and the LEGO Group have revealed a Speed Champions range with all 22 drivers
   as minifigures and all 11 teams' 2026 cars. Sets go on sale on 1 March 2027, with
@@ -49,7 +51,6 @@ sources:
   publisher: Formula One World Championship Limited
   date: '2026-11-19'
 ---
-
 The whole F1 grid has been shrunk to brick size. "Our stars like you've never seen them before… introducing the F1 grid as LEGO minifigures," [F1 posted on X](https://x.com/F1/status/2123212314740760815) on Wednesday night from Las Vegas, adding that the figures are "coming as part of Speed Champions sets in March 2027".
 
 ## What is in the range

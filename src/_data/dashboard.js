@@ -1,5 +1,8 @@
 // Every figure on /data/ is copied from a published story or a source that story cites.
 // The build rejects a row with no source URL.
+// Legal gate 2027-01: when LEGAL_HOLD_F1_COPIED_OUTPUTS is held (default), /data/ renders a
+// hold page and these figures are not shown. A pre-hold copy lives in _legal_hold/data/.
+import legalGate from "./legalGate.js";
 
 const figures = [
   {
@@ -269,9 +272,18 @@ const charts = [
 
 const tileIds = ["d-kimi-antonelli", "d-george-russell", "lead", "t-mercedes", "t-ferrari"];
 
-export default {
-  updated: "2026-10-27",
-  figures,
-  charts,
-  tileIds,
-};
+export default legalGate.f1CopiedOutputs
+  ? {
+      updated: "2027-01-01",
+      held: true,
+      figures: [],
+      charts: [],
+      tileIds: [],
+    }
+  : {
+      updated: "2026-10-27",
+      held: false,
+      figures,
+      charts,
+      tileIds,
+    };

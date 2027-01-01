@@ -1,9 +1,11 @@
 ---
+
 title: "São Paulo Grand Prix Schedule: U.S. Viewing Guide for November 6–8"
 description: "Formula 1 has confirmed the Brazil weekend timetable, with Sunday’s race scheduled for 2 p.m. São Paulo time."
 summary: "Formula 1 has confirmed the Brazil weekend timetable, with Sunday’s race scheduled for 2 p.m. São Paulo time."
 date: 2026-11-03
 updatedAt: 2026-11-03
+verificationStatus: announced
 category: News
 tags:
   - sao-paulo
@@ -33,7 +35,6 @@ sources:
     publisher: "Formula 1"
     date: 2026-11-03
 ---
-
 [Formula 1](https://www.formula1.com/en/latest/article/what-time-is-the-formula-1-2026-sao-paulo-grand-prix-and-how-can-i-watch-it.6hpbTPt6gucIHBH8QztPjb) published its November 3 guide to the São Paulo Grand Prix, scheduled for November 6–8 at Interlagos. Friday practice is listed for 12:30 p.m. and 4 p.m. local time; Saturday’s final practice begins at 11:30 a.m., followed by qualifying at 3 p.m. The race starts Sunday at 2 p.m. São Paulo time, which is noon Eastern and 9 a.m. Pacific in the United States. The circuit is 4.309 kilometers long and the race is scheduled for 71 laps.
 
 F1’s official preview notes a chance of rain across the weekend, particularly around Saturday, although forecasts can change. Interlagos combines elevation changes, a long straight and notable overtaking opportunities into Turn 1. U.S. viewers can follow coverage through the official F1 streaming options where available, while checking local television listings for their chosen provider.

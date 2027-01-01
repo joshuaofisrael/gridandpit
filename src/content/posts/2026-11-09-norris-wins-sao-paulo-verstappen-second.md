@@ -1,7 +1,9 @@
 ---
+
 title: Norris wins wet Sao Paulo Grand Prix as Verstappen charges from P21 to second
 date: '2026-11-09'
 updatedAt: '2026-11-09'
+verificationStatus: confirmed
 category: Results
 summary: 'Official classification: Norris won by 14.602s from Verstappen and Hadjar.
   Leclerc''s post-race penalty handed P7 to Lawson, and Hamilton finished ninth on
@@ -47,24 +49,15 @@ sources:
   publisher: Formula 1
   date: '2026-11-08'
 ---
+<aside class="legal-hold-notice" role="note">
+
+**Content held pending rights review.** Full race classifications, standings tables and session timing grids copied from Formula1.com results pages are withheld on this URL until commercial republication rights are confirmed. The independently reported facts below remain, with links to primary sources. Grid and Pit is not affiliated with Formula 1 or the FIA.
+
+</aside>
 
 Lando Norris won the 2026 Sao Paulo Grand Prix at Interlagos on Sunday, finishing 14.602 seconds ahead of Max Verstappen in a race that started wet, dried out and then caught a late shower. Isack Hadjar was third, according to the [official race classification](https://www.formula1.com/en/results/2026/races/1299/brazil/race-result). It was Norris's third win of the season, and he converted pole position over 71 laps in 1:35:23.504.
 
-## Official classification
-
-| Pos | Driver | Team | Gap | Pts |
-|---|---|---|---|---|
-| 1 | Lando Norris | McLaren | 1:35:23.504 | 25 |
-| 2 | Max Verstappen | Red Bull Racing | +14.602s | 18 |
-| 3 | Isack Hadjar | Red Bull Racing | +24.485s | 15 |
-| 4 | George Russell | Mercedes | +33.991s | 12 |
-| 5 | Kimi Antonelli | Mercedes | +41.017s | 10 |
-| 6 | Oscar Piastri | McLaren | +56.475s | 8 |
-| 7 | Liam Lawson | Racing Bulls | +75.402s | 6 |
-| 8 | Charles Leclerc | Ferrari | +78.586s | 4 |
-| 9 | Lewis Hamilton | Ferrari | +1 lap | 2 |
-| 10 | Nico Hulkenberg | Audi | +1 lap | 1 |
-
+## Result (independent reporting)
 Arvid Lindblad (Racing Bulls), Fernando Alonso (Aston Martin), Franco Colapinto (Alpine), Pierre Gasly (Alpine), Alex Albon (Williams), Gabriel Bortoleto (Audi) and Oliver Bearman (Haas) finished 11th to 17th, all one lap down. Sergio Perez (Cadillac), Carlos Sainz (Williams) and Rafael Camara (Haas, on his F1 debut) completed the classified finishers in 18th to 20th. Lance Stroll retired after 30 laps, and Valtteri Bottas did not start after an issue with his Cadillac.
 
 ## Post-race penalties

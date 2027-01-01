@@ -1,8 +1,10 @@
 ---
+
 title: Bearman calls Haas's last three races a 'horrible three weeks' after finishing
   17th in Sao Paulo
 date: '2026-11-11T18:40:00.000Z'
 updatedAt: '2026-11-11T18:40:00.000Z'
+verificationStatus: announced
 category: News
 summary: In an 11 November Formula1.com interview, Ollie Bearman said he just wanted
   to go home and reset after a Sao Paulo finish of 17th and two earlier retirements
@@ -44,7 +46,6 @@ sources:
   publisher: Formula1.com
   date: '2026-11-11'
 ---
-
 Ollie Bearman said he was glad to be heading home after a difficult three-race run for Haas, according to a [Formula1.com article published at 10:35am UTC on 11 November](https://www.formula1.com/en/latest/article/bearman-relieved-horrible-three-weeks-for-haas-are-over.2DZIcOEVILLVUfQT00bStA). The official championship site said Bearman finished 17th in the Sao Paulo Grand Prix last Sunday, did not finish the races in Austin and Mexico City, and that slow pit stops in Brazil dropped him from the fringes of the points to the back of the field.
 
 Formula1.com said Bearman had qualified in the top 10 in the wet in Sao Paulo, but that the race began with early contact with Fernando Alonso that sent both drivers wide. Bearman is quoted saying: "I had a bit of a moment at the start but nothing major, I lost a few places at the start but managed to gain back a few again, so was net zero. After that I just had some very slow pit stops and I couldn't fight with that." The article said that pit stop dropped him from 10th to 17th.

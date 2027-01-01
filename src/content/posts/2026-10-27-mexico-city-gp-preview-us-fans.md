@@ -1,7 +1,9 @@
 ---
+
 title: "Mexico City Grand Prix preview: five things US fans should watch this weekend"
 date: 2026-10-27
 updatedAt: 2026-10-31
+verificationStatus: announced
 category: News
 summary: "Antonelli can wrap up the title at altitude, Ferrari hopes the thin air helps, and Sergio Pérez brings Cadillac to his home race for his 300th start. Here is what to follow from the US."
 description: "Mexico City GP 2026 preview for US fans: Antonelli's title chance, Ferrari at altitude, Pérez's 300th start with Cadillac, weather and how to watch on Apple TV."
@@ -62,7 +64,6 @@ sources:
     publisher: "Formula 1"
     date: 2026-10-27
 ---
-
 The Mexico City Grand Prix runs October 30 to November 1 at the Autódromo Hermanos Rodríguez, and it could be the weekend the 2026 drivers' title is decided. Start times for every session in Eastern, Central, Mountain and Pacific time are in our [Mexico City race times guide](/articles/2026-10-27-mexico-city-gp-race-times-us/). Here is what is worth following.
 
 ## 1. Antonelli's first shot at the title

@@ -1,8 +1,10 @@
 ---
+
 title: Imola's mayor vows to keep pushing for an F1 return after the circuit is stood
   down
 date: '2026-11-15T13:40:00.000Z'
 updatedAt: '2026-11-15T13:40:00.000Z'
+verificationStatus: reported
 category: News
 summary: Marco Panieri says the city and the Emilia-Romagna region will keep working
   to bring Formula 1 back, days after F1 confirmed it no longer needs Imola as a back-up
@@ -49,7 +51,6 @@ sources:
   publisher: The Race
   date: '2026-11-11'
 ---
-
 Imola will not host a Formula 1 race this year, but its mayor wants it back on the calendar. Marco Panieri said on Instagram that the city's push to bring the "Made in Italy" and Emilia-Romagna Grand Prix back "continues", [PlanetF1 reports](https://www.planetf1.com/news/imola-reveals-future-f1-return-plan).
 
 ## Why Imola was on standby

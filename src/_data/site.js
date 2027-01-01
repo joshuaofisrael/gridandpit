@@ -24,7 +24,7 @@ const site = {
   ga4MeasurementId: "G-NDXEC5ZZZL",
   adsenseClient: "",
   disclaimerLine:
-    "Grid and Pit is an independent news site. It is not affiliated with, endorsed by or connected to Formula 1, the FIA, any team or any driver. F1 and Formula 1 are used only to describe the subject of the reporting.",
+    "Grid and Pit is an independent news site operated by Joshua Israel Ventures LLC. It is not affiliated with, endorsed by, sponsored by or connected to Formula 1, Formula One Licensing BV, the FIA, Formula One Digital Media Limited, any team or any driver. The marks F1, FORMULA 1 and FORMULA ONE belong to their owners and are used here only to identify the subject of independent reporting.",
   homePhoto: {
     src: "home-hero",
     alt: "Abstract illustration of a starting grid seen from above, with white slot markings and a lime block in each slot",

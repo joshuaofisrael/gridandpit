@@ -1,7 +1,9 @@
 ---
+
 title: Antonelli was fastest in Las Vegas, but a five-place penalty hands Max Verstappen his first pole on the Strip
 date: '2026-11-21T14:00:00.000Z'
 updatedAt: '2026-11-21T14:00:00.000Z'
+verificationStatus: announced
 category: News
 summary: Kimi Antonelli topped qualifying for the Las Vegas Grand Prix with a 1:33.893, but a five-place grid penalty for power unit changes drops him to sixth. Max Verstappen starts from pole alongside George Russell, with Lando Norris and Isack Hadjar on row two.
 description: Kimi Antonelli topped qualifying for the Las Vegas Grand Prix with a 1:33.893, but a five-place grid penalty for power unit changes drops him to sixth. Max Verstappen starts from pole alongside George Russell, with Lando Norris and Isack Hadjar on row two.
@@ -45,7 +47,6 @@ sources:
   publisher: Formula1.com
   date: '2026-11-21'
 ---
-
 The fastest man in Las Vegas will not start at the front. "Ride onboard with Kimi Antonelli as he sets the fastest time in qualifying," [Formula 1 posted on X](https://x.com/F1/status/2124071821322407969). "Due to a five-place grid penalty the Italian will start from P6, with Max Verstappen inheriting pole."
 
 Red Bull did not hide its delight. "On Pole for the first time in Vegas," the team [posted](https://x.com/redbullracing/status/2124057335261712537).

@@ -1,7 +1,9 @@
 ---
+
 title: "Bottas will start the Mexico City Grand Prix from the back after five new power unit parts"
 date: 2026-10-31
 updatedAt: 2026-10-31
+verificationStatus: announced
 category: Teams
 summary: "Cadillac fitted Valtteri Bottas with five new power unit elements beyond the season allocation, adding up to a 50 place grid penalty that sends him to the back of the grid on Sunday."
 description: "Why Valtteri Bottas starts the Mexico City GP from the back: Cadillac's five new power unit parts, how the grid drop rules work, and what he said."
@@ -50,7 +52,6 @@ sources:
     publisher: "Formula 1"
     date: 2026-10-31
 ---
-
 Valtteri Bottas will start Sunday's Mexico City Grand Prix at the back of the grid. Cadillac fitted his car with five new power unit elements beyond the number allowed for the season, and the penalties add up to 50 places, according to [Formula 1](https://www.formula1.com/en/latest/article/bottas-set-for-grid-penalty-at-mexico-city-grand-prix-after-power-unit-changes.2J7hkopU6hrvgFvlK82cip) and [GrandPrix.com](https://www.grandprix.com/news/bottas-handed-50-place-grid-penalty-in-mexico.html).
 
 ## Which parts were changed

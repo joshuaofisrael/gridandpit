@@ -1,8 +1,10 @@
 ---
+
 title: Formula E moves Jeddah to April, so Mexico City opens the Gen4 season on 16
   January
 date: '2026-11-12T13:20:00.000Z'
 updatedAt: '2026-11-12T13:20:00.000Z'
+verificationStatus: announced
 category: News
 summary: Formula E has postponed its Jeddah double-header from 18-19 December to 16-17
   April 2027 and moved Sanya up to 3 April, leaving Mexico City as the opener and
@@ -54,7 +56,6 @@ sources:
   publisher: Motorsport.com
   date: '2026-11-12'
 ---
-
 Formula E has postponed the Jeddah E-Prix double-header that was due to open its 2026/27 season, [the championship announced](https://www.fiaformulae.com/en/news/races/formula-e-announce-2027-calendar-update-for-jeddah-and-sanya-e-prix), so Mexico City will now start the first year of the Gen4 cars.
 
 The two Jeddah races move from 18 and 19 December 2026 to 16 and 17 April 2027, a change approved by the FIA World Motor Sport Council. Formula E said the decision was reached with its Saudi partners and the FIA "taking into account recent developments in the region and the logistical considerations involved." [Autosport noted](https://www.autosport.com/formula-e/news/mexico-to-host-formula-e-opener-after-jeddah-postponement/10874055/) the December date had long been in doubt because of conflict in the Middle East.

@@ -1,7 +1,9 @@
 ---
+
 title: "Hamilton takes his first Ferrari pole in Mexico City, 0.009 seconds ahead of Russell"
 date: 2026-11-01
 updatedAt: 2026-11-01
+verificationStatus: confirmed
 category: Results
 summary: "Lewis Hamilton put Ferrari on pole for the Mexico City Grand Prix by 0.009 seconds from George Russell. Title leader Kimi Antonelli starts fourth after a grid penalty for Max Verstappen."
 description: "Mexico City GP qualifying: Hamilton on pole by 0.009s from Russell, Leclerc third, Antonelli starts fourth after Verstappen's penalty, Lawson disqualified."
@@ -45,7 +47,6 @@ sources:
     publisher: "Formula 1"
     date: 2026-10-31
 ---
-
 Lewis Hamilton will start the Mexico City Grand Prix from pole position after a Q3 lap of 1m 16.514s, just 0.009 seconds quicker than George Russell, according to the [FIA qualifying classification](https://www.fia.com/events/fia-formula-one-world-championship/season-2026/mexico-city-grand-prix/qualifying). It is his first pole for Ferrari and his first anywhere since the 2023 Hungarian Grand Prix, [BBC Sport](https://www.bbc.com/sport/formula1/articles/c6reyl8zp3jwo) reported, and the 105th of his career.
 
 ## The top of the grid

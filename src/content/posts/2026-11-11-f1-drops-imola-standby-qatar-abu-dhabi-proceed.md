@@ -1,8 +1,10 @@
 ---
+
 title: F1 tells Imola it is not needed, and plans to finish 2026 in Qatar and Abu
   Dhabi
 date: '2026-11-11T14:45:00.000Z'
 updatedAt: '2026-11-11T14:45:00.000Z'
+verificationStatus: reported
 category: News
 summary: Formula 1 informed Imola on 10 November that the circuit will not be required
   as a season-ending standby, Sky Sports reported, confirming the planned Qatar and
@@ -46,7 +48,6 @@ sources:
   publisher: Sky Sports
   date: '2026-11-10'
 ---
-
 Formula 1 has told Imola it will not be required to host a late-season race, [Sky Sports reported](https://www.skysports.com/f1/news/13610302/formula-1-proceeding-with-plans-to-finish-2026-season-in-middle-east-as-deadline-to-hold-race-at-imola-passes) on 10 November, after a deadline to move a season-ending round to Italy passed.
 
 According to Sky, Imola had been on standby to stage a race in the first week of December if F1 decided the final two scheduled rounds, in Qatar and Abu Dhabi, could not be held safely. Officials at the Italian circuit were informed on Tuesday that they will not be needed, which Sky said confirms F1's intention to go ahead with those two events as planned.

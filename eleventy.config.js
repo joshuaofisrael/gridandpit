@@ -1,10 +1,17 @@
 import fs from "node:fs";
+import path from "node:path";
 import site from "./src/_data/site.js";
 import { coerceDate, formatDisplayDate, isAwaitingPublish, isFreshNews, toIso, toRfc822 } from "./lib/dates.js";
 import { freshNewsPosts, renderNewsSitemap } from "./lib/news-sitemap.js";
 import { absoluteUrl, pathPrefixFromSiteUrl, prefixRootUrls } from "./lib/site-url.js";
 import { buildCrumbs, renderBreadcrumbNav, renderJsonLd } from "./lib/structured-data.js";
-import { figureCaption, imageFilesReady, insertBodyImages } from "./lib/article-images.js";
+import {
+  figureCaption,
+  imageFilesReady,
+  insertBodyImages,
+  isPhotorealRaceImage,
+} from "./lib/article-images.js";
+import legalGate from "./src/_data/legalGate.js";
 import {
   hubsForTags,
   insertAfterParagraph,
@@ -53,7 +60,14 @@ function pageContext(bound) {
 
 export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/assets", {
-    filter: (filePath) => !/[\\/]fixture-[^\\/]+\.(webp|avif)$/.test(filePath),
+    filter: (filePath) => {
+      if (/[\\/]fixture-[^\\/]+\.(webp|avif)$/.test(filePath)) return false;
+      if (legalGate.photorealRaceImagery) {
+        const base = path.basename(filePath).replace(/\.(webp|avif)$/i, "");
+        if (/\.(webp|avif)$/i.test(filePath) && isPhotorealRaceImage(base)) return false;
+      }
+      return true;
+    },
   });
   eleventyConfig.addPassthroughCopy({ CNAME: "CNAME" });
   eleventyConfig.addWatchTarget("src/assets");
@@ -123,6 +137,7 @@ export default function (eleventyConfig) {
     insertBodyImages(html, images, pathPrefix),
   );
   eleventyConfig.addFilter("imageFilesReady", imageFilesReady);
+  eleventyConfig.addFilter("isPhotorealRaceImage", isPhotorealRaceImage);
   eleventyConfig.addFilter("figureCaption", figureCaption);
   eleventyConfig.addFilter("safeHttpUrl", (value) => {
     const url = String(value ?? "").trim();

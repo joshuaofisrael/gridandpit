@@ -1,7 +1,9 @@
 ---
+
 title: "Leclerc tops both Mexico City practice sessions as Hamilton's Friday ends early"
 date: 2026-10-31
 updatedAt: 2026-10-31
+verificationStatus: announced
 category: Results
 summary: "Charles Leclerc was fastest in both Friday practice sessions at the Mexico City Grand Prix, with Lando Norris and George Russell close behind in FP2 and title leader Kimi Antonelli fourth."
 description: "Mexico City GP practice results: Leclerc fastest in FP1 and FP2, Norris and Russell within 0.11 seconds, Antonelli fourth and Hamilton stopped early."
@@ -53,13 +55,17 @@ sources:
     publisher: "F1i"
     date: 2026-10-30
 ---
+<aside class="legal-hold-notice" role="note">
+
+**Content held pending rights review.** Full race classifications, standings tables and session timing grids copied from Formula1.com results pages are withheld on this URL until commercial republication rights are confirmed. The independently reported facts below remain, with links to primary sources. Grid and Pit is not affiliated with Formula 1 or the FIA.
+
+</aside>
 
 Ferrari's Charles Leclerc was the fastest driver in both practice sessions on Friday at the Autódromo Hermanos Rodríguez. His best lap of 1:17.827 in second practice put him 0.103 seconds ahead of McLaren's Lando Norris, with Mercedes driver George Russell just 0.003 seconds further back, according to the [FIA's session report](https://www.fia.com/news/f1-leclerc-continues-set-pace-mexico-ahead-norris-and-russell).
 
 Championship leader Kimi Antonelli was fourth, 0.217 seconds off the pace, and Max Verstappen was fifth for Red Bull. Antonelli can clinch the title on Sunday, and our guide to [how he can do it in Mexico City](/articles/2026-10-27-antonelli-title-mexico-scenarios/) explains the numbers.
 
-## FP2 top ten
-
+## Practice session (independent reporting)
 The [Formula 1 classification](https://www.formula1.com/en/latest/article/fp2-leclerc-tops-eventful-second-practice-from-norris-and-russell-at-mexico-city-grand-prix.5iyjNG9TZGc6DfLTacb05D), matched by [F1i's results table](https://f1i.com/news/576521-mexico-city-grand-prix-free-practice-2-results.html), had this order at the top:
 
 1. Charles Leclerc, Ferrari, 1:17.827

@@ -1,7 +1,9 @@
 ---
+
 title: George Russell launches a karting academy for 8- and 9-year-olds at Silverstone
 date: '2026-11-12T13:25:00.000Z'
 updatedAt: '2026-11-12T13:25:00.000Z'
+verificationStatus: announced
 category: News
 summary: The Mercedes driver's GR63 Karting Academy opens with £25 qualifying sessions
   at Kart Silverstone in December and ends with 25 young drivers in a fully funded
@@ -52,7 +54,6 @@ sources:
   publisher: Autosport
   date: '2026-11-12'
 ---
-
 Mercedes driver George Russell has launched the GR63 Karting Academy, a program at Kart Silverstone in England meant to find young drivers whose families cannot afford the usual route through karting, [Silverstone announced](https://www.silverstone.co.uk/news/george-russell-launches-gr63-karting-academy-silverstone-find-stars-tomorrow) on Thursday.
 
 The academy is open to boys and girls aged 8 and 9. Costs are kept low for the first two stages, and everything is fully funded from the championship stage onward, according to [Silverstone's announcement](https://www.silverstone.co.uk/news/george-russell-launches-gr63-karting-academy-silverstone-find-stars-tomorrow).

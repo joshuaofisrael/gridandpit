@@ -1,8 +1,10 @@
 ---
+
 title: '"To whom it may concern, I''m staying": Cadillac keeps Bottas for 2027, ending
   weeks of doubt'
 date: '2026-11-19T14:15:00.000Z'
 updatedAt: '2026-11-19T14:15:00.000Z'
+verificationStatus: announced
 category: Driver Market
 summary: Cadillac has confirmed Valtteri Bottas will race for the team again in 2027
   alongside Sergio Pérez. CEO Dan Towriss pointed to his experience and the value
@@ -44,7 +46,6 @@ sources:
   publisher: SB Nation
   date: '2026-11-18'
 ---
-
 Cadillac's 2027 Formula 1 lineup is settled. Valtteri Bottas will stay with the team next season, [SB Nation reports](https://www.sbnation.com/formula-one/1136781/valtteri-bottas-f1-news-cadillac), ending weeks of speculation days before the Las Vegas Grand Prix. The team's announcement opened with the line: "To whom it may concern, I'm staying."
 
 ## What Bottas said

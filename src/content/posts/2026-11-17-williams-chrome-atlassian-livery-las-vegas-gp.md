@@ -1,7 +1,9 @@
 ---
+
 title: Williams will run a one-off chrome livery with Atlassian at the Las Vegas GP
 date: '2026-11-17T14:20:00.000Z'
 updatedAt: '2026-11-17T14:20:00.000Z'
+verificationStatus: announced
 category: Teams
 summary: Alex Albon and Carlos Sainz will also wear matching race suits and gloves.
   James Vowles says the design reflects the team's near 50-year history, while Atlassian's
@@ -45,7 +47,6 @@ sources:
   publisher: Formula 1
   date: '2026-11-16'
 ---
-
 Williams will race a special chrome livery at this weekend's Las Vegas Grand Prix, [Formula 1 reports](https://www.formula1.com/en/latest/article/williams-unveil-special-one-off-livery-for-las-vegas-grand-prix.01klQqq0PYu7wjugCtr98K). The one-off design is a collaboration with title partner Atlassian and is meant to shine under the lights of the Las Vegas Strip Circuit.
 
 ## What changes

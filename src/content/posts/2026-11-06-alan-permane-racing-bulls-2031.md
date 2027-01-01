@@ -1,7 +1,9 @@
 ---
+
 title: "Alan Permane extends as Racing Bulls team principal through 2031"
 date: 2026-11-06
 updatedAt: 2026-11-06
+verificationStatus: announced
 category: Teams
 summary: "Visa Cash App Racing Bulls said Alan Permane will stay as team principal and Co CEO Sporting until 2031. Formula 1's site confirmed the long term deal."
 description: "Racing Bulls extended Alan Permane as team principal and Co CEO Sporting through the end of 2031, the team and Formula 1 reported."
@@ -42,7 +44,6 @@ sources:
     publisher: "Visa Cash App Racing Bulls"
     date: 2026-11-06
 ---
-
 Visa Cash App Racing Bulls said on 6 November 2026 that Alan Permane will remain team principal and Co CEO Sporting through 2031.
 
 The team's [X post](https://x.com/visacashapprb/status/2118629759127376299) put it simply: Alan extends as Team Principal and Co CEO Sporting until 2031. [Formula 1's news site](https://www.formula1.com/en/latest/article/alan-permane-signs-deal-to-stay-as-racing-bulls-team-principal-through-to-2031.cuuzgpmUrpg3TLeF14TRy) confirmed a long term contract extension through the end of 2031, matching the team's own release.

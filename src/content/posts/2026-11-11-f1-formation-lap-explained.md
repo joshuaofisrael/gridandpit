@@ -1,7 +1,9 @@
 ---
+
 title: The F1 Formation Lap and Race Start, Step by Step
 date: '2026-11-11'
 updatedAt: '2026-11-11'
+verificationStatus: announced
 category: Rules Explainers
 summary: 'What happens between the grid countdown and lights out in Formula 1: the
   10-minute to 15-second signals, the formation lap rules, five red lights, aborted
@@ -44,7 +46,6 @@ sources:
   publisher: formula1.com
   date: '2026-11-11'
 ---
-
 A Formula 1 race doesn't begin when the cars leave the grid. It begins when five red lights go out, after one carefully controlled **formation lap**. The procedure is written down in detail in the FIA's Sporting Regulations, and knowing it explains a lot of what you see on TV: weaving cars, a driver waving their arms, a car pushed into the pit lane, or a race suddenly shortened by a lap.
 
 ## The countdown on the grid

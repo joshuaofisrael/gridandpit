@@ -74,7 +74,8 @@ def make(kind,seed,name,outdir):
     elif kind=="flag":
         checker(d,120,100,W-240,H-200,6)
     elif kind=="bars":
-        bars(d,[r.randint(30,100) for _ in range(9)] if seed%3 else [365,242,241,236,233,211,144,105,77])
+        # Do not hard-code Formula1.com standings figures into generated art (legal gate 2027-01).
+        bars(d,[r.randint(30,100) for _ in range(9)])
     elif kind=="clocks":
         for i,(hh,mm) in enumerate([(3,0),(2,0),(1,0),(12,0)]):
             clock(d,190+i*300,360,120,hh+(seed%3),mm)

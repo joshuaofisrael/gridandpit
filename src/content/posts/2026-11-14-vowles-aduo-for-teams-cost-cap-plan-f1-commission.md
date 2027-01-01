@@ -1,7 +1,9 @@
 ---
+
 title: Williams' 'ADUO for teams' cost cap plan goes to Monday's F1 Commission
 date: '2026-11-14T13:45:00.000Z'
 updatedAt: '2026-11-14T13:45:00.000Z'
+verificationStatus: reported
 category: Rules Explainers
 summary: James Vowles wants a sliding scale that lets teams outside the top four spend
   more under the cost cap. Only four other teams back it so far, so 2028 looks more
@@ -46,7 +48,6 @@ sources:
   publisher: Read Motorsport
   date: '2026-11-14'
 ---
-
 A proposal to let Formula 1's smaller teams spend more under the cost cap will be discussed at the F1 Commission on Monday. [The Race](https://www.the-race.com/formula-1/aduo-for-teams-to-be-discussed-by-f1/) reports that Williams team principal James Vowles' plan has been added to the agenda under the name "ADUO for teams".
 
 ## What Vowles wants

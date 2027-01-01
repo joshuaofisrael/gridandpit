@@ -1,7 +1,9 @@
 ---
+
 title: "Antonelli wins the United States Grand Prix from pole and moves to the brink of the title"
 date: 2026-10-27
 updatedAt: 2026-10-27
+verificationStatus: confirmed
 category: Results
 summary: "Kimi Antonelli won in Austin by 13.078 seconds over Charles Leclerc, with Max Verstappen third. He now leads George Russell by 123 points with five rounds left."
 description: "Antonelli won the 2026 United States Grand Prix at COTA by 13.078 seconds over Leclerc, with Verstappen third, and leads Russell by 123 points."
@@ -46,7 +48,6 @@ sources:
     publisher: "BBC Sport"
     date: 2026-10-26
 ---
-
 Kimi Antonelli won the United States Grand Prix at the Circuit of The Americas on Sunday, October 25, finishing 13.078 seconds ahead of Ferrari's Charles Leclerc, with Red Bull's Max Verstappen third, according to the [official race result](https://www.formula1.com/en/results/2026/races/1297/united-states/race-result). The Mercedes driver covered the 56 laps in 1:35:16.650 and scored 25 points.
 
 The win leaves Antonelli 123 points clear of his teammate George Russell with five rounds to go, [BBC Sport reported](https://www.bbc.com/sport/formula1/articles/cm20w8154wn0o). He did not clinch the title in Austin because Russell finished eighth and Lewis Hamilton fourth, just enough to keep the mathematics alive, [BBC Sport said in its analysis](https://www.bbc.com/sport/formula1/articles/c6wyvnlx0erxo).
@@ -57,22 +58,15 @@ Antonelli started from pole and was more than two seconds clear by the end of th
 
 Late in the race Cadillac's Valtteri Bottas pulled off the track, which brought out a Virtual Safety Car, but Antonelli's lead was large enough that it put little pressure on him, the [Formula 1 race report](https://www.formula1.com/en/latest/article/antonelli-surges-to-dominant-victory-in-united-states-grand-prix-ahead-of-leclerc-and-verstappen.6kmBQv9FNTW7LzkDj8S34j) says. Mercedes team principal Toto Wolff called it "the race of a champion who isn't the champion yet," [BBC Sport reported](https://www.bbc.com/sport/formula1/articles/c6wyvnlx0erxo).
 
-## The top ten in Austin
+<aside class="legal-hold-notice" role="note">
 
-The [official classification](https://www.formula1.com/en/results/2026/races/1297/united-states/race-result) lists the points finishers as:
+**Content held pending rights review.** The full top-ten points list copied from the Formula1.com race-result page is withheld on this URL until commercial republication rights are confirmed. Independently reported podium and title facts remain above, with primary-source links. Grid and Pit is not affiliated with Formula 1 or the FIA.
 
-1. Kimi Antonelli, Mercedes, 25 points
-2. Charles Leclerc, Ferrari, 18 points
-3. Max Verstappen, Red Bull Racing, 15 points
-4. Lewis Hamilton, Ferrari, 12 points
-5. Lando Norris, McLaren, 10 points
-6. Isack Hadjar, Red Bull Racing, 8 points
-7. Oscar Piastri, McLaren, 6 points
-8. George Russell, Mercedes, 4 points
-9. Liam Lawson, Racing Bulls, 2 points
-10. Pierre Gasly, Alpine, 1 point
+</aside>
 
-Russell's eighth place came with a five second penalty, and he could not get past Piastri, [BBC Sport reported](https://www.bbc.com/sport/formula1/articles/c6wyvnlx0erxo). Sergio Pérez was the only Cadillac to finish, in 19th, one lap down. Bottas, Franco Colapinto and Oliver Bearman did not finish, the [result page](https://www.formula1.com/en/results/2026/races/1297/united-states/race-result) shows.
+## Result notes (independent reporting)
+
+Russell finished eighth after a five second penalty and could not get past Piastri, [BBC Sport reported](https://www.bbc.com/sport/formula1/articles/c6wyvnlx0erxo). Sergio Pérez was the only Cadillac to finish, and Bottas, Franco Colapinto and Oliver Bearman did not finish, according to the same BBC race coverage and the [official result page](https://www.formula1.com/en/results/2026/races/1297/united-states/race-result) linked for verification rather than republication of the full table.
 
 ## What comes next
 

@@ -1,7 +1,9 @@
 ---
+
 title: F1 is finally getting full-time stewards, and the FIA wants up to 15 of them
 date: '2026-11-20T13:50:00.000Z'
 updatedAt: '2026-11-20T13:50:00.000Z'
+verificationStatus: announced
 category: News
 summary: The FIA will start bringing full-time stewards into Formula 1 during the
   2027 season, building toward a department of 12 to 15. Part-time and driver stewards
@@ -54,7 +56,6 @@ sources:
   publisher: Motorsport.com
   date: '2026-11-20'
 ---
-
 One of the paddock's oldest complaints is getting an answer. "From 2027, the FIA will begin introducing full-time stewards to the FIA Formula One World Championship, strengthening consistency, expertise and continuity in race decision-making," [the FIA posted on X](https://x.com/fia/status/2123506603806617606) on Thursday.
 
 ## What changes

@@ -1,7 +1,9 @@
 ---
+
 title: "Vasseur says Ferrari meeting with Hamilton and Leclerc after Mexico clash went well"
 date: 2026-11-07
 updatedAt: 2026-11-07
+verificationStatus: reported
 category: News
 summary: "Ferrari team principal Frédéric Vasseur said a Thursday-evening meeting at Interlagos with Lewis Hamilton and Charles Leclerc after their Mexico lap-1 Turn 4 clash went well, with guidelines unchanged and a clear message to put the team first."
 description: "Frédéric Vasseur said Ferrari's Thursday meeting with Lewis Hamilton and Charles Leclerc after Mexico went well, with respect and team-first guidelines unchanged ahead of Sao Paulo."
@@ -44,7 +46,6 @@ sources:
     publisher: "RTBF"
     date: 2026-11-07
 ---
-
 Ferrari team principal Frédéric Vasseur said a Thursday-evening meeting at Interlagos with Lewis Hamilton and Charles Leclerc after their Mexico City lap-one clash went well, with team-first guidelines unchanged ahead of the Sao Paulo Grand Prix.
 
 [Sky Sports](https://www.skysports.com/f1/news/13608869/ferrari-boss-frederic-vasseur-confirms-lewis-hamilton-charles-leclerc-meeting-after-mexico-clash-ahead-of-sao-paulo-gp) reports that the three spoke on Thursday evening at Interlagos, four days after the team-mates' first-lap Turn 4 incident in Mexico that opened the door for Max Verstappen to win. Vasseur spoke in Friday's team principals' press conference.

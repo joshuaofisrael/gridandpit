@@ -1,8 +1,10 @@
 ---
+
 title: "Sergio Pérez will stay at Cadillac through at least 2029"
 date: 2026-10-29T11:00:00.000Z
 publishAt: "2026-10-29T11:00:00.000Z"
 updatedAt: 2026-10-29
+verificationStatus: announced
 category: Teams
 summary: "Formula 1 reported Wednesday that Cadillac will keep Sergio Pérez through at least 2029. The news landed in the week of his 300th Grand Prix, at his home race in Mexico City."
 description: "Cadillac will keep Sergio Pérez through at least 2029, Formula 1 reported Wednesday, ahead of his 300th Grand Prix in Mexico City."
@@ -39,7 +41,6 @@ sources:
     publisher: "Formula 1"
     date: 2026-10-25
 ---
-
 Formula 1 reported on Wednesday, October 28, that Cadillac will keep Sergio Pérez through at least 2029. The [report](https://www.formula1.com/en/latest/article/perez-signs-contract-extension-to-remain-at-cadillac-until-at-least-2029.4oF3HFX8tK9qTWvU7wAXHM) says the American team announced the extension ahead of the Mexico City Grand Prix, the round where Pérez is due to make his 300th start.
 
 Formula 1 timestamped that story at 3:03 PM UTC. US clocks were still on daylight time on Wednesday, and they do not move back until Sunday. That puts the timestamp at 11:03 AM Eastern, 10:03 AM Central, 9:03 AM Mountain and 8:03 AM Pacific.

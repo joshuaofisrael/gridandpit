@@ -1,7 +1,9 @@
 ---
+
 title: "Bottas misses Mexico City media day as Cadillac weighs its 2027 lineup"
 date: 2026-10-30
 updatedAt: 2026-10-31
+verificationStatus: announced
 category: Driver Market
 summary: "Cadillac says Valtteri Bottas was unwell and rested on Thursday as a precaution. Colton Herta takes his car in first practice, and the question of who partners Sergio Perez in 2027 is still open."
 description: "Why did Valtteri Bottas miss Mexico City media day, is Colton Herta driving in FP1, and who will race for Cadillac in 2027 alongside Sergio Perez? Where things stand."
@@ -58,7 +60,6 @@ sources:
     publisher: "FIA"
     date: 2026-10-29
 ---
-
 Valtteri Bottas did not take part in Thursday's media day at the Mexico City Grand Prix. In a team statement [published by GPblog](https://www.gpblog.com/en/breaking-news/valtteri-bottas-joins-kimi-antonelli-in-missing-mexico-media-duties-through-illness), Cadillac said Bottas was unwell and that it had decided "to allow him a day of rest, to support his recovery," adding: "This is a precautionary measure and does not currently affect his participation in the remainder of the race weekend." The team said it would continue to monitor the situation and give updates if needed.
 
 Bottas was not the only absentee. Championship leader Kimi Antonelli also missed Thursday's media duties. A Mercedes spokesperson [told RACER](https://racer.com/2026/10/29/antonelli-bottas-skip-mexico-city-media-day-due-to-illness) that Antonelli was "under the weather" and recovering from a viral illness, that the FIA had excused him as a precaution, and that "we expect him to be back tomorrow." Antonelli can clinch the title this weekend, as our [title scenarios guide](/articles/2026-10-27-antonelli-title-mexico-scenarios/) explains.

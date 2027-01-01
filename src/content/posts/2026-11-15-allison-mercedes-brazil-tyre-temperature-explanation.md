@@ -1,8 +1,10 @@
 ---
+
 title: 'Allison: cold tyres, not a broken car, behind Mercedes'' strange handling
   in Brazil'
 date: '2026-11-15T14:00:00.000Z'
 updatedAt: '2026-11-15T14:00:00.000Z'
+verificationStatus: reported
 category: Teams
 summary: Mercedes technical director James Allison says puddles stripped the heat
   from fresh slicks at Interlagos and that both drivers later overworked their rear
@@ -49,7 +51,6 @@ sources:
   publisher: Motorsport.com
   date: '2026-11-11'
 ---
-
 Mercedes has now given a fuller account of why Kimi Antonelli and George Russell both thought their cars were broken during the Sao Paulo Grand Prix. Technical director James Allison told the team's Nu Silver Arrows Radio Show that the problem was tyre temperature, and that the team's drivers were far from alone, [PlanetF1 reports](https://www.planetf1.com/news/mercedes-reveals-brazilian-gp-investigation-findings).
 
 ## Puddles and cold slicks

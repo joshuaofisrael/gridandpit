@@ -1,0 +1,8 @@
+<aside class="legal-hold-notice" role="note">
+  <h2 class="legal-hold-title">Content held pending rights review</h2>
+  <p>{{ holdMessage or "Detailed race classifications, standings tables and timing extracts copied from Formula1.com are withheld until commercial republication rights are confirmed. Independently reported facts remain below, with links to primary sources." }}</p>
+  <p>{{ site.disclaimerLine }}</p>
+  {% if holdSourceUrl %}
+  <p>Primary reference: <a href="{{ holdSourceUrl }}">{{ holdSourceLabel or holdSourceUrl }}</a>.</p>
+  {% endif %}
+</aside>

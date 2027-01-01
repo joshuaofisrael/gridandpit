@@ -1,8 +1,10 @@
 ---
+
 title: Haas keep Rafael Camara for the Las Vegas GP, with Ryo Hirakawa in Bearman's
   car for FP1
 date: '2026-11-16T14:00:00.000Z'
 updatedAt: '2026-11-16T14:00:00.000Z'
+verificationStatus: reported
 category: Driver Market
 summary: The 21-year-old Brazilian gets a second F1 weekend after his wet debut in
   Sao Paulo. Haas have not said who partners Oliver Bearman in Qatar and Abu Dhabi,
@@ -54,7 +56,6 @@ sources:
   publisher: Autosport
   date: '2026-11-16'
 ---
-
 Rafael Camara will race for Haas again at this weekend's Las Vegas Grand Prix. Formula 1 [posted on X](https://x.com/F1/status/2122283552540676324) on Monday morning that the Brazilian "will return for his second F1 race weekend", and that Ryo Hirakawa "is also set to get behind the wheel during FP1".
 
 ## Why Haas have a seat to fill

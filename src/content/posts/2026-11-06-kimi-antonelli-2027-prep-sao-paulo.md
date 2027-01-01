@@ -1,7 +1,9 @@
 ---
+
 title: "Kimi Antonelli says 2027 title defence preparation starts in Sao Paulo"
 date: 2026-11-06
 updatedAt: 2026-11-06
+verificationStatus: reported
 category: News
 summary: "The newly crowned Formula 1 champion is treating the final races of 2026 as the first stage of his effort to retain the title next season, BBC Sport reports."
 description: "Kimi Antonelli says his preparations for the 2027 Formula 1 season begin with this weekend's Sao Paulo Grand Prix, his first race since securing the title in Mexico City."
@@ -35,7 +37,6 @@ sources:
     publisher: "BBC Sport"
     date: 2026-11-05
 ---
-
 Kimi Antonelli says his preparations for the 2027 Formula 1 season begin with this weekend's Sao Paulo Grand Prix, his first race since securing the world championship in Mexico City.
 
 The Mercedes driver clinched the title last weekend in Mexico City, becoming the youngest world champion in Formula 1 history, according to [BBC Sport](https://www.bbc.com/sport/formula1/articles/cx0544g2n1jdo). Antonelli is 20 and achieved the championship in only his second season.

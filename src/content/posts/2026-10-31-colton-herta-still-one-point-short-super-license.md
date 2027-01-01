@@ -1,7 +1,9 @@
 ---
+
 title: "Colton Herta is still one point short of a super license after Mexico City practice"
 date: 2026-10-31
 updatedAt: 2026-10-31
+verificationStatus: announced
 category: Driver Market
 summary: "A correction to IndyCar's 2025 standings means Colton Herta is on 39 super license points, not 40, so Cadillac needs to run him in one more practice session this year."
 description: "Why Colton Herta is still on 39 super license points after Mexico City FP1, how a fix to IndyCar 2025 standings changed the math, and what comes next."
@@ -58,7 +60,6 @@ sources:
     publisher: "Formula 1"
     date: 2026-10-31
 ---
-
 Colton Herta went into first practice in Mexico City believing a clean run would give him the 40th and final point he needs for a Formula 1 super license. He completed the session in Valtteri Bottas's Cadillac, but he is still one point short, as [The Race](https://www.the-race.com/formula-1/why-colton-herta-still-one-point-off-f1-superlicence/) and the [BBC](https://www.bbc.com/sport/formula1/articles/cqde8p6j9ye7o) both report.
 
 ## Where the missing point went

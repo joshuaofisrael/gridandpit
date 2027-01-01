@@ -1,7 +1,9 @@
 ---
+
 title: "São Paulo Grand Prix 2026 start times in Eastern, Central, Mountain and Pacific time"
 date: 2026-10-27
 updatedAt: 2026-10-27
+verificationStatus: announced
 category: Race Times
 summary: "The São Paulo Grand Prix starts Sunday, November 8 at noon Eastern, 11 AM Central, 10 AM Mountain and 9 AM Pacific. US clocks will already be on standard time, and there is no Sprint at Interlagos this year."
 description: "São Paulo GP 2026 race starts Sunday Nov 8 at 12 PM ET, 11 AM CT, 10 AM MT, 9 AM PT. Practice and qualifying times in US time zones."
@@ -41,7 +43,6 @@ sources:
     publisher: "Sky Sports"
     date: 2026-10-26
 ---
-
 The 2026 São Paulo Grand Prix starts on Sunday, November 8 at 12 PM Eastern, 11 AM Central, 10 AM Mountain and 9 AM Pacific. The [official timetable](https://www.formula1.com/en/latest/article/formula-1-msc-cruises-grande-premio-de-sao-paulo-2026.3nFWRAkowAY3uUyvw6O0eJ) lists the race at 14:00 local time over 71 laps of the Autódromo José Carlos Pace, better known as Interlagos, and notes that São Paulo is three hours behind UTC. That puts lights out at 17:00 UTC.
 
 ## Why the times look early

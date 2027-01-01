@@ -1,7 +1,9 @@
 ---
+
 title: Hamilton's FP3 ends early with smoke in the cockpit as Verstappen tops Interlagos practice
 date: '2026-11-07'
 updatedAt: '2026-11-07'
+verificationStatus: reported
 publishAt: '2026-11-07T15:50:00.000Z'
 category: News
 summary: Lewis Hamilton returned to the pits with around 25 minutes of Sao Paulo FP3 left after reporting smoke in the cockpit of his Ferrari, while Max Verstappen set the fastest time of 1:11.622.
@@ -45,7 +47,6 @@ sources:
   publisher: Motorsport Week
   date: '2026-11-07'
 ---
-
 Lewis Hamilton's final practice at Interlagos ended early on Saturday after he reported smoke in the cockpit of his Ferrari and headed straight for the pits.
 
 Formula 1 [posted the moment on X](https://x.com/F1/status/2119084519039144262) during the session:

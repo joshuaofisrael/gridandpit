@@ -1,7 +1,9 @@
 ---
+
 title: Alonso hails 'phenomenal' Aston Martin in Brazil despite missing the points
 date: '2026-11-10'
 updatedAt: '2026-11-10'
+verificationStatus: announced
 category: Teams
 summary: Fernando Alonso qualified in the top ten for the first time this season and
   finished twelfth at Interlagos, while Lance Stroll retired with another battery
@@ -40,7 +42,6 @@ sources:
   publisher: Formula 1
   date: '2026-11-10'
 ---
-
 Aston Martin bounced back from a bruising Mexico City Grand Prix with its most competitive weekend of the season in Brazil, even though Fernando Alonso finished just outside the points in twelfth, [Formula 1 reported](https://www.formula1.com/en/latest/article/alonso-credits-phenomenal-car-after-strong-showing-in-sao-paulo.7d9xmDFQhJ3IRqGx0xuFHK).
 
 ## A first top ten qualifying of 2026

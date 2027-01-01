@@ -1,7 +1,9 @@
 ---
+
 title: Norris says a wet Las Vegas GP would be "scary" on Pirelli's current rain tyres
 date: '2026-11-17T14:10:00.000Z'
 updatedAt: '2026-11-17T14:10:00.000Z'
+verificationStatus: reported
 category: News
 summary: After the first fully wet weekend of the new rules in Sao Paulo, Lando Norris,
   Max Verstappen and Carlos Sainz say the intermediates lose grip when cold. Forecasts
@@ -45,7 +47,6 @@ sources:
   publisher: Autosport
   date: '2026-11-16'
 ---
-
 Lando Norris wants Pirelli to bring much better rain tyres for 2027, and he fears the current ones would struggle if it rains at this weekend's Las Vegas Grand Prix, [Autosport reports](https://www.autosport.com/f1/news/lando-norris-f1-needs-better-rain-tyres-as-wet-las-vegas-would-be-scary/10874886/).
 
 ## What Brazil showed

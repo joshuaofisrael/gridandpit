@@ -1,8 +1,10 @@
 ---
+
 title: Apple TV to stream the full Las Vegas Grand Prix weekend free in the United
   States
 date: '2026-11-11T14:40:00.000Z'
 updatedAt: '2026-11-11T14:40:00.000Z'
+verificationStatus: reported
 category: News
 summary: Grandprix.com reported on 10 November that U.S. viewers can watch practice,
   qualifying and the 21 November night race on Apple TV without a subscription, under
@@ -44,7 +46,6 @@ sources:
   publisher: Grandprix.com
   date: '2026-11-10'
 ---
-
 U.S. viewers will be able to watch the entire Las Vegas Grand Prix weekend live on Apple TV without a subscription, [Grandprix.com reported](https://www.grandprix.com/news/apple-tv-to-stream-full-las-vegas-gp-weekend-free-in-the-us.html) on 10 November. The free coverage is described as running from Thursday practice through the Saturday night race on 21 November, including all three practice sessions, Friday qualifying and the race itself.
 
 According to that report, first practice starts at 4:30 p.m. Las Vegas time on 19 November, with the second session at 8 p.m. Friday follows the same timetable for final practice and qualifying. The race starts at 8 p.m. Las Vegas time on Saturday, 21 November, which Grandprix.com said is 11 p.m. in New York.

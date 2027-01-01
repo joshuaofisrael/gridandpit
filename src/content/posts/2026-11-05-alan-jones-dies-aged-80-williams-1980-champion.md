@@ -1,9 +1,11 @@
 ---
+
 title: "1980 Formula 1 World Champion Alan Jones Dies Aged 80"
 description: "Australia's 1980 Formula 1 world champion Alan Jones, Williams' first title winner, has died at 80 after a short illness; Formula 1, Williams and Motorsport Australia issued tributes on 5 November 2026."
 summary: "Alan Jones, Australia's 1980 Formula 1 world champion and Williams' first title winner, has died aged 80 after a short illness; F1, Williams and Motorsport Australia paid tribute on 5 Nov 2026."
 date: 2026-11-05
 updatedAt: 2026-11-05
+verificationStatus: announced
 category: News
 tags:
   - alan-jones
@@ -50,7 +52,6 @@ sources:
     publisher: "Motorsport Australia"
     date: 2026-11-05
 ---
-
 Alan Jones, the Australian who won the 1980 Formula 1 World Championship with Williams, has died at the age of 80 after a short illness. Formula 1, Williams Racing, BBC Sport and Motorsport Australia all reported the news on 5 November 2026.
 
 [Formula 1 wrote on X](https://x.com/F1/status/2118259872235929643): "We are very saddened to hear of the passing of World Champion Alan Jones. 'Jonesy' made his first F1 entrance at the 1975 Spanish Grand Prix with the Hesketh squad before going on to famously claim the title in 1980 alongside Frank Williams at his eponymous team." The championship's longer tribute is on [Formula1.com](https://www.formula1.com/en/latest/article/f1-champion-alan-jones-passes-away-aged-80.47VhlGhEpLtaMwCOlLAB3Y).

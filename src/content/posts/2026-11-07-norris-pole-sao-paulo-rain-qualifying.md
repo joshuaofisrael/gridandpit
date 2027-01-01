@@ -1,8 +1,10 @@
 ---
+
 title: Norris takes Sao Paulo pole in rain-hit qualifying as Russell and Leclerc drop
   back
 date: '2026-11-07'
 updatedAt: '2026-11-07'
+verificationStatus: announced
 publishAt: '2026-11-07T22:05:00.000Z'
 category: News
 summary: Lando Norris took pole for the Sao Paulo Grand Prix with a 1:27.470 in wet
@@ -62,6 +64,11 @@ sources:
   publisher: F1i
   date: '2026-11-07'
 ---
+<aside class="legal-hold-notice" role="note">
+
+**Content held pending rights review.** Full race classifications, standings tables and session timing grids copied from Formula1.com results pages are withheld on this URL until commercial republication rights are confirmed. The independently reported facts below remain, with links to primary sources. Grid and Pit is not affiliated with Formula 1 or the FIA.
+
+</aside>
 
 Lando Norris took pole position for the Sao Paulo Grand Prix after a rain-soaked, heavily delayed qualifying session at Interlagos on Saturday.
 
@@ -78,15 +85,6 @@ The qualifying order is not the starting order. Russell has a five-place grid pe
 Ferrari's Charles Leclerc qualified fourth but carries a 10-place penalty for a new internal combustion engine, which [ESPN said](https://www.espn.com/f1/story/_/id/50389061/lando-norris-sao-paulo-grand-prix-brazil-formula-1) drops him to 14th. That promotes Racing Bulls' Liam Lawson from fifth to third.
 
 The wet conditions also rewarded the midfield. Audi's Nico Hulkenberg qualified sixth and will start fourth, Haas driver Oliver Bearman was eighth and will start sixth, and Fernando Alonso and Alex Albon completed the top 10. Lewis Hamilton (11th) and Max Verstappen (16th) already faced power unit penalties that send them to the back.
-
-| Pos | Driver | Team | Q3 time |
-| --- | --- | --- | --- |
-| 1 | Lando Norris | McLaren | 1:27.470 |
-| 2 | George Russell | Mercedes | 1:27.674 |
-| 3 | Kimi Antonelli | Mercedes | 1:28.095 |
-| 4 | Charles Leclerc | Ferrari | 1:28.289 |
-| 5 | Liam Lawson | Racing Bulls | 1:28.321 |
-| 6 | Nico Hulkenberg | Audi | 1:28.668 |
 
 Qualifying times via [F1i](https://f1i.com/news/577452-sao-paulo-grand-prix-qualifying-results-2.html). Grid positions are subject to the official FIA starting grid.
 

@@ -4,6 +4,12 @@
   <source srcset="{{ ('/assets/images/' ~ srcBase ~ '.webp') | url }}" type="image/webp">
   <img src="{{ ('/assets/images/' ~ srcBase ~ '.webp') | url }}" alt="{{ imageAlt }}" width="{{ imageWidth or 1200 }}" height="{{ imageHeight or 675 }}" loading="{{ imageLoading or 'lazy' }}" decoding="async"{% if imagePriority %} fetchpriority="{{ imagePriority }}"{% endif %}>
 </picture>
+{% elif legalGate.photorealRaceImagery and (srcBase | isPhotorealRaceImage) %}
+<div class="image-slot" role="note">
+  <p class="image-slot-kicker">Image held pending rights review</p>
+  <p class="image-slot-alt">{{ imageAlt }}</p>
+  <p class="image-slot-path">AI photoreal race imagery is withheld from public pages until counsel confirms rights. No Formula 1 logos or official photos are used. Set <code>LEGAL_HOLD_PHOTOREAL_RACE_IMAGERY=false</code> only after review.</p>
+</div>
 {% else %}
 <div class="image-slot">
   <p class="image-slot-kicker">Photoreal image slot</p>

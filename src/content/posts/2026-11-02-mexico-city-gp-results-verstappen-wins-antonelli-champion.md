@@ -1,7 +1,9 @@
 ---
+
 title: "Mexico City Grand Prix 2026 results: Verstappen wins as Antonelli becomes F1 champion"
 date: 2026-11-02
 updatedAt: 2026-11-02
+verificationStatus: confirmed
 category: Results
 summary: "Max Verstappen won the Mexico City Grand Prix by 0.799 seconds from Lewis Hamilton, but third place was enough for Kimi Antonelli to clinch the 2026 title, the youngest champion in F1 history. Full standings after Mexico City are inside."
 description: "Mexico City GP 2026 result: Verstappen beats Hamilton by 0.799s, Antonelli third and champion. Standings after Mexico: Antonelli 380, Verstappen 261, Hamilton 259."
@@ -68,6 +70,11 @@ sources:
     publisher: "Crash.net"
     date: 2026-11-02
 ---
+<aside class="legal-hold-notice" role="note">
+
+**Content held pending rights review.** Full race classifications, standings tables and session timing grids copied from Formula1.com results pages are withheld on this URL until commercial republication rights are confirmed. The independently reported facts below remain, with links to primary sources. Grid and Pit is not affiliated with Formula 1 or the FIA.
+
+</aside>
 
 Max Verstappen won the Mexico City Grand Prix on Sunday, finishing 0.799 seconds ahead of Lewis Hamilton, according to the [official race result](https://www.formula1.com/en/results/2026/races/1298/mexico/race-result). Third place was enough for Kimi Antonelli to clinch the 2026 drivers' title, [BBC Sport reported](https://www.bbc.com/sport/formula1/articles/cv62y1e6wly6o), so there is a winner of the race and a separate winner of the championship on the same afternoon at the Autódromo Hermanos Rodríguez.
 
@@ -81,24 +88,11 @@ Ferrari's Charles Leclerc led early after passing Hamilton on the opening lap, b
 
 Pirelli's post race report says Verstappen ran a two stop strategy, Medium tires to a new set of Softs on lap 27, then another Soft after the red flag, and that he held off Hamilton's late pressure to the finish, according to [Pirelli](https://press.pirelli.com/the-champions-podium-verstappen-wins-in-mexico-as-kimi-secures-the-title/). Antonelli started on Softs, switched to Mediums on lap 43 and fitted a used set of Softs at the restart, a strategy [Pirelli said](https://press.pirelli.com/the-champions-podium-verstappen-wins-in-mexico-as-kimi-secures-the-title/) was enough to secure third place and the title.
 
-## Full classification and penalties
+## Result and penalties (independent reporting)
 
-The top ten finishers, by the [official classification](https://www.formula1.com/en/results/2026/races/1298/mexico/race-result), also confirmed by the [FIA's own results page](https://www.fia.com/events/fia-formula-one-world-championship/season-2026/2026-classifications):
+The full finishing order is not republished here. Readers should use the [FIA classifications page](https://www.fia.com/events/fia-formula-one-world-championship/season-2026/2026-classifications) or the [Formula1.com race-result page](https://www.formula1.com/en/results/2026/races/1298/mexico/race-result) for the complete order. Independently reported: Verstappen won, Hamilton was second and Antonelli was third, as cited above.
 
-| Pos | Driver | Team | Points |
-| --- | --- | --- | --- |
-| 1 | Max Verstappen | Red Bull Racing | 25 |
-| 2 | Lewis Hamilton | Ferrari | 18 |
-| 3 | Kimi Antonelli | Mercedes | 15 |
-| 4 | Charles Leclerc | Ferrari | 12 |
-| 5 | Lando Norris | McLaren | 10 |
-| 6 | George Russell | Mercedes | 8 |
-| 7 | Liam Lawson | Racing Bulls | 6 |
-| 8 | Gabriel Bortoleto | Audi | 4 |
-| 9 | Isack Hadjar | Red Bull Racing | 2 |
-| 10 | Ryo Hirakawa | Haas F1 Team | 1 |
-
-Three drivers were penalized after the race. Oscar Piastri was given a ten second penalty for causing a collision, and both Franco Colapinto and Pierre Gasly were penalized for failing to slow under yellow flags, the [official result page notes](https://www.formula1.com/en/results/2026/races/1298/mexico/race-result). None of the three scored points once the penalties were applied, which is also reflected in the [FIA classification](https://www.fia.com/events/fia-formula-one-world-championship/season-2026/2026-classifications).
+Three drivers were penalized after the race. Oscar Piastri was given a ten second penalty for causing a collision, and both Franco Colapinto and Pierre Gasly were penalized for failing to slow under yellow flags, according to those same classification pages. None of the three scored points once the penalties were applied.
 
 ## Antonelli clinches the title
 
@@ -110,36 +104,9 @@ At 20 years old, Antonelli is the youngest champion in Formula 1 history, beatin
 
 Antonelli's point total jumps from 365 before the weekend to 380 after it, well clear of the field, the [official drivers' standings show](https://www.formula1.com/en/results/2026/drivers). Behind him, Verstappen's win moves him up to second place in the championship, two points ahead of Hamilton, according to both [Formula 1](https://www.formula1.com/en/latest/article/antonelli-crowned-youngest-ever-f1-champion-as-verstappen-wins-eventful-mexico-city-grand-prix.xpMMeef0KmRURs9IDs3LH) and [Crash.net](https://www.crash.net/f1/results/1109260/1/new-f1-championship-standings-after-mexico-grand-prix).
 
-| Pos | Driver | Team | Points |
-| --- | --- | --- | --- |
-| 1 | Kimi Antonelli | Mercedes | 380 |
-| 2 | Max Verstappen | Red Bull Racing | 261 |
-| 3 | Lewis Hamilton | Ferrari | 259 |
-| 4 | George Russell | Mercedes | 250 |
-| 5 | Charles Leclerc | Ferrari | 245 |
-| 6 | Lando Norris | McLaren | 221 |
-| 7 | Oscar Piastri | McLaren | 144 |
-| 8 | Isack Hadjar | Red Bull Racing | 107 |
-| 9 | Liam Lawson | Racing Bulls | 83 |
-| 10 | Pierre Gasly | Alpine | 42 |
-
 George Russell drops from second to fourth in the table after finishing sixth in Mexico City, while Charles Leclerc moves up to fifth, both the [official standings](https://www.formula1.com/en/results/2026/drivers) and [Crash.net](https://www.crash.net/f1/results/1109260/1/new-f1-championship-standings-after-mexico-grand-prix) show. Our [fight for second piece](/articles/2026-10-28-f1-fight-for-second-russell-hamilton-verstappen-leclerc/) from before the race named these same four drivers as the ones to watch for the runner up spot, and that is exactly how it has played out.
 
 In the constructors' table, Mercedes leads on 630 points to Ferrari's 504, with Red Bull Racing third on 382, the [official team standings](https://www.formula1.com/en/results/2026/team) and [Crash.net](https://www.crash.net/f1/results/1109260/1/new-f1-championship-standings-after-mexico-grand-prix) both confirm.
-
-| Pos | Team | Points |
-| --- | --- | --- |
-| 1 | Mercedes | 630 |
-| 2 | Ferrari | 504 |
-| 3 | Red Bull Racing | 382 |
-| 4 | McLaren | 365 |
-| 5 | Racing Bulls | 108 |
-| 6 | Alpine | 69 |
-| 7 | Haas F1 Team | 31 |
-| 8 | Audi | 27 |
-| 9 | Williams | 12 |
-| 10 | Aston Martin | 7 |
-| 11 | Cadillac | 0 |
 
 Mercedes did not quite wrap up the constructors' title in Mexico City, and Crash.net notes the team is now close enough that it could be settled at the [next round in Sao Paulo](https://www.crash.net/f1/results/1109260/1/new-f1-championship-standings-after-mexico-grand-prix). Cadillac, the American team, has yet to score a point this season, the same standings page confirms.
 

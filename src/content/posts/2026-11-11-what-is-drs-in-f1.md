@@ -1,7 +1,9 @@
 ---
+
 title: What Happened to DRS? F1's 2026 Active Aero and Overtake Mode Explained
 date: '2026-11-11'
 updatedAt: '2026-11-11'
+verificationStatus: announced
 category: Rules Explainers
 summary: DRS is gone from Formula 1 in 2026. Here's how Straight Mode active aero
   and the new Overtake Mode work, how the one-second detection rule carried over,
@@ -51,7 +53,6 @@ sources:
   publisher: formula1.com
   date: '2026-11-11'
 ---
-
 For more than a decade, the **Drag Reduction System (DRS)** was Formula 1's overtaking aid. A driver within one second of the car ahead could open a flap in the rear wing on certain straights. That shed drag and gained top speed. In 2026, with new chassis and power unit rules, DRS in that form is gone. Two new systems replaced it: **active aerodynamics** (Straight Mode and Corner Mode), which every car uses, and **Overtake Mode**, an electrical power boost for the chasing car. Here is how both work, based on the FIA's 2026 Sporting Regulations and Formula 1's own explainers.
 
 ## What DRS did, in brief

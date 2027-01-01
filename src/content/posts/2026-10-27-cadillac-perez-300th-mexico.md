@@ -1,7 +1,9 @@
 ---
+
 title: "Cadillac takes Sergio Pérez home for his 300th Grand Prix, starting with a Mexico City street run"
 date: 2026-10-27
 updatedAt: 2026-10-27
+verificationStatus: announced
 category: Teams
 summary: "Cadillac makes its first appearance in Mexico with a Pérez show run on Paseo de la Reforma on Wednesday, ahead of the driver's 300th Grand Prix and a weekend that tests a team still looking for points."
 description: "Cadillac's Sergio Pérez show run in Mexico City on Oct 28 (noon ET), his 300th Grand Prix, and where the American team stands after Austin."
@@ -54,7 +56,6 @@ sources:
     publisher: "Formula 1"
     date: 2026-10-27
 ---
-
 Cadillac arrives in Mexico City this week with a milestone to celebrate. Sergio Pérez will start his 300th Grand Prix on Sunday at his home race, and the American team is marking it with a show run on Paseo de la Reforma, the city's grand central avenue, on Wednesday, October 28.
 
 ## The show run, in US time
