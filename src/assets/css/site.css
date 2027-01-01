@@ -663,6 +663,47 @@ main:focus { outline: none; }
   box-shadow: 0 10px 24px rgba(7, 19, 31, 0.05);
 }
 
+.legal-hold-notice {
+  margin: 1.25rem 0 1.75rem;
+  padding: 1rem 1.1rem;
+  border: 2px solid var(--header);
+  background: #fff8e8;
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 0.98rem;
+}
+.legal-hold-notice .legal-hold-title,
+.legal-hold-notice h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.05rem;
+}
+.legal-hold-notice p { margin: 0.45rem 0 0; }
+.accuracy-label {
+  margin: 0.75rem 0 0;
+  padding: 0.55rem 0.75rem;
+  border-left: 4px solid var(--link);
+  background: var(--paper-deep);
+  font-family: var(--sans);
+  font-size: 0.95rem;
+}
+.accuracy-kicker {
+  display: inline-block;
+  margin-right: 0.4rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+}
+.accuracy-confirmed { border-left-color: var(--green); }
+.accuracy-announced { border-left-color: var(--cyan); }
+.accuracy-reported { border-left-color: #9a6700; }
+.ai-illustration-label {
+  display: block;
+  margin: 0 0 0.35rem;
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  color: var(--muted);
+}
 .piece-label {
   display: inline-block;
   margin: 0.35rem 0;

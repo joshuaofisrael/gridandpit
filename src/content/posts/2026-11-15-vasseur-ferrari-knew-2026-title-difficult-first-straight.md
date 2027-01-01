@@ -1,8 +1,10 @@
 ---
+
 title: Vasseur says Ferrari knew from the first straight that the 2026 title would
   be hard to win
 date: '2026-11-15T13:50:00.000Z'
 updatedAt: '2026-11-15T13:50:00.000Z'
+verificationStatus: reported
 category: Teams
 summary: The Ferrari team principal says Mercedes were six to seven tenths faster
   in the opening six races and that straight-line speed held the SF-26 back, but believes
@@ -48,7 +50,6 @@ sources:
   publisher: Formula1.com
   date: '2026-11-09'
 ---
-
 Ferrari team principal Fred Vasseur says the team realised at the very start of the season that winning the 2026 title would be difficult. "We understood from the first straight line," he said, [according to PlanetF1](https://www.planetf1.com/news/ferrari-f1-2026-mercedes-title-loss-concession), pointing to a straight-line speed deficit that two engine upgrades have not fully closed.
 
 ## Six or seven tenths

@@ -1,8 +1,10 @@
 ---
+
 title: '"I don''t even want to know my heart rate": Verstappen says no to F1''s WHOOP
   TV plan, Leclerc says yes'
 date: '2026-11-19T17:25:00.000Z'
 updatedAt: '2026-11-19T17:25:00.000Z'
+verificationStatus: reported
 category: News
 summary: Max Verstappen says he will not take part in F1's plan to show drivers' heart
   rates on TV from 2027, calling it a privacy matter. Charles Leclerc is happy to
@@ -51,7 +53,6 @@ sources:
   publisher: Motorsport.com
   date: '2026-11-19'
 ---
-
 F1's plan to put drivers' heart rates on TV has its first high-profile refusal. "Max Verstappen won't take part in next year's experiment to show F1 drivers' heart rates to fans," [Autosport posted on X](https://x.com/autosport/status/2123340503689379962) on Thursday.
 
 ## What Verstappen said

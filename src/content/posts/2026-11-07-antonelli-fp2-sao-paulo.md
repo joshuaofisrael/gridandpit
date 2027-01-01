@@ -1,7 +1,9 @@
 ---
+
 title: "Antonelli tops Sao Paulo FP2 ahead of Norris and Verstappen"
 date: 2026-11-07
 updatedAt: 2026-11-07
+verificationStatus: reported
 category: News
 summary: "Formula 1 said Kimi Antonelli ended Friday FP2 on top at Interlagos, ahead of Lando Norris and Max Verstappen. Mercedes confirmed Antonelli P1 and George Russell P4."
 description: "Kimi Antonelli topped Sao Paulo Grand Prix FP2 for Mercedes, with Norris second and Verstappen third, Formula 1 and Mercedes reported."
@@ -44,7 +46,6 @@ sources:
     publisher: "Mercedes-AMG Petronas F1 on X"
     date: 2026-11-06
 ---
-
 Formula 1 said Kimi Antonelli ended Friday's second practice on top at the Sao Paulo Grand Prix.
 
 The championship [posted the FP2 classification](https://x.com/F1/status/2118797838423568791) with Antonelli first, then followed with a [report link](https://x.com/F1/status/2118800191235178669) saying he led Lando Norris and Max Verstappen. Mercedes [confirmed](https://x.com/MercedesAMGF1/status/2118796909498503191) that Antonelli was fastest and that George Russell finished Friday in fourth.

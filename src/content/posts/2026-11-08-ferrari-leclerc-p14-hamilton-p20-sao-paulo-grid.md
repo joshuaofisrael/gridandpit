@@ -1,7 +1,9 @@
 ---
+
 title: Ferrari confirm Leclerc starts 14th and Hamilton 20th in Sao Paulo after penalties
 date: '2026-11-08'
 updatedAt: '2026-11-08'
+verificationStatus: announced
 category: News
 summary: Ferrari posted that Charles Leclerc starts the Sao Paulo Grand Prix from
   P14 and Lewis Hamilton from P20 after power unit penalties. Leclerc took a 10-place
@@ -51,7 +53,6 @@ sources:
   publisher: BBC Sport
   date: '2026-11-07'
 ---
-
 Ferrari have confirmed both of their cars start the Sao Paulo Grand Prix well down the order after power unit penalties.
 
 The team [posted a starting-grid graphic](https://x.com/ScuderiaFerrari/status/2119399541661401256) on race morning, 8 November 2026: "Here's where LH and CL start for today's São Paulo GP, after penalties were applied." The graphic shows Charles Leclerc in P14 and Lewis Hamilton in P20.

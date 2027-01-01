@@ -1,7 +1,9 @@
 ---
+
 title: "2027 F1 seats still open: Bearman's Haas delay, Racing Bulls and Herta's Cadillac chance"
 date: 2026-10-27
 updatedAt: 2026-10-30
+verificationStatus: announced
 category: Driver Market
 summary: "Three 2027 race seats are still officially unconfirmed, and Cadillac's chief executive says there is always a chance for American Colton Herta. Here is where every open question stands."
 description: "Which 2027 F1 seats are still open: Oliver Bearman's delayed Haas deal, both Racing Bulls cars, and whether Colton Herta can still land a Cadillac race seat."
@@ -54,7 +56,6 @@ sources:
     publisher: "RACER"
     date: 2026-10-26
 ---
-
 Most of the 2027 grid is set, but a handful of seats are still officially open as the season enters its final five races. [RacingNews365](https://racingnews365.com/oliver-bearman-issues-firm-declaration-over-f1-future-amid-new-contract-delay) counts three unconfirmed seats: Oliver Bearman's at Haas and both cars at Racing Bulls. Cadillac's lineup is officially settled on paper, but its chief executive has opened the door to change. Here is where each question stands. For the moves already done, including Rafael Câmara's promotion to Haas, see our [2027 driver market tracker](/articles/2026-10-27-f1-2027-driver-market/).
 
 ## Bearman and Haas

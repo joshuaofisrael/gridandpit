@@ -1,7 +1,9 @@
 ---
+
 title: 'Mekies: Verstappen''s P21-to-P2 drive in Brazil beat Red Bull''s own simulations'
 date: '2026-11-09'
 updatedAt: '2026-11-09'
+verificationStatus: announced
 category: Teams
 summary: Red Bull's Laurent Mekies said no sim predicted Verstappen gaining 14 places
   in five laps, explained why Hadjar was not given P2 back, and called it Hadjar's
@@ -47,7 +49,6 @@ sources:
   publisher: Formula 1
   date: '2026-11-08'
 ---
-
 Red Bull team principal Laurent Mekies says Max Verstappen's climb from 21st on the grid to second in the Sao Paulo Grand Prix was beyond anything the team's simulations predicted. Isack Hadjar finished third to give Red Bull a double podium. Mekies explained the result to [Formula 1](https://www.formula1.com/en/latest/article/mekies-explains-how-verstappen-outperformed-red-bulls-own-simulations-in-brazil.1ps87tyvjdEf23vDCaDXOZ).
 
 "No sim in the world would predict that you go from P21 to P2, or that you get 14 places in five laps," Mekies said. "So he's beating the sim on a regular basis!"

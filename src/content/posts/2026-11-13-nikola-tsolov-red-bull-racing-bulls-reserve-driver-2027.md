@@ -1,7 +1,9 @@
 ---
+
 title: Nikola Tsolov named reserve driver for Red Bull and Racing Bulls in 2027
 date: '2026-11-13T13:50:00.000Z'
 updatedAt: '2026-11-13T13:50:00.000Z'
+verificationStatus: announced
 category: Driver Market
 summary: Red Bull has made the 19-year-old Bulgarian reserve for both of its Formula
   1 teams next year, with simulator work, practice outings and older-car testing,
@@ -54,7 +56,6 @@ sources:
   publisher: Autosport
   date: '2026-11-12'
 ---
-
 Nikola Tsolov will be the reserve driver for both Oracle Red Bull Racing and Visa Cash App Racing Bulls in 2027. Red Bull confirmed the role [on its website](https://www.redbullracing.com/int-en/nikola-tsolov-reserve-driver-2027) and [in a post on X](https://x.com/redbullracing/status/2120894951974224377) on Thursday, the same day Racing Bulls said [Liam Lawson and Arvid Lindblad would stay](/articles/2026-11-12-racing-bulls-keep-lawson-lindblad-2027/) as its race drivers.
 
 ## What the role involves

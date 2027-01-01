@@ -1,7 +1,9 @@
 ---
+
 title: "Two Americans in Mexico City practice: Herta and Crawford head a six car FP1 shake up"
 date: 2026-10-28
 updatedAt: 2026-10-28
+verificationStatus: announced
 category: Teams
 summary: "Colton Herta and Jak Crawford both drive in first practice at the Mexico City Grand Prix, as six regular drivers hand over their cars to reserves and rookies on Friday."
 description: "Mexico City GP FP1 2026 driver changes: Colton Herta, Jak Crawford, Frederik Vesti, Freddie Slater, Gabriele Mini and Luke Browning, plus US start times."
@@ -54,7 +56,6 @@ sources:
     publisher: "Grandprix.com"
     date: 2026-10-27
 ---
-
 First practice at the Mexico City Grand Prix on Friday, October 30 will look very different from a normal session. Six regular drivers are handing their cars to reserves and rookies, according to [Grande Prêmio](https://grandepremio.com/en/f1/f1-today-hertas-licence-battle-mexico-fp1-shake-up-and-antonellis-title-chance/), and two of the stand ins are American: Colton Herta at Cadillac and Jak Crawford at Aston Martin.
 
 The session starts at 12:30 PM local time, which is 2:30 PM Eastern, 1:30 PM Central, 12:30 PM Mountain and 11:30 AM Pacific. US clocks do not fall back until Sunday morning, so Friday is still on daylight time. Every session is listed in our [Mexico City race times guide](/articles/2026-10-27-mexico-city-gp-race-times-us/).

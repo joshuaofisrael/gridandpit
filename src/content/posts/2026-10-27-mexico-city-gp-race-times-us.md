@@ -1,7 +1,9 @@
 ---
+
 title: "Mexico City Grand Prix 2026 start times in ET, CT, MT and PT"
 date: 2026-10-27
 updatedAt: 2026-10-27
+verificationStatus: announced
 category: Race Times
 summary: "The Mexico City Grand Prix starts Sunday, November 1 at 3 PM Eastern, 2 PM Central, 1 PM Mountain and noon Pacific. Daylight saving time ends that morning, so race day runs on standard time."
 description: "Mexico City GP 2026 race starts Sunday Nov 1 at 3 PM ET, 2 PM CT, 1 PM MT, 12 PM PT. Full practice and qualifying times in US time zones."
@@ -37,7 +39,6 @@ sources:
     publisher: "BBC Sport"
     date: 2026-10-25
 ---
-
 The 2026 Mexico City Grand Prix starts on Sunday, November 1 at 3 PM Eastern, 2 PM Central, 1 PM Mountain and 12 PM Pacific. The [official timetable](https://www.formula1.com/en/latest/article/formula-1-gran-premio-de-la-ciudad-de-mexico-2026.14b3wTWzNNLJ5Wd8cG7HCQ) lists the race at 14:00 local time over 71 laps of the Autodromo Hermanos Rodriguez, and notes that Mexico City is six hours behind UTC. That puts lights out at 20:00 UTC.
 
 One detail matters for American viewers: daylight saving time in the United States ends at 2 AM on Sunday, November 1. Friday and Saturday sessions are on daylight time, and the race is on standard time. Grid and Pit converted each session from the official UTC offset with that change applied.

@@ -1,7 +1,9 @@
 ---
+
 title: Audi's appeal over Tsunoda's Monza point to be heard by the FIA on 25 November
 date: '2026-11-14T13:55:00.000Z'
 updatedAt: '2026-11-14T13:55:00.000Z'
+verificationStatus: reported
 category: Results
 summary: The FIA International Court of Appeal will hear Audi's case in Paris. If
   it succeeds, Gabriel Bortoleto could move into 10th place and take the final point
@@ -48,7 +50,6 @@ sources:
   publisher: GPblog
   date: '2026-11-13'
 ---
-
 The result of September's Italian Grand Prix is not settled yet. The FIA International Court of Appeal will hear Audi's appeal against Yuki Tsunoda's 10th place at Monza on 25 November at the FIA's Paris headquarters, [Motorsport Week reports](https://www.motorsportweek.com/2026/11/13/yuki-tsunoda-f1-audi/). [GPblog](https://www.gpblog.com/en/news/f1-today-fia-bans-f1-journalist-after-leclerc-jibe-as-tsunoda-faces-key-hearing) says the hearing will take place behind closed doors at 09:00 local time, with a verdict expected as soon as possible afterwards.
 
 ## What happened at Monza

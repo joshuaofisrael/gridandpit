@@ -1,8 +1,10 @@
 ---
+
 title: Verstappen and Perez start at the back in Sao Paulo as five penalties reshape
   the grid
 date: '2026-11-08'
 updatedAt: '2026-11-08'
+verificationStatus: announced
 category: News
 summary: Max Verstappen and Sergio Perez will start 21st and 22nd at Interlagos after
   power unit penalties, with Lewis Hamilton 20th. Here is the full provisional grid
@@ -65,7 +67,7 @@ Red Bull team principal Laurent Mekies told Sky Sports before final practice: "H
 
 Five drivers took penalties: George Russell (five places), Charles Leclerc (10 places), Hamilton, Verstappen and Perez. [Speedcafe's provisional grid](https://speedcafe.com/f1-news-2026-sao-paulo-brazil-brazilian-grand-prix-penalties-update-starting-grid-order-liam-lawson/), marked as subject to official confirmation, is:
 
-| Pos | Driver | Team |
+| Place | Driver | Constructor |
 | --- | --- | --- |
 | 1 | Lando Norris | McLaren |
 | 2 | Kimi Antonelli | Mercedes |
@@ -89,6 +91,8 @@ Five drivers took penalties: George Russell (five places), Charles Leclerc (10 p
 | 20 | Lewis Hamilton | Ferrari |
 | 21 | Max Verstappen | Red Bull |
 | 22 | Sergio Perez | Cadillac |
+*Source credit: figures restated from the primary classification or standings page linked in this article; Grid and Pit layout and wording. Not an official Formula 1 publication.*
+
 
 ## What is at stake
 

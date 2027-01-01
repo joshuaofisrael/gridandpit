@@ -1,7 +1,9 @@
 ---
+
 title: "Lewis Hamilton set for his 400th Grand Prix start in Brazil"
 date: 2026-11-06
 updatedAt: 2026-11-06
+verificationStatus: reported
 category: News
 summary: "Formula 1 said Lewis Hamilton will start his 400th Grand Prix at the Sao Paulo weekend, another landmark in a career already packed with milestones."
 description: "Formula 1 confirmed Lewis Hamilton will make his 400th Grand Prix start at the Brazilian Grand Prix weekend."
@@ -34,7 +36,6 @@ sources:
     publisher: "Formula 1 on X"
     date: 2026-11-05
 ---
-
 Formula 1 said Lewis Hamilton will start his 400th Grand Prix at the Sao Paulo weekend.
 
 In a [post on 5 November 2026](https://x.com/F1/status/2118483750116102548), the championship's official account wrote that his career has been packed with major milestones, and that another one arrives this weekend: Lewis will start his 400th Grand Prix. The post was tagged for the Brazil GP and carried a short career montage video.

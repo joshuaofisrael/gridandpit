@@ -1,8 +1,10 @@
 ---
+
 title: Wolff says Mercedes could throw their weight behind Russell in the fight for
   second place
 date: '2026-11-16T13:50:00.000Z'
 updatedAt: '2026-11-16T13:50:00.000Z'
+verificationStatus: reported
 category: Teams
 summary: With both titles won, Toto Wolff says Mercedes want George Russell to finish
   runner-up to Kimi Antonelli. Russell heads to Las Vegas third, 17 points behind
@@ -46,7 +48,6 @@ sources:
   publisher: Sky Sports
   date: '2026-11-16'
 ---
-
 Mercedes could put George Russell first over the last three races of the season to help him finish second in the drivers' championship, team principal Toto Wolff has said, [according to Sky Sports](https://www.skysports.com/f1/news/13611832/toto-wolff-says-mercedes-could-prioritise-george-russell-over-kimi-antonelli-in-final-races-of-2026-f1-season).
 
 ## The standings

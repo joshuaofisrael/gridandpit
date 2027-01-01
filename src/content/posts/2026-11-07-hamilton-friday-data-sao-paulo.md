@@ -1,7 +1,9 @@
 ---
+
 title: "Hamilton says Ferrari will dig into Friday data before Sao Paulo qualifying"
 date: 2026-11-07
 updatedAt: 2026-11-07
+verificationStatus: reported
 category: News
 summary: "Scuderia Ferrari posted Lewis Hamilton saying the team gathered useful Friday data at Interlagos and would work overnight to improve the car before qualifying."
 description: "Lewis Hamilton said Ferrari collected useful Friday practice data at Interlagos and would analyse it overnight ahead of Sao Paulo qualifying."
@@ -36,7 +38,6 @@ sources:
     publisher: "Scuderia Ferrari on X"
     date: 2026-11-06
 ---
-
 Lewis Hamilton said Ferrari gathered plenty of useful data on Friday at Interlagos and would work through it overnight ahead of qualifying.
 
 Scuderia Ferrari [posted his comments](https://x.com/ScuderiaFerrari/status/2118833305734799529) after a busy Sao Paulo Friday:

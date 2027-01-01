@@ -1,7 +1,9 @@
 ---
+
 title: "George Russell set for a five-place grid penalty at Sao Paulo for a fresh Mercedes engine"
 date: 2026-11-06
 updatedAt: 2026-11-06
+verificationStatus: announced
 category: News
 summary: "Sky Sports F1 said George Russell will take a five-place grid penalty at the Sao Paulo Grand Prix for a fresh Mercedes internal combustion engine, his second power-unit related drop since Singapore."
 description: "George Russell will take a five-place grid penalty at the Sao Paulo Grand Prix after Mercedes fit a fresh internal combustion engine."
@@ -43,7 +45,6 @@ sources:
     publisher: "Formula 1"
     date: 2026-11-06
 ---
-
 George Russell will take a five-place grid penalty at this weekend's Sao Paulo Grand Prix for use of a fresh Mercedes engine.
 
 In a [post on 6 November 2026](https://x.com/SkySportsF1/status/2118709328190619746), verified Sky Sports F1 wrote: "George Russell will take a five-place grid penalty at this weekend's Sao Paulo Grand Prix for use of a fresh Mercedes engine 🇧🇷"

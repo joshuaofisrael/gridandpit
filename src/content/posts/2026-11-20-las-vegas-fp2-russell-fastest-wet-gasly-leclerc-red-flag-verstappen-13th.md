@@ -1,8 +1,10 @@
 ---
+
 title: Russell snatched P1 on the final lap of a soaking Las Vegas FP2, and Verstappen
   ended up 13th
 date: '2026-11-20T13:30:00.000Z'
 updatedAt: '2026-11-20T13:30:00.000Z'
+verificationStatus: announced
 category: News
 summary: George Russell topped a wet second practice in Las Vegas with a 1:47.272
   set as the chequered flag fell, 0.071s ahead of Pierre Gasly and 0.333s ahead of
@@ -53,7 +55,6 @@ sources:
   publisher: Formula 1
   date: '2026-11-20'
 ---
-
 Las Vegas finally got some running, and George Russell timed it best. "Fastest in FP2: George, Pierre, Charles," [F1 posted on X](XF1) after Thursday night's session on the Strip.
 
 ## A last-gasp lap

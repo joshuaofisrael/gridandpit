@@ -1,8 +1,10 @@
 ---
+
 title: "McLaren aims its next upgrades at Brazil and Las Vegas"
 date: 2026-10-29T15:00:00.000Z
 publishAt: "2026-10-29T15:00:00.000Z"
 updatedAt: 2026-10-29
+verificationStatus: announced
 category: Teams
 summary: "Andrea Stella says Mexico City will see little new on the MCL40, with further upgrades planned for Brazil and Las Vegas. McLaren's own preview says the team will hone the Austin changes and bring only a small selection of parts."
 description: "McLaren expects only a small set of new parts in Mexico City. Andrea Stella says the next upgrades are for Brazil and Las Vegas."
@@ -54,7 +56,6 @@ sources:
     publisher: "Formula 1"
     date: 2026-10-25
 ---
-
 McLaren is not treating Mexico City as an upgrade weekend. Team principal Andrea Stella said the next parts are aimed at Brazil and Las Vegas, with little new hardware for the race in between.
 
 "Mexico there won't be very much, but Brazil and Vegas there will be some upgrades," Stella said, in comments reported by [PlanetF1](https://www.planetf1.com/news/mclaren-reveals-planned-upgrades-amid-oscar-piastri-concern) and [Sky Sports](https://www.skysports.com/f1/news/13604726/mexico-city-gp-mclaren-plan-further-upgrades-after-lando-norris-and-oscar-piastri-struggles-in-austin). He added that he hopes the remaining parts put the team in the fight for podiums and, later, closer to a win fight. He did not promise an immediate jump. Both outlets quote him saying upgrades are still in the pipeline, and that the team can bring them across Brazil and Las Vegas.

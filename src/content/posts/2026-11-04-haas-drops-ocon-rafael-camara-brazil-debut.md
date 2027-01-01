@@ -1,9 +1,11 @@
 ---
+
 title: "Haas Drops Esteban Ocon as Rafael Câmara Gets Home Formula 1 Debut in Brazil"
 description: "Haas has ended Esteban Ocon’s 2026 racing duties and will hand Brazilian prospect Rafael Câmara his Formula 1 debut at this weekend’s São Paulo Grand Prix,..."
 summary: "Haas has ended Esteban Ocon’s 2026 racing duties and will hand Brazilian prospect Rafael Câmara his Formula 1 debut at this weekend’s São Paulo Grand Prix,..."
 date: 2026-11-04
 updatedAt: 2026-11-04
+verificationStatus: announced
 category: News
 tags:
   - sao-paulo
@@ -45,7 +47,6 @@ sources:
     publisher: "Formula 1"
     date: 2026-11-04
 ---
-
 Haas has ended Esteban Ocon’s 2026 racing duties and will hand Brazilian prospect Rafael Câmara his Formula 1 debut at this weekend’s São Paulo Grand Prix, bringing forward a driver change originally scheduled for next season.
 
 Câmara will partner Oliver Bearman at Interlagos on November 6–8. Haas had already selected Câmara to replace Ocon for 2027, but the French driver’s removal during the Mexico City Grand Prix weekend has accelerated that transition. The team has confirmed that Ocon will not return to its race seat this year, according to [RacingNews365](https://racingnews365.com/haas-announce-esteban-ocon-replacement-for-sao-paulo-f1-grand-prix) and [Formula 1’s official report](https://www.formula1.com/en/latest/article/f2-racer-camara-to-make-f1-debut-at-sao-paulo-grand-prix-as-haas-confirm-ocon-will-not-return.12Qa0tpaMZ9kgnEuGJBKFp).

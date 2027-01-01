@@ -1,7 +1,9 @@
 ---
+
 title: "2027 F1 calendar: dates for Miami, Austin and Las Vegas, and why none of them has a Sprint"
 date: 2026-10-27
 updatedAt: '2026-11-11T19:15:00.000Z'
+verificationStatus: announced
 category: News
 summary: "The 2027 calendar has 24 Grands Prix and 10 Sprints. Miami runs April 30 to May 2, Austin October 22 to 24 and Las Vegas November 18 to 20, and all three are standard weekends."
 description: "2027 F1 calendar for US fans: Miami Apr 30 to May 2, Austin Oct 22 to 24, Las Vegas Nov 18 to 20. 24 races, 10 Sprints, none at the three US rounds."
@@ -47,7 +49,6 @@ sources:
     publisher: "Formula 1"
     date: 2026-10-27
 ---
-
 The 2027 season will again visit the United States three times, and American fans can already plan around the dates. The calendar, announced on September 16 by the [FIA](https://www.fia.com/news/2027-fia-formula-one-world-championship-calendar-announced) and [Formula 1](https://corp.formula1.com/2027-calendar-announced-with-10-sprint-events/) after approval by the World Motor Sport Council, has 24 Grands Prix in 22 countries and a record 10 Sprint weekends.
 
 ## The three US races

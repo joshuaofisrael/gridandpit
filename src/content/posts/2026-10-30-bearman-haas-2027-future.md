@@ -1,7 +1,9 @@
 ---
+
 title: "Bearman says staying at Haas for 2027 is his target and the team is finalizing details"
 date: 2026-10-30
 updatedAt: '2026-11-11T19:15:00.000Z'
+verificationStatus: reported
 category: Driver Market
 summary: "Oliver Bearman told Thursday's Mexico City press conference that continuing with Haas is his clear goal for 2027, and that the timing of any announcement is out of his hands."
 description: "Is Oliver Bearman staying at Haas in 2027? At the Mexico City GP he said he wants to continue and is finalizing a few things, alongside new teammate Rafael Camara."
@@ -42,7 +44,6 @@ sources:
     publisher: "RacingNews365"
     date: 2026-10-23
 ---
-
 Oliver Bearman says there is no doubt about where he wants to race next year. "I want to continue with Haas. That's definitely my goal," he told the [FIA press conference](https://www.fia.com/news/f1-2026-mexico-city-grand-prix-thursday-press-conference-transcript) in Mexico City on Thursday.
 
 ## "Not really in my hands"

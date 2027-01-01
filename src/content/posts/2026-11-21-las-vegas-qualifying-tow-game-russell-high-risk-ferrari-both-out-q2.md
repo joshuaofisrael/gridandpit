@@ -1,7 +1,9 @@
 ---
+
 title: '"Nobody wanted to be at the front": the tow game that wrecked Ferrari''s Las Vegas qualifying'
 date: '2026-11-21T14:05:00.000Z'
 updatedAt: '2026-11-21T14:05:00.000Z'
+verificationStatus: announced
 category: News
 summary: Slipstream tactics decided Las Vegas qualifying. George Russell says getting the tow right was "very high-risk", while Charles Leclerc and Lewis Hamilton both went out in Q2 and will start 11th and 12th before penalties.
 description: Slipstream tactics decided Las Vegas qualifying. George Russell says getting the tow right was "very high-risk", while Charles Leclerc and Lewis Hamilton both went out in Q2 and will start 11th and 12th before penalties.
@@ -45,7 +47,6 @@ sources:
   publisher: Formula1.com
   date: '2026-11-21'
 ---
-
 Las Vegas qualifying was less about the fastest car and more about who was behind whom. "Everyone was looking for a tow in Q3 and nobody wanted to be at the front of the pack," George Russell said, in a quote [Mercedes posted on X](https://x.com/MercedesAMGF1/status/2124054170843979781). "Getting it right was very high-risk, though, as you had to leave it incredibly late to get the maximum benefit."
 
 ## Why the tow mattered so much

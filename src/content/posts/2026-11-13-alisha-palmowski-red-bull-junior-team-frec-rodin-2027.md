@@ -1,8 +1,10 @@
 ---
+
 title: F1 Academy champion Alisha Palmowski joins Red Bull Junior Team and moves up
   to FREC with Rodin
 date: '2026-11-13T13:40:00.000Z'
 updatedAt: '2026-11-13T13:40:00.000Z'
+verificationStatus: announced
 category: Driver Market
 summary: The 20-year-old Briton gets a fully funded 2027 seat in the Formula Regional
   European Championship with Rodin Motorsport, backed by Red Bull and F1 Academy.
@@ -53,7 +55,6 @@ sources:
   publisher: F1 Academy
   date: '2026-11-13'
 ---
-
 Alisha Palmowski, who won the 2026 F1 Academy title in Austin, will join the Red Bull Junior Team next year and step up to the Formula Regional European Championship (FREC) with Rodin Motorsport. [Formula1.com reported](F1_AP) on Friday that the seat is fully funded, with Red Bull and F1 Academy supporting her 2027 campaign together.
 
 ## The deal

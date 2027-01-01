@@ -1,8 +1,10 @@
 ---
+
 title: Norris takes Sao Paulo pole in rain-hit qualifying as Russell and Leclerc drop
   back
 date: '2026-11-07'
 updatedAt: '2026-11-07'
+verificationStatus: announced
 publishAt: '2026-11-07T22:05:00.000Z'
 category: News
 summary: Lando Norris took pole for the Sao Paulo Grand Prix with a 1:27.470 in wet
@@ -79,7 +81,7 @@ Ferrari's Charles Leclerc qualified fourth but carries a 10-place penalty for a 
 
 The wet conditions also rewarded the midfield. Audi's Nico Hulkenberg qualified sixth and will start fourth, Haas driver Oliver Bearman was eighth and will start sixth, and Fernando Alonso and Alex Albon completed the top 10. Lewis Hamilton (11th) and Max Verstappen (16th) already faced power unit penalties that send them to the back.
 
-| Pos | Driver | Team | Q3 time |
+| Place | Driver | Constructor | Q3 time |
 | --- | --- | --- | --- |
 | 1 | Lando Norris | McLaren | 1:27.470 |
 | 2 | George Russell | Mercedes | 1:27.674 |
@@ -87,6 +89,8 @@ The wet conditions also rewarded the midfield. Audi's Nico Hulkenberg qualified 
 | 4 | Charles Leclerc | Ferrari | 1:28.289 |
 | 5 | Liam Lawson | Racing Bulls | 1:28.321 |
 | 6 | Nico Hulkenberg | Audi | 1:28.668 |
+*Source credit: figures restated from the primary classification or standings page linked in this article; Grid and Pit layout and wording. Not an official Formula 1 publication.*
+
 
 Qualifying times via [F1i](https://f1i.com/news/577452-sao-paulo-grand-prix-qualifying-results-2.html). Grid positions are subject to the official FIA starting grid.
 

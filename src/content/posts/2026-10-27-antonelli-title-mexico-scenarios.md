@@ -1,7 +1,9 @@
 ---
+
 title: "How Kimi Antonelli clinched the 2026 title in Mexico City"
 date: 2026-10-27
 updatedAt: 2026-11-20
+verificationStatus: announced
 category: Rules Explainers
 summary: "Third place in Mexico City made Antonelli the 2026 champion. The points math below is what BBC and Sky published before the race."
 description: "Third place in Mexico City made Antonelli the 2026 champion. The points math below is what BBC and Sky published before the race."
@@ -46,7 +48,6 @@ sources:
     publisher: "Guinness World Records"
     date: 2026-11-20
 ---
-
 Update, 20 November 2026: Antonelli finished third in Mexico City and clinched the title. [Guinness World Records](https://www.guinnessworldrecords.com/world-records/youngest-formula-one-world-champion), checked 20 November 2026, records the third place and his age of 20 years and 68 days. The classification is in our [Mexico City result](/articles/2026-11-02-mexico-city-gp-results-verstappen-wins-antonelli-champion/). The paragraphs below are the math [BBC Sport](https://www.bbc.com/sport/formula1/articles/cm20w8154wn0o) and [Sky Sports](https://www.skysports.com/f1/news/13603683/kimi-antonelli-f1-title-permutations-how-mercedes-driver-can-win-2026-formula-1-drivers-championship-at-mexico-city-gp-on-sunday) published before the race. They are not a live scenario.
 
 Before the race, Kimi Antonelli was champion in Mexico City if he finished ninth or better, or if neither George Russell nor Lewis Hamilton won. That is how BBC Sport and Sky Sports both laid it out after his win in Austin.

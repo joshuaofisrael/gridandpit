@@ -1,7 +1,9 @@
 ---
+
 title: "How Mercedes can clinch the 2026 F1 constructors' title in Sao Paulo"
 date: 2026-11-03
 updatedAt: 2026-11-03
+verificationStatus: confirmed
 category: Standings
 summary: "Mercedes leads Ferrari by 126 points with four races left, and only 129 points will be available after Sao Paulo. Outscore Ferrari by three at Interlagos on Sunday and the teams' title is settled, one week after Kimi Antonelli won the drivers' crown."
 description: "Mercedes can win the 2026 F1 constructors' championship at the Sao Paulo GP on Nov 8. The 126 point math, the finishes that clinch it, and race times in ET, CT, MT and PT."
@@ -61,12 +63,14 @@ Our [Mexico City result story](/articles/2026-11-02-mexico-city-gp-results-verst
 
 After Mexico City, Mercedes has 630 points and Ferrari 504, with Red Bull Racing third on 382 and McLaren fourth on 365, according to the [official team standings](https://www.formula1.com/en/results/2026/team) and [Crash.net](https://www.crash.net/f1/results/1109260/1/new-f1-championship-standings-after-mexico-grand-prix).
 
-| Pos | Team | Points | Gap to Mercedes |
+| Place | Constructor | Points | Gap to Mercedes |
 | --- | --- | --- | --- |
 | 1 | Mercedes | 630 | n/a |
 | 2 | Ferrari | 504 | 126 |
 | 3 | Red Bull Racing | 382 | 248 |
 | 4 | McLaren | 365 | 265 |
+*Source credit: figures restated from the primary classification or standings page linked in this article; Grid and Pit layout and wording. Not an official Formula 1 publication.*
+
 
 Only Ferrari can still catch Mercedes. Red Bull and McLaren are already further behind than the maximum points left in the season.
 
@@ -109,6 +113,8 @@ The race is 71 laps of the 4.309 kilometer Autodromo Jose Carlos Pace, better kn
 | Practice 3, Sat Nov 7 | 11:30 | 9:30 a.m. | 6:30 a.m. |
 | Qualifying, Sat Nov 7 | 15:00 | 1:00 p.m. | 10:00 a.m. |
 | Grand Prix, Sun Nov 8 | 14:00 | 12:00 p.m. | 9:00 a.m. |
+*Source credit: figures restated from the primary classification or standings page linked in this article; Grid and Pit layout and wording. Not an official Formula 1 publication.*
+
 
 Central and Mountain times, plus TV details, are in our [Sao Paulo race time guide](/articles/2026-10-27-sao-paulo-gp-2026-times-us/).
 

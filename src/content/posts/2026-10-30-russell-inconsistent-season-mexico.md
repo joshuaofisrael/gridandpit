@@ -1,7 +1,9 @@
 ---
+
 title: "Russell says he has never had a season like this, as Mercedes chases a wider window in Mexico"
 date: 2026-10-30
 updatedAt: 2026-10-30
+verificationStatus: announced
 category: News
 summary: "George Russell arrived in Mexico City second in the standings but only nine points clear of fifth. He told Thursday's press conference his form has swung more this year than at any point in his career, and explained why."
 description: "Why has George Russell struggled in 2026? At the Mexico City GP press conference he blamed early throttle, high rear tire pressures and a narrow Mercedes upgrade window."
@@ -38,7 +40,6 @@ sources:
     publisher: "Formula 1"
     date: 2026-10-26
 ---
-
 George Russell has the best car on the grid and is still second in the drivers' championship, but he admitted on Thursday in Mexico City that 2026 has been the most up and down season of his career. "I've never had a season like this in my career where the performance has fluctuated so much," he said in the [FIA press conference](https://www.fia.com/news/f1-2026-mexico-city-grand-prix-thursday-press-conference-transcript).
 
 ## A narrow window

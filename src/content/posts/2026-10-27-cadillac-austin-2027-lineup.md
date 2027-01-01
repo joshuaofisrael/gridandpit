@@ -1,7 +1,9 @@
 ---
+
 title: "Cadillac's home race in Austin ends without points as 2027 lineup questions grow"
 date: 2026-10-27
 updatedAt: 2026-10-27
+verificationStatus: announced
 category: Teams
 summary: "Sergio Pérez finished 19th and Valtteri Bottas retired at COTA, leaving Cadillac on zero points, while team principal Marcin Budkowski declined to confirm either driver for 2027."
 description: "Cadillac left Austin scoreless after Pérez finished 19th and Bottas retired, and Budkowski would not confirm the 2027 driver lineup."
@@ -50,7 +52,6 @@ sources:
     publisher: "Formula 1"
     date: 2026-10-25
 ---
-
 Cadillac left its home race at the Circuit of The Americas without points. Sergio Pérez finished 19th, one lap down, and Valtteri Bottas retired after 48 laps, according to the [official result](https://www.formula1.com/en/results/2026/races/1297/united-states/race-result). The team remains on zero points in the [constructors' standings](https://www.formula1.com/en/results/2026/team). Team principal Marcin Budkowski would not confirm whether Pérez and Bottas have contracts for 2027, [Motorsport Week reported](https://www.motorsportweek.com/2026/10/24/cadillac-f1-drivers-in-contact/).
 
 ## The weekend

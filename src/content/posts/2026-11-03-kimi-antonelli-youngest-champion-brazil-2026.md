@@ -1,9 +1,11 @@
 ---
+
 title: "Kimi Antonelli Arrives in Brazil as F1’s Youngest World Champion"
 description: "The newly crowned Mercedes driver heads to São Paulo after securing the 2026 drivers’ title in Mexico City."
 summary: "The newly crowned Mercedes driver heads to São Paulo after securing the 2026 drivers’ title in Mexico City."
 date: 2026-11-03
 updatedAt: 2026-11-03
+verificationStatus: announced
 category: News
 tags:
   - sao-paulo
@@ -33,7 +35,6 @@ sources:
     publisher: "Formula 1"
     date: 2026-11-03
 ---
-
 Kimi Antonelli will arrive at the November 6–8 São Paulo Grand Prix as [Formula 1](https://www.formula1.com/en/latest/article/what-time-is-the-formula-1-2026-sao-paulo-grand-prix-and-how-can-i-watch-it.6hpbTPt6gucIHBH8QztPjb)’s youngest world champion, Formula 1 confirmed in its November 3 race preview. Third place in Mexico City secured the championship for the Mercedes driver. The official preview says he has nine wins this season. Although the drivers’ title has been decided, the remaining races still matter for team standings, individual results and the shape of the 2026 season’s final chapter.
 
 For American viewers following the series through its growing U.S. calendar, Antonelli’s title is a major storyline heading toward the Las Vegas Grand Prix later this month. Brazil comes first, and Interlagos is a demanding circuit where weather and race execution can change the competitive order. A crowned champion can still race aggressively for wins, while rivals have incentives to finish the year strongly.

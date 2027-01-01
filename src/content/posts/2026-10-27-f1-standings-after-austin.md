@@ -1,7 +1,9 @@
 ---
+
 title: "F1 standings after Austin: Antonelli leads by 123, Mercedes on 607"
 date: 2026-10-27
 updatedAt: 2026-10-28
+verificationStatus: confirmed
 category: Standings
 summary: "After round 18 in Austin, Kimi Antonelli has 365 points to George Russell's 242, and Mercedes leads the constructors with 607 points to Ferrari's 474."
 description: "2026 F1 drivers and constructors standings after the United States Grand Prix: Antonelli 365, Russell 242, Hamilton 241; Mercedes 607, Ferrari 474."
@@ -45,9 +47,8 @@ sources:
 
 Kimi Antonelli leads the 2026 drivers' championship with 365 points after the United States Grand Prix, 123 ahead of Mercedes teammate George Russell on 242, according to the [official drivers' standings](https://www.formula1.com/en/results/2026/drivers). Mercedes leads the constructors' table with 607 points, ahead of Ferrari on 474, the [official team standings](https://www.formula1.com/en/results/2026/team) show.
 
-## Drivers' standings, top ten
-
-| Pos | Driver | Team | Points |
+## Drivers' championship (top ten)
+| Place | Driver | Constructor | Points |
 | --- | --- | --- | --- |
 | 1 | Kimi Antonelli | Mercedes | 365 |
 | 2 | George Russell | Mercedes | 242 |
@@ -59,12 +60,13 @@ Kimi Antonelli leads the 2026 drivers' championship with 365 points after the Un
 | 8 | Isack Hadjar | Red Bull Racing | 105 |
 | 9 | Liam Lawson | Racing Bulls | 77 |
 | 10 | Pierre Gasly | Alpine | 42 |
+*Source credit: figures restated from the primary classification or standings page linked in this article; Grid and Pit layout and wording. Not an official Formula 1 publication.*
+
 
 Only Russell and Hamilton can still mathematically beat Antonelli, [Sky Sports reports](https://www.skysports.com/f1/news/13603683/kimi-antonelli-f1-title-permutations-how-mercedes-driver-can-win-2026-formula-1-drivers-championship-at-mexico-city-gp-on-sunday). The gap from first to second, 123 points, is Grid and Pit arithmetic from the official table.
 
-## Constructors' standings
-
-| Pos | Team | Points |
+## Constructors' championship
+| Place | Constructor | Points |
 | --- | --- | --- |
 | 1 | Mercedes | 607 |
 | 2 | Ferrari | 474 |
@@ -77,6 +79,8 @@ Only Russell and Hamilton can still mathematically beat Antonelli, [Sky Sports r
 | 9 | Williams | 12 |
 | 10 | Aston Martin | 7 |
 | 11 | Cadillac | 0 |
+*Source credit: figures restated from the primary classification or standings page linked in this article; Grid and Pit layout and wording. Not an official Formula 1 publication.*
+
 
 Red Bull Racing and McLaren are level on 355 points in the [official table](https://www.formula1.com/en/results/2026/team). Cadillac, the new American team, has yet to score.
 

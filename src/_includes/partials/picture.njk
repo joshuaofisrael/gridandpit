@@ -4,9 +4,15 @@
   <source srcset="{{ ('/assets/images/' ~ srcBase ~ '.webp') | url }}" type="image/webp">
   <img src="{{ ('/assets/images/' ~ srcBase ~ '.webp') | url }}" alt="{{ imageAlt }}" width="{{ imageWidth or 1200 }}" height="{{ imageHeight or 675 }}" loading="{{ imageLoading or 'lazy' }}" decoding="async"{% if imagePriority %} fetchpriority="{{ imagePriority }}"{% endif %}>
 </picture>
+{% elif srcBase | isHeldImage %}
+<div class="image-slot" role="note">
+  <p class="image-slot-kicker">Image held pending rights review</p>
+  <p class="image-slot-alt">{{ imageAlt }}</p>
+  <p class="image-slot-path">This asset is withheld as clearly protected or misleading identifiable-driver imagery. No Formula 1 logos or official photos are used as site branding.</p>
+</div>
 {% else %}
 <div class="image-slot">
-  <p class="image-slot-kicker">Photoreal image slot</p>
+  <p class="image-slot-kicker">Image slot</p>
   <p class="image-slot-alt">{{ imageAlt }}</p>
   <p class="image-slot-path">Add <code>src/assets/images/{{ srcBase }}.webp</code> and <code>src/assets/images/{{ srcBase }}.avif</code>.</p>
 </div>

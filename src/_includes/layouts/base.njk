@@ -21,6 +21,35 @@
   {% include "partials/footer.njk" %}
   <script src="{{ '/assets/js/header.js' | url }}" defer></script>
   <script src="{{ '/assets/js/reveal.js' | url }}" defer></script>
-  {% if site.cloudflareAnalyticsToken %}<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ site.cloudflareAnalyticsToken }}"}'></script>{% endif %}
+  {# Cloudflare Web Analytics beacon is nonessential: load only after analytics consent. #}
+  {% if site.cloudflareAnalyticsToken %}
+  <script>
+    (function () {
+      var KEY = "mtm-analytics-consent";
+      var token = {{ site.cloudflareAnalyticsToken | dump | safe }};
+      function allowed() {
+        try {
+          if (navigator.globalPrivacyControl === true) return false;
+          return localStorage.getItem(KEY) === "granted";
+        } catch (e) { return false; }
+      }
+      function loadBeacon() {
+        if (!allowed() || window.__gpCfLoaded) return;
+        window.__gpCfLoaded = true;
+        var s = document.createElement("script");
+        s.defer = true;
+        s.src = "https://static.cloudflareinsights.com/beacon.min.js";
+        s.setAttribute("data-cf-beacon", JSON.stringify({ token: token }));
+        document.body.appendChild(s);
+      }
+      document.addEventListener("click", function (e) {
+        var t = e.target && e.target.closest ? e.target.closest("#mtm-consent .acc") : null;
+        if (t) setTimeout(loadBeacon, 0);
+      });
+      if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", loadBeacon);
+      else loadBeacon();
+    })();
+  </script>
+  {% endif %}
 </body>
 </html>

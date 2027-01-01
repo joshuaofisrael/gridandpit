@@ -1,8 +1,10 @@
 ---
+
 title: FIA confirms three Straight Mode zones for the Las Vegas GP, including the
   1.9km Strip run
 date: '2026-11-18T13:40:00.000Z'
 updatedAt: '2026-11-18T13:40:00.000Z'
+verificationStatus: reported
 category: Rules Explainers
 summary: The longest zone runs from after Turn 12 through the Turn 13 kink to Turn
   14. Overtake Mode detection is just after Turn 16, giving a chasing car within one
@@ -46,7 +48,6 @@ sources:
   publisher: PlanetF1
   date: '2026-11-17'
 ---
-
 The FIA has set three Straight Mode zones for this weekend's Las Vegas Grand Prix, [PlanetF1 reports](https://www.planetf1.com/news/fia-las-vegas-grand-prix-2026-active-aero). Straight Mode is the low-drag setting of the 2026 cars' active aerodynamics: when it is used, the front and rear wings move to a lower-drag position for more speed. Drivers can use it only in zones the FIA chooses for each track.
 
 ## Where the zones are

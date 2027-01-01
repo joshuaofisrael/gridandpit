@@ -1,8 +1,10 @@
 ---
+
 title: "F1 points system explained: how drivers and teams score"
 date: 2026-11-03T11:00:00.000Z
 publishAt: "2026-11-03T11:00:00.000Z"
 updatedAt: 2026-11-03
+verificationStatus: announced
 category: Rules Explainers
 news: false
 summary: "Formula 1 pays points to the top 10 in a Grand Prix, from 25 for a win to 1 for tenth, and to the top 8 in a Sprint. There has been no bonus point for fastest lap since 2025. Both drivers' points count toward the team title."
@@ -39,7 +41,6 @@ sources:
     publisher: "Wikipedia"
     date: 2026-11-01
 ---
-
 Formula 1 awards points to the first 10 finishers in every Grand Prix and the first 8 in every Sprint. Those points decide two titles at once: the drivers' championship and the constructors' championship. The rules sit in the FIA's [Formula 1 Sporting Regulations](https://www.fia.com/regulation/category/110), and the full history of past scales is collected in a [Wikipedia list](https://en.wikipedia.org/wiki/List_of_Formula_One_World_Championship_points_scoring_systems).
 
 ## Grand Prix points

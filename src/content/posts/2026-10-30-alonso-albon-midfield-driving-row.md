@@ -1,7 +1,9 @@
 ---
+
 title: "Albon, Perez and Leclerc push back after Alonso criticizes driving at the back of the grid"
 date: 2026-10-30
 updatedAt: 2026-10-30
+verificationStatus: announced
 category: News
 summary: "Fernando Alonso stood by his criticism of the standard of driving in the lower third of the grid after his Austin battle with Alex Albon. Albon, Sergio Perez, Charles Leclerc, Pierre Gasly and Oliver Bearman all disagreed in Mexico City."
 description: "What did Fernando Alonso say about Alex Albon and the back of the F1 grid, and how did drivers respond at the Mexico City GP press conference? The full picture."
@@ -34,7 +36,6 @@ sources:
     publisher: "FIA"
     date: 2026-10-29
 ---
-
 Fernando Alonso's view that the standard of driving is low in the lower third of the grid became the talking point of Thursday's media day in Mexico City, and the drivers asked about it disagreed with him.
 
 ## How it started

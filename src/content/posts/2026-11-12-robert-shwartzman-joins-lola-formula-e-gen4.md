@@ -1,7 +1,9 @@
 ---
+
 title: Robert Shwartzman joins Lola for his first Formula E season in the Gen4 era
 date: '2026-11-12T13:10:00.000Z'
 updatedAt: '2026-11-12T13:10:00.000Z'
+verificationStatus: announced
 category: News
 summary: Former Ferrari junior and 2025 Indy 500 polesitter Robert Shwartzman has
   signed with Lola Formula E for 2027 and will combine it with a World Endurance Championship
@@ -46,7 +48,6 @@ sources:
   publisher: RACER
   date: '2026-11-11'
 ---
-
 Robert Shwartzman will make his Formula E debut with Lola in the 2027 season, [Formula E announced](https://www.fiaformulae.com/en/news/teams/robert-shwartzman-joins-lola-formula-e-for-gen4) on Wednesday, as the series moves to its new Gen4 car.
 
 [RACER reported](https://racer.com/2026/11/10/lola-formula-e-team-signs-shwartzman-as-first-driver-for-2027-season) that Shwartzman is the first driver Lola has named for the season. The team needs a new line-up after Lucas di Grassi retired and Zane Maloney moved to Nissan.

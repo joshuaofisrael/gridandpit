@@ -1,7 +1,9 @@
 ---
+
 title: "Red Bull Ford engine draws interest from rivals, but Mekies rules out a new customer for now"
 date: 2026-10-28
 updatedAt: 2026-10-28
+verificationStatus: announced
 category: Teams
 summary: "Red Bull's first in house power unit, built with Ford, has been one of the surprises of 2026. Team boss Laurent Mekies says other teams have noticed, but supply stays with Red Bull and Racing Bulls."
 description: "Will Red Bull Ford Powertrains supply Aston Martin or another team? Laurent Mekies says rivals are interested but nothing changes for about a year. What it means."
@@ -41,7 +43,6 @@ sources:
     publisher: "Formula 1"
     date: 2026-10-26
 ---
-
 Red Bull team principal Laurent Mekies says the power unit his team builds with Ford has attracted "attention from a lot of teams" this season, but that Red Bull is not in serious talks to supply anyone beyond its sister team, [Sky Sports reports](https://www.skysports.com/f1/news/13604056/laurent-mekies-reveals-attention-from-f1-teams-in-red-bull-ford-powertrains-power-unit-amid-aston-martin-rumours).
 
 ## What Mekies said

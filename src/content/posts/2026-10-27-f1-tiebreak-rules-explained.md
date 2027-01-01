@@ -1,7 +1,9 @@
 ---
+
 title: "F1 tiebreak rules explained: why ninth place is enough for Antonelli in Mexico City"
 date: 2026-10-27
 updatedAt: 2026-11-20
+verificationStatus: announced
 category: Rules Explainers
 summary: "Level on points, more race wins ranks higher. That countback is why ninth was enough for Antonelli in Mexico City."
 description: "Level on points, more race wins ranks higher. That countback is why ninth was enough for Antonelli in Mexico City."
@@ -51,7 +53,6 @@ sources:
     publisher: "Grid and Pit"
     date: 2026-10-28
 ---
-
 Update, 20 November 2026: Kimi Antonelli finished third in Mexico City and took the drivers' title with four rounds still to run. [Guinness World Records](https://www.guinnessworldrecords.com/world-records/youngest-formula-one-world-champion), checked 20 November 2026, records that third place and his age of 20 years and 68 days. The classification is in our [Mexico City result](/articles/2026-11-02-mexico-city-gp-results-verstappen-wins-antonelli-champion/). The countback below is why a finish as low as ninth would still have been enough. Figures in the table are the math from before the Mexico City race, not the live standings.
 
 A tie on points does not stay a tie. Article A2.1.4 of the [FIA 2026 Formula 1 Regulations, Section A, Issue 3](https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_a_general_provisions_-_iss_03_-_2026-06-25.pdf) (dated 25 June 2026, read again on 20 November 2026) gives the title to the driver with the most points. If two or more finish level, the higher place goes to the driver with the most first places in a race, then the most second places, then third places, and on down until someone is ahead. If race places still do not separate them, the same test is applied to qualifying results. The clause counts places in a race. It does not mention Sprint results. [Rules Delta](https://www.rulesdelta.com/topic/points-f1/), checked the same day, cites that article for the same order.

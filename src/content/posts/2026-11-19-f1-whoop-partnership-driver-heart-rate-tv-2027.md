@@ -1,7 +1,9 @@
 ---
+
 title: 'Drivers'' heart rates could be on your TV as early as 2027: F1 announces WHOOP partnership'
 date: '2026-11-19T17:00:00.000Z'
 updatedAt: '2026-11-19T17:00:00.000Z'
+verificationStatus: reported
 category: News
 summary: F1 has signed a partnership deal with wearables firm WHOOP. Drivers who sign up
   will wear its bands in the car, and data such as heart rate could feed TV graphics
@@ -48,7 +50,6 @@ sources:
   publisher: Autosport
   date: '2026-11-18'
 ---
-
 Formula 1 fans may soon see how hard a driver's heart is working at 300km/h. "We will be able to see heart rate data of F1 drivers on TV broadcasts from 2027 after wearables company WHOOP signed on with the motorsport series," [Autosport posted on X](https://x.com/autosport/status/2123153119307567368) on Wednesday.
 
 ## The deal

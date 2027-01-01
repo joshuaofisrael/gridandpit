@@ -1,7 +1,9 @@
 ---
+
 title: "Las Vegas Grand Prix 2026 schedule in ET, CT, MT and PT"
 date: 2026-10-27
 updatedAt: '2026-11-11T19:15:00.000Z'
+verificationStatus: announced
 category: News
 summary: "The 2026 Las Vegas Grand Prix starts Saturday, November 21 at 8 PM Pacific, which is 11 PM Eastern. Here is every session in US time zones."
 description: "Las Vegas GP 2026 race starts Saturday Nov 21 at 8 PM PT, 9 PM MT, 10 PM CT, 11 PM ET. Practice and qualifying times in US time zones."
@@ -37,7 +39,6 @@ sources:
     publisher: "Las Vegas Grand Prix"
     date: 2026-10-27
 ---
-
 The 2026 Las Vegas Grand Prix starts on Saturday, November 21 at 8 PM Pacific, which is 9 PM Mountain, 10 PM Central and 11 PM Eastern. The [official timetable](https://www.formula1.com/en/latest/article/formula-1-heineken-las-vegas-grand-prix-2026.1qmWzcBwKK5hkTbYbhVC22) lists the race at 20:00 local time over 50 laps of the 6.201 kilometer Las Vegas Strip Circuit, with Las Vegas eight hours behind UTC.
 
 Daylight saving time will already have ended by race week, so every session below is on standard time.

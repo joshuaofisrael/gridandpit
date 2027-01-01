@@ -1,7 +1,9 @@
 ---
+
 title: Norris questions Leclerc's five-second Sao Paulo penalty for contact with Lawson
 date: '2026-11-12T13:15:00.000Z'
 updatedAt: '2026-11-12T13:15:00.000Z'
+verificationStatus: announced
 category: News
 summary: Race winner Lando Norris said on a Twitch stream that Charles Leclerc's late
   contact with Liam Lawson at Interlagos was 'just racing', disagreeing with the stewards
@@ -51,7 +53,6 @@ sources:
   publisher: Formula1.com
   date: '2026-11-08'
 ---
-
 Lando Norris has said he disagrees with the five-second penalty that cost Charles Leclerc seventh place at the Sao Paulo Grand Prix, [Crash.net reported](https://www.crash.net/f1/news/1110078/1/lando-norris-disagrees-f1-stewards-verdict-charles-leclerc-penalty-brazil-gp) on Wednesday.
 
 Norris, who won the wet race for McLaren, made the comments during a Twitch stream with his friend and former racer Max Fewtrell. According to Crash.net, Norris asked how Leclerc got the penalty and described the contact as part of normal racing. He ended the exchange by saying: "I thought it was a perfectly placed nudge." [Read Motorsport](https://readmotorsport.com/2026/11/12/norris-leclerc-penalty-brazilian-gp/) carried the same account on Thursday.

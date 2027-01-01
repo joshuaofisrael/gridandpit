@@ -1,8 +1,10 @@
 ---
+
 title: Piastri set for a 10-place grid penalty at the Las Vegas GP after a fifth combustion
   engine
 date: '2026-11-18T13:50:00.000Z'
 updatedAt: '2026-11-18T13:50:00.000Z'
+verificationStatus: announced
 category: News
 summary: A reliability issue forces McLaren to fit a new internal combustion engine,
   taking Oscar Piastri past his allowance of four. Both McLarens also get Mercedes'
@@ -51,7 +53,6 @@ sources:
   publisher: Formula 1
   date: '2026-11-18'
 ---
-
 Oscar Piastri is set to start this weekend's Las Vegas Grand Prix 10 places lower than he qualifies. [Formula 1 posted on X](XF1) on Wednesday morning that the McLaren driver "is set to take a 10-place grid penalty at this weekend's Las Vegas Grand Prix".
 
 ## Why he is being penalised

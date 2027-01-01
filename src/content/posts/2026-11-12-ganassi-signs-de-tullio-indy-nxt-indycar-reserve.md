@@ -1,8 +1,10 @@
 ---
+
 title: Ganassi signs Alessandro de Tullio for Indy NXT and an IndyCar reserve role
   in 2027
 date: '2026-11-12T13:05:00.000Z'
 updatedAt: '2026-11-12T13:05:00.000Z'
+verificationStatus: reported
 category: News
 summary: The 20-year-old Argentine, who took eight Indy NXT poles as a rookie, will
   drive Chip Ganassi Racing's No. 10 entry and serve as its IndyCar reserve on road
@@ -46,7 +48,6 @@ sources:
   publisher: RACER
   date: '2026-11-11'
 ---
-
 Chip Ganassi Racing has signed Alessandro de Tullio to drive its No. 10 entry in the 2027 Indy NXT season, [INDYCAR.com reported](https://www.indycar.com/news/2026/11/11-11-detullio-ganassi-news) on Wednesday. The 20-year-old Argentine will also be the team's reserve driver for IndyCar road and street course weekends.
 
 ## A rookie year built on qualifying

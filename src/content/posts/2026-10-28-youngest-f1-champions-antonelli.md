@@ -1,7 +1,9 @@
 ---
+
 title: "Youngest F1 world champions: Antonelli is first at 20 years and 68 days"
 date: 2026-10-28
 updatedAt: 2026-11-20
+verificationStatus: announced
 category: Rules Explainers
 summary: "Kimi Antonelli won the 2026 title at 20 years and 68 days, ahead of Sebastian Vettel at 23 years and 134 days."
 description: "Kimi Antonelli won the 2026 title at 20 years and 68 days, ahead of Sebastian Vettel at 23 years and 134 days."
@@ -54,7 +56,6 @@ sources:
     publisher: "Grid and Pit"
     date: 2026-11-02
 ---
-
 Update, 20 November 2026: Antonelli is the champion. He finished third in Mexico City on 1 November 2026. [Guinness World Records](https://www.guinnessworldrecords.com/world-records/youngest-formula-one-world-champion), checked 20 November 2026, lists him at 20 years and 68 days, born 25 August 2006. The [Wikipedia list of champions](https://en.wikipedia.org/wiki/List_of_Formula_One_World_Drivers%27_Champions), checked the same day, puts him first on the youngest list. Our [Mexico City result](/articles/2026-11-02-mexico-city-gp-results-verstappen-wins-antonelli-champion/) has the classification.
 
 The page below was written while the title was still open. The ages in the table are the current youngest ten, not a forecast.

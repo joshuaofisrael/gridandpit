@@ -1,7 +1,9 @@
 ---
+
 title: "Sao Paulo Saturday: FP3, qualifying times and unsettled weather"
 date: 2026-11-07
 updatedAt: 2026-11-07
+verificationStatus: announced
 category: Race Times
 summary: "Formula 1’s Sao Paulo Saturday brings FP3 at 11:30 local and qualifying at 15:00, with warmer temperatures and a rising chance of showers around Interlagos."
 description: "Formula 1’s Sao Paulo Saturday brings FP3 at 11:30 local and qualifying at 15:00, with warmer temperatures and a rising chance of showers around Interlagos."
@@ -40,7 +42,6 @@ sources:
     publisher: "Formula 1"
     date: 2026-11-07
 ---
-
 Saturday at Interlagos decides the Sao Paulo Grand Prix grid, with Free Practice 3 and qualifying scheduled under warmer and less settled weather than Friday’s running.
 
 ## Session times

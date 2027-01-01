@@ -1,7 +1,9 @@
 ---
+
 title: "Mexico City GP tire strategy: why Pirelli sees a one stop or two stop race"
 date: 2026-10-31
 updatedAt: 2026-10-31
+verificationStatus: announced
 category: Rules Explainers
 summary: "Pirelli says Friday's long runs in Mexico City showed significant wear on the medium and soft tires, so Sunday's race could be a careful one stop or a two stop. Here is what the data shows and what it means for US viewers."
 description: "Mexico City GP tire strategy: Pirelli's Friday data on the C3, C4 and C5, why a one stop or two stop race is possible, and when to watch in the US."
@@ -46,7 +48,6 @@ sources:
     publisher: "FIA"
     date: 2026-10-30
 ---
-
 Tire wear could decide Sunday's Mexico City Grand Prix. After Friday's long runs, Pirelli chief engineer Simone Berra said the data showed "a significant level of degradation for both of the softer compounds," which he said opens up options from a single stop with more careful tire management to a two stop race, according to [Pirelli's Friday report](https://press.pirelli.com/leclerc-the-friday-benchmark-in-mexico-on-medium-and-soft/) and the team notes published by [Formula 1](https://www.formula1.com/en/latest/article/what-the-teams-said-friday-in-mexico-city-2026.6smOV3lTU4s76z0vrnd1RJ).
 
 ## The three compounds

@@ -1,7 +1,9 @@
 ---
+
 title: Sao Paulo qualifying red-flagged as torrential rain hits Interlagos
 date: '2026-11-07'
 updatedAt: '2026-11-07'
+verificationStatus: reported
 publishAt: '2026-11-07T18:56:00.000Z'
 category: News
 summary: Formula 1 red-flagged Sao Paulo Grand Prix qualifying after torrential rain
@@ -47,7 +49,6 @@ sources:
   publisher: RaceFans
   date: '2026-11-07'
 ---
-
 Formula 1 red-flagged Sao Paulo Grand Prix qualifying after torrential rain hit Interlagos on Saturday.
 
 The championship [posted the halt on X](https://x.com/F1):

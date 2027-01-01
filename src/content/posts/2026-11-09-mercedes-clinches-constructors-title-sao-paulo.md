@@ -1,8 +1,10 @@
 ---
+
 title: Mercedes clinch 2026 constructors' title in Sao Paulo despite spins for both
   drivers
 date: '2026-11-09'
 updatedAt: '2026-11-09'
+verificationStatus: confirmed
 category: Standings
 summary: Russell's fourth and Antonelli's fifth at Interlagos sealed Mercedes' first
   constructors' championship since 2021, one weekend after Antonelli won the drivers'
@@ -49,7 +51,6 @@ sources:
   publisher: Formula 1
   date: '2026-11-08'
 ---
-
 Mercedes won the 2026 Formula 1 constructors' championship at the Sao Paulo Grand Prix on Sunday. George Russell finished fourth and Kimi Antonelli fifth behind race winner Lando Norris, [Formula 1 reported](https://www.formula1.com/en/latest/article/sao-paulo-lowdown-all-the-key-moments-as-mercedes-secures-constructors-title-and-norris-wins-in-the-rain.2VjsvSp3rejjziq7VbVVOr). It is the team's first constructors' title since 2021 and comes one weekend after Antonelli won his first drivers' championship.
 
 ## Russell's penalty and pit-exit spin

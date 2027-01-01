@@ -1,8 +1,10 @@
 ---
+
 title: F1’s V8 comeback is “agreed in principle” for 2030, and the numbers say about
   1,050bhp in overtake mode
 date: '2026-11-20T14:05:00.000Z'
 updatedAt: '2026-11-20T14:05:00.000Z'
+verificationStatus: reported
 category: News
 summary: McLaren CEO Zak Brown says there is an agreement in principle for 2.1-litre
   V8 turbo hybrid engines from 2030. BBC Sport reports about 780bhp from the combustion
@@ -57,7 +59,6 @@ sources:
   publisher: BBC Sport
   date: '2026-11-20'
 ---
-
 The V8s are coming back, if everyone keeps their word. "Zak Brown confirms that there is an 'agreement in principle' for V8 engines to return to F1 in the future," [Sky Sports F1 posted on X](https://x.com/SkySportsF1/status/2123699342553043041) on Friday morning.
 
 ## What Brown said

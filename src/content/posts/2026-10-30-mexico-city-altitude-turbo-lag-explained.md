@@ -1,7 +1,9 @@
 ---
+
 title: "Turbo lag and thin air: why Mexico City is a new test for the 2026 power units"
 date: 2026-10-30
 updatedAt: 2026-10-30
+verificationStatus: announced
 category: Rules Explainers
 summary: "This weekend is the first time the 2026 power units race at extreme altitude. Drivers expect turbo lag and lost downforce to shape the order. Here is what that means in plain terms."
 description: "Why does altitude matter at the Mexico City GP? A plain English explainer on turbo lag, lost downforce and why George Russell thinks Ferrari's smaller turbo could help in 2026."
@@ -41,7 +43,6 @@ sources:
     publisher: "F1 Oversteer"
     date: 2026-10-27
 ---
-
 The Mexico City Grand Prix is always run in thin air, but this year the paddock is treating it as an unknown. It is the first time the new 2026 power units have raced at extreme altitude, and drivers spent Thursday's [FIA press conference](https://www.fia.com/news/f1-2026-mexico-city-grand-prix-thursday-press-conference-transcript) guessing how it will shake out.
 
 ## How high is it?

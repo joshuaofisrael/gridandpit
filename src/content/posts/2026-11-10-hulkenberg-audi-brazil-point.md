@@ -1,7 +1,9 @@
 ---
+
 title: Hulkenberg recovers from penalty to take tenth as Audi closes on Haas
 date: '2026-11-10'
 updatedAt: '2026-11-11T19:15:00.000Z'
+verificationStatus: announced
 category: Results
 summary: Nico Hulkenberg served a 10 second penalty and passed Arvid Lindblad late
   to score the final point at Interlagos, cutting Audi's gap to Haas to three points.
@@ -43,7 +45,6 @@ sources:
   publisher: Formula 1
   date: '2026-11-10'
 ---
-
 Nico Hulkenberg called tenth place in the Sao Paulo Grand Prix "the maximum possible" after recovering from a 10 second penalty to score the last point on offer for Audi, [Formula 1 reported](https://www.formula1.com/en/latest/article/the-maximum-possible-hulkenberg-on-audis-fight-for-points-in-sao-paulo-grand-prix.1KO1iL7LzQm3Cfl0CGspws).
 
 ## From fourth on the grid

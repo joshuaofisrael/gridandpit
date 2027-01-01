@@ -1,7 +1,9 @@
 ---
+
 title: "Leclerc tops both Mexico City practice sessions as Hamilton's Friday ends early"
 date: 2026-10-31
 updatedAt: 2026-10-31
+verificationStatus: announced
 category: Results
 summary: "Charles Leclerc was fastest in both Friday practice sessions at the Mexico City Grand Prix, with Lando Norris and George Russell close behind in FP2 and title leader Kimi Antonelli fourth."
 description: "Mexico City GP practice results: Leclerc fastest in FP1 and FP2, Norris and Russell within 0.11 seconds, Antonelli fourth and Hamilton stopped early."
@@ -58,20 +60,24 @@ Ferrari's Charles Leclerc was the fastest driver in both practice sessions on Fr
 
 Championship leader Kimi Antonelli was fourth, 0.217 seconds off the pace, and Max Verstappen was fifth for Red Bull. Antonelli can clinch the title on Sunday, and our guide to [how he can do it in Mexico City](/articles/2026-10-27-antonelli-title-mexico-scenarios/) explains the numbers.
 
-## FP2 top ten
+## Free practice 2 order
 
-The [Formula 1 classification](https://www.formula1.com/en/latest/article/fp2-leclerc-tops-eventful-second-practice-from-norris-and-russell-at-mexico-city-grand-prix.5iyjNG9TZGc6DfLTacb05D), matched by [F1i's results table](https://f1i.com/news/576521-mexico-city-grand-prix-free-practice-2-results.html), had this order at the top:
+Session order restated in Grid and Pit layout from the [Formula 1 FP2 report](https://www.formula1.com/en/latest/article/fp2-leclerc-tops-eventful-second-practice-from-norris-and-russell-at-mexico-city-grand-prix.5iyjNG9TZGc6DfLTacb05D) and [F1i's results table](https://f1i.com/news/576521-mexico-city-grand-prix-free-practice-2-results.html):
 
-1. Charles Leclerc, Ferrari, 1:17.827
-2. Lando Norris, McLaren, 0.103 seconds back
-3. George Russell, Mercedes, 0.106 back
-4. Kimi Antonelli, Mercedes, 0.217 back
-5. Max Verstappen, Red Bull, 0.311 back
-6. Isack Hadjar, Red Bull, 0.410 back
-7. Arvid Lindblad, Racing Bulls, 0.562 back
-8. Pierre Gasly, Alpine, 0.580 back
-9. Liam Lawson, Racing Bulls, 0.628 back
-10. Oscar Piastri, McLaren, 0.642 back
+| Place | Driver | Constructor | Lap / margin |
+| --- | --- | --- | --- |
+| 1 | Charles Leclerc | Ferrari | 1:17.827 |
+| 2 | Lando Norris | McLaren | +0.103s |
+| 3 | George Russell | Mercedes | +0.106s |
+| 4 | Kimi Antonelli | Mercedes | +0.217s |
+| 5 | Max Verstappen | Red Bull | +0.311s |
+| 6 | Isack Hadjar | Red Bull | +0.410s |
+| 7 | Arvid Lindblad | Racing Bulls | +0.562s |
+| 8 | Pierre Gasly | Alpine | +0.580s |
+| 9 | Liam Lawson | Racing Bulls | +0.628s |
+| 10 | Oscar Piastri | McLaren | +0.642s |
+
+*Source credit: lap times and margins restated from the linked primary reports; Grid and Pit layout and wording. Not an official Formula 1 publication.*
 
 Cadillac's Sergio Pérez was 18th and Valtteri Bottas 21st. Audi's Gabriel Bortoleto was last after a problem with his car kept him in the garage for about three quarters of the session, according to the team notes published by [Formula 1](https://www.formula1.com/en/latest/article/what-the-teams-said-friday-in-mexico-city-2026.6smOV3lTU4s76z0vrnd1RJ).
 

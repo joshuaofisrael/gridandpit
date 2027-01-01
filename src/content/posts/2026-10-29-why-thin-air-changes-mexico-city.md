@@ -1,8 +1,10 @@
 ---
+
 title: "Why thin air makes Mexico City a different kind of Formula 1 race"
 date: 2026-10-29T19:00:00.000Z
 publishAt: "2026-10-29T19:00:00.000Z"
 updatedAt: 2026-10-29
+verificationStatus: announced
 category: Rules Explainers
 news: false
 summary: "Mexico City is the highest round on the calendar, but published figures for the elevation do not match. The thinner air is why teams run more wing, open the bodywork, and watch the brakes."
@@ -47,7 +49,6 @@ sources:
     publisher: "Formula 1"
     date: 2019-10-22
 ---
-
 Mexico City is the highest stop on the Formula 1 calendar, and the thin air is why the weekend feels different from a sea-level race. Teams run more wing than the long straight seems to ask for, they open the bodywork to cool the car, and the braking zones get harder. What the sources do not agree on is the exact height.
 
 [Pirelli's preview](https://press.pirelli.com/mexico-new-asphalt-and-the-softest-compound-trio/) for this year's race, published October 28, calls the venue unique because it sits more than 2,000 meters above sea level. Other guides for the same circuit use tighter numbers, and they are not the same number.

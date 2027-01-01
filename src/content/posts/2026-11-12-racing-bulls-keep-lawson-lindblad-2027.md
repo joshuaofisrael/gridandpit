@@ -1,7 +1,9 @@
 ---
+
 title: Racing Bulls keep Liam Lawson and Arvid Lindblad for 2027
 date: '2026-11-12T13:30:00.000Z'
 updatedAt: '2026-11-12T13:30:00.000Z'
+verificationStatus: announced
 category: Driver Market
 summary: Racing Bulls said on 12 November that Liam Lawson and Arvid Lindblad will
   stay as its drivers in 2027, ending talk that Red Bull junior Nikola Tsolov could
@@ -55,7 +57,6 @@ sources:
   publisher: Visa Cash App Racing Bulls (X)
   date: '2026-11-12'
 ---
-
 Racing Bulls will run an unchanged driver line-up in 2027, with Liam Lawson and Arvid Lindblad both extending their contracts, [Formula1.com reported](F1_RB) on Thursday morning. The team announced the news [in a post on X](https://x.com/visacashapprb/status/2120834969086181613) at about 6 a.m. ET.
 
 The decision settles one of the last open questions on next year's grid. Red Bull had been weighing whether to promote Bulgarian Formula 2 driver Nikola Tsolov in place of Lawson, [BBC Sport reported](https://www.bbc.com/sport/formula1/articles/cw24epe29566o), but chose to keep the current pairing for a second season.

@@ -1,7 +1,9 @@
 ---
+
 title: "Verstappen and Lawson each drop one grid place for their Mexico City practice clash"
 date: 2026-10-31
 updatedAt: 2026-10-31
+verificationStatus: announced
 category: News
 summary: "The stewards gave Max Verstappen and Liam Lawson a one place grid drop and one penalty point each after the two made contact in the stadium section during second practice in Mexico City."
 description: "Why Verstappen and Lawson got one place grid drops for the Mexico City GP: the stewards' reasons, what both drivers said, and the Racing Bulls seat angle."
@@ -49,7 +51,6 @@ sources:
     publisher: "Formula 1"
     date: 2026-10-31
 ---
-
 Max Verstappen and Liam Lawson will each start Sunday's Mexico City Grand Prix one place lower than where they qualify. The stewards handed both drivers a one place grid drop and one penalty point after they made contact during second practice on Friday, [Formula 1 reports](https://www.formula1.com/en/latest/article/verstappen-and-lawson-get-grid-penalties-after-clumsy-mexico-city-practice-clash.2m2ey8Pl7g5IfQfGeepilD).
 
 ## What happened
