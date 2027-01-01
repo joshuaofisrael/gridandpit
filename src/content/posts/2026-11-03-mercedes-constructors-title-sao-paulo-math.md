@@ -54,11 +54,6 @@ sources:
     publisher: "Sky Sports"
     date: 2026-11-02
 ---
-<aside class="legal-hold-notice" role="note">
-
-**Content held pending rights review.** Full race classifications, standings tables and session timing grids copied from Formula1.com results pages are withheld on this URL until commercial republication rights are confirmed. The independently reported facts below remain, with links to primary sources. Grid and Pit is not affiliated with Formula 1 or the FIA.
-
-</aside>
 
 One week after Kimi Antonelli became the youngest champion in Formula 1 history, Mercedes has a chance to finish the job. The team leads the constructors' championship by 126 points going into the Sao Paulo Grand Prix on Sunday, November 8, and it can clinch the teams' title at Interlagos if it outscores Ferrari by at least three points, [Motorsport.com reports](https://www.motorsport.com/f1/news/how-mercedes-can-win-the-2026-f1-constructors-championship-at-the-brazilian-gp/10871090/).
 
@@ -67,6 +62,15 @@ Our [Mexico City result story](/articles/2026-11-02-mexico-city-gp-results-verst
 ## Where the table stands
 
 After Mexico City, Mercedes has 630 points and Ferrari 504, with Red Bull Racing third on 382 and McLaren fourth on 365, according to the [official team standings](https://www.formula1.com/en/results/2026/team) and [Crash.net](https://www.crash.net/f1/results/1109260/1/new-f1-championship-standings-after-mexico-grand-prix).
+
+| Place | Constructor | Points | Gap to Mercedes |
+| --- | --- | --- | --- |
+| 1 | Mercedes | 630 | n/a |
+| 2 | Ferrari | 504 | 126 |
+| 3 | Red Bull Racing | 382 | 248 |
+| 4 | McLaren | 365 | 265 |
+*Source credit: figures restated from the primary classification or standings page linked in this article; Grid and Pit layout and wording. Not an official Formula 1 publication.*
+
 
 Only Ferrari can still catch Mercedes. Red Bull and McLaren are already further behind than the maximum points left in the season.
 
@@ -101,6 +105,16 @@ There is still plenty to race for further down the order. Verstappen's win in Me
 ## Sao Paulo Grand Prix times
 
 The race is 71 laps of the 4.309 kilometer Autodromo Jose Carlos Pace, better known as Interlagos, according to [Formula 1's timetable](https://www.formula1.com/en/latest/article/formula-1-msc-cruises-grande-premio-de-sao-paulo-2026.3nFWRAkowAY3uUyvw6O0eJ). Sao Paulo is three hours behind UTC, and US clocks are now back on standard time.
+
+| Session | Local (Sao Paulo) | ET | PT |
+| --- | --- | --- | --- |
+| Practice 1, Fri Nov 6 | 12:30 | 10:30 a.m. | 7:30 a.m. |
+| Practice 2, Fri Nov 6 | 16:00 | 2:00 p.m. | 11:00 a.m. |
+| Practice 3, Sat Nov 7 | 11:30 | 9:30 a.m. | 6:30 a.m. |
+| Qualifying, Sat Nov 7 | 15:00 | 1:00 p.m. | 10:00 a.m. |
+| Grand Prix, Sun Nov 8 | 14:00 | 12:00 p.m. | 9:00 a.m. |
+*Source credit: figures restated from the primary classification or standings page linked in this article; Grid and Pit layout and wording. Not an official Formula 1 publication.*
+
 
 Central and Mountain times, plus TV details, are in our [Sao Paulo race time guide](/articles/2026-10-27-sao-paulo-gp-2026-times-us/).
 

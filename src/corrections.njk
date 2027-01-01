@@ -1,16 +1,27 @@
 ---
 layout: layouts/page.njk
-title: Corrections
-summary: How Grid and Pit corrects a factual error, and how to send one.
+title: Corrections and takedown requests
+summary: How Grid and Pit corrects a factual error, and how to ask for review or removal of disputed content.
 permalink: /corrections/
+updatedAt: 2027-01-01
 ---
-<p>A factual error in a published article should be corrected on the article, not quietly deleted. This page is our corrections policy. It is not legal advice.</p>
+<p>A factual error in a published article should be corrected on the article, not quietly deleted. This page is our corrections and takedown policy. It is not legal advice.</p>
 <h2>What we correct</h2>
 <p>We correct a fact that is wrong: a name, number, date, quote, or description of a document that does not match the source. We also correct a headline or summary that says something the article’s sources do not support.</p>
 <p>We do not change an article to match a preference, a missing compliment, or a disagreement about emphasis when the cited fact is accurate. Opinion, analysis, and speculation stay labeled. A labeled opinion is not a factual error by itself.</p>
+<h2 id="takedown">Corrections and takedown requests</h2>
+<p>If you believe material on this site is wrong, infringing, or otherwise disputed — including a copied photograph, logo, word-for-word extract, or a use of marks that implies Formula 1 affiliation — send a request through the <a href="{{ '/contact/' | url }}">contact form</a>. Use a clear subject such as “Correction” or “Takedown request,” and include:</p>
+<ul>
+  <li>the article or page URL;</li>
+  <li>the passage, image, or file you dispute;</li>
+  <li>a public source or rights basis a reader can open; and</li>
+  <li>how we can reach you if you want a reply.</li>
+</ul>
+<p>We review disputed content promptly and remove or correct it when the request is substantiated. Copyright-specific DMCA steps are on the <a href="{{ '/copyright-dmca/' | url }}">Copyright and DMCA</a> page. We do not publish a street address.</p>
 <h2>How to ask</h2>
-<p>Write to <a href="{{ '/contact/' | url }}">the desk</a>. Include the article URL, the passage, and a public source a reader can open. Say who you are if you want a reply. We do not publish a street address.</p>
+<p>Write to <a href="{{ '/contact/' | url }}">the desk</a>. Include the article URL, the passage, and a public source a reader can open. Say who you are if you want a reply.</p>
 <h2>What a correction looks like</h2>
 <p>The article keeps a note of what was wrong and what it says now. The visible <strong>Last updated</strong> date changes, and the page’s structured data <code>dateModified</code> uses that same <code>updatedAt</code> value. The original publication date stays in place.</p>
 <p>If the whole article is unsound, we say so on the page instead of pretending it was never published. When a passage is in doubt and we cannot check it, we take it out.</p>
 <p>The standards behind that choice are on <a href="{{ '/sources-ethics/' | url }}">Sources &amp; Ethics</a>.</p>
+{% include "partials/legal-notice.njk" %}

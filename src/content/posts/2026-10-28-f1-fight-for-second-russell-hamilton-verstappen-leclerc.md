@@ -53,15 +53,20 @@ sources:
     publisher: "PlanetF1"
     date: 2026-10-28
 ---
-<aside class="legal-hold-notice" role="note">
-
-**Content held pending rights review.** Full race classifications, standings tables and session timing grids copied from Formula1.com results pages are withheld on this URL until commercial republication rights are confirmed. The independently reported facts below remain, with links to primary sources. Grid and Pit is not affiliated with Formula 1 or the FIA.
-
-</aside>
 
 Kimi Antonelli is 123 points clear and can clinch the 2026 title in Mexico City on Sunday. Behind him, the table is as tight as it gets. George Russell, Lewis Hamilton, Max Verstappen and Charles Leclerc are separated by nine points, according to the [official drivers' standings](https://www.formula1.com/en/results/2026/drivers), with five rounds left.
 
 ## The table behind Antonelli
+
+| Place | Driver | Constructor | Points | Gap to second |
+| --- | --- | --- | --- | --- |
+| 2 | George Russell | Mercedes | 242 |  |
+| 3 | Lewis Hamilton | Ferrari | 241 | 1 |
+| 4 | Max Verstappen | Red Bull Racing | 236 | 6 |
+| 5 | Charles Leclerc | Ferrari | 233 | 9 |
+| 6 | Lando Norris | McLaren | 211 | 31 |
+*Source credit: figures restated from the primary classification or standings page linked in this article; Grid and Pit layout and wording. Not an official Formula 1 publication.*
+
 
 The gaps are Grid and Pit arithmetic from the official table. Five Grands Prix remain, Mexico City, São Paulo, Las Vegas, Qatar and Abu Dhabi, worth up to 125 points to any one driver, as [Grande Prêmio](https://grandepremio.com/en/f1/f1-today-hertas-licence-battle-mexico-fp1-shake-up-and-antonellis-title-chance/) and [Sky Sports](https://www.skysports.com/f1/news/13603683/kimi-antonelli-f1-title-permutations-how-mercedes-driver-can-win-2026-formula-1-drivers-championship-at-mexico-city-gp-on-sunday) both note. Even Norris, 31 points back, is close enough to join in with one good weekend.
 

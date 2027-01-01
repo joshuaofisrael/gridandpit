@@ -697,6 +697,13 @@ main:focus { outline: none; }
 .accuracy-confirmed { border-left-color: var(--green); }
 .accuracy-announced { border-left-color: var(--cyan); }
 .accuracy-reported { border-left-color: #9a6700; }
+.ai-illustration-label {
+  display: block;
+  margin: 0 0 0.35rem;
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  color: var(--muted);
+}
 .piece-label {
   display: inline-block;
   margin: 0.35rem 0;

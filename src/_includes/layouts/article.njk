@@ -45,7 +45,12 @@ layout: layouts/base.njk
     {% set imageLoading = "eager" %}
     {% set imagePriority = "high" %}
     {% include "partials/picture.njk" %}
-    <figcaption><a class="figure-source" href="{{ '/image-policy/' | url }}">Source</a></figcaption>
+    <figcaption>
+      {% if hero.src | isPhotorealRaceImage %}
+      <span class="ai-illustration-label">AI illustration — not a Formula 1 photograph; no identifiable real driver likeness intended.</span>
+      {% endif %}
+      <a class="figure-source" href="{{ '/image-policy/' | url }}">Image policy</a>
+    </figcaption>
   </figure>
   {% endif %}
   {% include "partials/story-figure.njk" %}

@@ -1,7 +1,7 @@
-// Every figure on /data/ is copied from a published story or a source that story cites.
+// Every figure on /data/ is restated from a published story or a source that story cites.
 // The build rejects a row with no source URL.
-// Legal gate 2027-01: when LEGAL_HOLD_F1_COPIED_OUTPUTS is held (default), /data/ renders a
-// hold page and these figures are not shown. A pre-hold copy lives in _legal_hold/data/.
+// Owner policy 1 Jan 2027: public championship facts stay up in our layout with source credit.
+// LEGAL_HOLD_F1_COPIED_OUTPUTS remains available for non-fact protected dumps only.
 import legalGate from "./legalGate.js";
 
 const figures = [

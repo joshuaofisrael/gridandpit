@@ -9,6 +9,7 @@ import {
   figureCaption,
   imageFilesReady,
   insertBodyImages,
+  isHeldImage,
   isPhotorealRaceImage,
 } from "./lib/article-images.js";
 import legalGate from "./src/_data/legalGate.js";
@@ -62,9 +63,9 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/assets", {
     filter: (filePath) => {
       if (/[\\/]fixture-[^\\/]+\.(webp|avif)$/.test(filePath)) return false;
-      if (legalGate.photorealRaceImagery) {
+      if (/\.(webp|avif)$/i.test(filePath)) {
         const base = path.basename(filePath).replace(/\.(webp|avif)$/i, "");
-        if (/\.(webp|avif)$/i.test(filePath) && isPhotorealRaceImage(base)) return false;
+        if (isHeldImage(base)) return false;
       }
       return true;
     },
@@ -138,6 +139,7 @@ export default function (eleventyConfig) {
   );
   eleventyConfig.addFilter("imageFilesReady", imageFilesReady);
   eleventyConfig.addFilter("isPhotorealRaceImage", isPhotorealRaceImage);
+  eleventyConfig.addFilter("isHeldImage", isHeldImage);
   eleventyConfig.addFilter("figureCaption", figureCaption);
   eleventyConfig.addFilter("safeHttpUrl", (value) => {
     const url = String(value ?? "").trim();

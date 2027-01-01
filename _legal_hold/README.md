@@ -1,22 +1,34 @@
-# Legal hold archive (reversible)
+# Legal hold archive (evidence + reversible controls)
 
-This directory preserves material that the 2027-01 legal gate holds from public output. Nothing here is deleted from history; public pages keep their URLs and show a hold notice or independently rewritten facts instead.
+Owner policy update **1 January 2027**: public facts (results, lap times, standings, dates, driver/team facts) stay published when restated in Grid and Pit layout with source credit. This folder keeps earlier archives and optional hold switches for **clearly owned/protected** material only.
 
-## Holds
+## What stays public
 
-| Flag | Default | What it covers | Restore |
-| --- | --- | --- | --- |
-| `LEGAL_HOLD_F1_COPIED_OUTPUTS` | `true` (held) | Standings/results/timing tables copied from Formula1.com results pages; `/data/` points table | Set env to `false` after counsel confirms commercial rights, then restore tables from `posts/` / `data/` |
-| `LEGAL_HOLD_PHOTOREAL_RACE_IMAGERY` | `true` (held) | AI photoreal race-car / pit / grid imagery that can read as F1 photography | Set env to `false` after image counsel review |
+- Championship and race facts restated in our tables/pages with source links
+- Accuracy labels (Announced / Reported / Confirmed)
+- Non-affiliation statement
+- Clearly labeled AI illustrations that are not misleading identifiable-driver likenesses
 
-## Contents
+## What comes down (only when identified)
 
-- `posts/` — pre-hold article markdown that contained full Pos/Driver/Team/Gap/Pts (or similar) tables sourced from Formula1.com results pages.
-- `data/dashboard.js` — pre-hold `/data/` figures copied from Formula1.com drivers/team standings URLs.
-- `photoreal-image-keys.json` — basenames from `src/_data/image-licences.json` whose creator field records AI photoreal race imagery.
+| Category | Why | Mechanism |
+| --- | --- | --- |
+| Copied photographs / official logos | Owned imagery; F1 marks must not imply affiliation | Do not ship; takedown via `/corrections/#takedown` |
+| Word-for-word article text / distinctive analysis | Protected expression (not bare facts) | Edit out; archive if needed |
+| Misleading identifiable-driver AI imagery | Policy: keep AI only when clearly labeled and not misleading | `legalGate.misleadingIdentifiableDriverImages` or `LEGAL_HOLD_PHOTOREAL_RACE_IMAGERY=true` |
+| Material under an explicit anti-reuse clause for that use | Cite the clause in the gate report | Feature hold / removal |
 
-## Do not
+Formula1.com Legal Notices (checked 2027-01-01) still protect Site photographs, logos, and text. Under the owner policy those clauses are **not** used to remove restated public race facts in our own format.
 
-- Do not deploy this folder as a public site path.
-- Do not treat attribution or a generic image policy as permission.
-- Do not contact Formula 1 / FIA from this sprint; counsel owns outreach.
+## Contents kept for evidence
+
+- `posts/` — bodies from the 2027-01-01 gate pass (tables later restored in-repo in our layout)
+- `data/dashboard.js` — snapshot of `/data/` figures
+- `photoreal-image-keys.json` — AI photoreal basenames (kept for labeling / optional holds)
+
+## Flags
+
+| Env var | Default | Effect |
+| --- | --- | --- |
+| `LEGAL_HOLD_F1_COPIED_OUTPUTS` | off | Only for non-fact protected dumps |
+| `LEGAL_HOLD_PHOTOREAL_RACE_IMAGERY` | off | Withhold all photoreal keys when on |
